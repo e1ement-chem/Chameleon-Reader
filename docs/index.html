@@ -19,13 +19,14 @@
     <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
     <symbol id="chevron" viewBox="0 0 24 24"><path d="m8 6 6 6-6 6"/></symbol>
+    <symbol id="enlarge" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
   </svg>
   <a href="#main" class="skip" data-en="Skip to content">跳到正文</a>
   <header>
     <nav class="wrap">
       <a class="brand" href="#top"><img width="40" height="40" src="assets/logo.png" alt=""><span data-en="Chameleon">变色龙阅读器</span></a>
       <div class="links">
-        <a href="#features" data-en="Features">功能亮点</a>
+        <a href="#features" data-en="Examples">实测演示</a>
         <a href="#guide" data-en="Get started">快速上手</a>
         <a href="#faq" data-en="FAQ">常见问题</a>
       </div>
@@ -49,44 +50,43 @@
           </div>
           <div class="metadata"><span>Windows 10 / 11 · x64</span><a href="#guide" data-en="Getting started">使用指南</a></div>
         </div>
-        <div class="preview">
-          <img class="buddy" src="assets/buddy.svg" width="186" height="100" alt="">
-          <article class="window">
-            <div class="bar"><svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5ZM9 11h6m-6 5h4"/></svg><span data-en="Editorial team · Notes">编辑部 · 会议记录</span><div aria-hidden="true">—　□　×</div></div>
-            <div class="paper">
-              <h3 data-en="This week at the press">本周出版计划</h3>
-              <div class="byline"><span data-en="Editorial team">图书编辑组</span>　/　<span data-en="Monday">星期一</span></div>
-              <div class="lines">
-                <div class="page">
-                  <p data-en="Check the illustrations for chapter one.">确认第一章的插画，与作者核对修改意见。</p>
-                  <p data-en="Review the cover and the spine width.">复核新书封面，调整书脊文字和印刷尺寸。</p>
-                  <p data-en="Collect feedback on the test prints.">整理试印样张，收集各位编辑的校对反馈。</p>
-                  <p data-en="Send the final draft to the printer.">周五前将定稿文件和印量清单交给印刷厂。</p>
-                </div>
-                <div class="page story">
-                  <p data-en="The last ferry had left the quay.">最后一班渡船离岸时，山城刚亮起了灯火。</p>
-                  <p data-en="One shop still had its lights on.">桥头那家旧书店，仍旧开着半扇绿色木门。</p>
-                  <p data-en="A book lay open by the window.">靠窗的桌上摊着一本书，风翻动泛黄的纸。</p>
-                  <p data-en="In the margin, she found her name.">她低头看去，页边竟写着自己儿时的名字。</p>
-                </div>
-                <div class="divider" aria-hidden="true"><span>‹ ›</span></div>
-                <input id="compare" type="range" min="0" max="100" value="40" aria-label="阅读效果占比">
-              </div>
+        <div class="preview-slot">
+          <div class="preview">
+            <div class="samples">
+              <button type="button" data-case="readme" aria-pressed="true"><svg><use href="#github"/></svg>GitHub README</button>
+              <button type="button" data-case="document" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5ZM9 11h6m-6 5h4"/></svg><span data-en="Word report">Word 周报</span></button>
+              <button class="expand" type="button" aria-label="放大对比" aria-haspopup="dialog"><svg><use href="#enlarge"/></svg></button>
             </div>
-          </article>
-          <div class="legend"><button type="button" data-percent="100" data-en="Book">覆盖后</button><span data-en="Drag the line to compare">左右拖动对比</span><button type="button" data-percent="0" data-en="Original">原文</button></div>
+            <div class="lines">
+              <div class="photos">
+                <img id="original" width="1007" height="664" src="assets/readme-before.webp" alt="GitHub README 原文" fetchpriority="high">
+                <img id="replacement" width="1007" height="664" src="assets/readme.webp" alt="选区换成小说《夜航》" fetchpriority="high">
+              </div>
+              <div class="divider" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/></svg></span></div>
+              <input id="compare" type="range" min="0" max="100" value="0" aria-label="阅读效果占比">
+            </div>
+            <div class="legend">
+              <button type="button" data-percent="100" data-en="Book">覆盖后</button>
+              <span class="drag-tip" data-en="Drag to compare">左右拖动对比</span>
+              <span class="pan-tip" data-en="Swipe to pan">滑动查看细节</span>
+              <button type="button" data-percent="0" data-en="Original">原文</button>
+            </div>
+          </div>
         </div>
       </div>
     </div>
     <section id="features" class="wrap features">
-      <h2 data-en="Two ways to read">两种读法，随处翻书</h2>
+      <h2 data-en="See it in action">看看换文前后</h2>
       <div class="gallery">
         <div class="choices">
-          <button type="button" aria-pressed="true" data-demo="chameleon">
-            <strong data-en="Read in place">变色龙模式</strong><span data-en="Select a paragraph. Keep the heading, numbers and icons while the text becomes your book.">框住正文，保留标题、编号和图标。选区内的文字换成书里的段落。</span>
+          <button type="button" aria-pressed="true" data-demo="document" data-animated>
+            <strong data-en="Word report">Word 周报</strong><span data-en="Two typefaces and five sizes in one selection. Keep the page header above the story.">同一选区，两种字体、五档字号。绿色小标题与宋体正文分别换文，页眉保持不动。</span>
           </button>
-          <button type="button" aria-pressed="false" data-demo="free">
-            <strong data-en="Float and match">自由模仿模式</strong><span data-en="Sample a typeface on screen. Move and resize your floating reader, then adjust opacity and spacing.">采样屏幕上的字体，拖出一个自由阅读窗。大小、间距和透明度都能调。</span>
+          <button type="button" aria-pressed="false" data-demo="readme" data-animated>
+            <strong>GitHub README</strong><span data-en="Watch the headings, bold labels and underlined text as nine lines from this project’s README become a story.">把项目介绍换成《夜航》。两行大标题、四个粗体词头和底部的蓝色下划线都留在原位。</span>
+          </button>
+          <button type="button" aria-pressed="false" data-demo="free" data-animated>
+            <strong data-en="Font sampling">自由模仿模式</strong><span data-en="Sample a bold blue heading and then a SimSun paragraph. The floating reader reflows the same passage twice.">先采样蓝色粗体标题，再采样宋体正文，看浮窗里的同一段书如何变换字体和换行。</span>
           </button>
           <button type="button" aria-pressed="false" data-demo="workbench">
             <strong data-en="Fine-tune a selection">逐行调整</strong><span data-en="Keep specific areas untouched, copy a line’s style with the format brush and save the layout as a scene.">在工作台指定保留区域，用格式刷统一行样式。调好后存为场景，下次直接恢复。</span>
@@ -95,12 +95,22 @@
             <strong data-en="Your bookshelf">书架与书源</strong><span data-en="Import TXT or EPUB, or search with So Novel. Pick any line to start and resume where you stopped.">导入 TXT、EPUB，或用 So Novel 搜书。点选正文决定从哪儿开始，进度自动保存。</span>
           </button>
         </div>
-        <figure class="stage">
-          <img id="demo" src="assets/chameleon.webp" width="960" height="540" loading="lazy" alt="变色龙模式">
-          <button type="button" id="play" hidden aria-label="暂停动画"><svg viewBox="0 0 24 24"><path d="M9 6v12m6-12v12" stroke-width="3"/></svg></button>
-        </figure>
+        <div class="stage-slot">
+          <figure class="stage">
+            <div class="frame"><img id="demo" src="assets/document.webp" width="1088" height="612" loading="lazy" alt="Word 周报换文演示"></div>
+            <figcaption>
+              <span id="caption"></span>
+              <button type="button" id="play" hidden aria-label="显示静态效果"><svg viewBox="0 0 24 24"><path/></svg></button>
+              <button class="expand" type="button" aria-label="放大演示" aria-haspopup="dialog"><svg><use href="#enlarge"/></svg></button>
+            </figcaption>
+          </figure>
+        </div>
       </div>
     </section>
+    <dialog id="zoom" aria-label="放大查看">
+      <button type="button" class="close-zoom" aria-label="关闭" autofocus><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <div class="enlarged"></div>
+    </dialog>
     <div class="start">
       <section id="guide" class="wrap">
         <h2 data-en="Your first page">从第一段开始</h2>

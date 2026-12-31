@@ -8,17 +8,25 @@
 
 ## 亮点
 
-### 变色龙模式
+### 在 GitHub README 里读小说
 
-框选网页或文档里的正文，让小说沿用原来的字体、颜色和行距。标题、编号和图标可以保留。关掉阅读层，原文还在。
+框选本页下方的「功能」和「开始阅读」，把九行文字换成《夜航》。看看每行开头的粗体、列表圆点和底部的蓝色下划线。
 
-<p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/chameleon.webp"><img src="docs/assets/chameleon.gif" width="700" alt="框选海滨考察日程的正文，保留原有标题和编号，原位显示小说段落"></picture></a></p>
+<p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/?demo=readme#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme.webp"><img src="docs/assets/readme.gif" width="740" alt="GitHub README 中两级文字、四条列表和链接原位换成小说片段"></picture></a></p>
 
-### 自由模仿模式
+### 让 Word 周报变成一页故事
 
-从屏幕上采样喜欢的字体，拖一个阅读窗到合适的位置。字号、间距和透明度都能自己调。
+一份周报里有两种字体、五档字号。换文后，绿色小标题、宋体正文和蓝色下划线各在原位，选区外的页眉保持不变。
 
-<p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/free.webp"><img src="docs/assets/free.gif" width="700" alt="选取上方文字的样式，应用到下方阅读窗，再拖动窗口"></picture></a></p>
+<p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/?demo=document#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/document.webp"><img src="docs/assets/document.gif" width="740" alt="Word 周报换成小说《沿着海岸线回家》，保留分级标题、字体和颜色"></picture></a></p>
+
+### 自由模仿，跟着样本换字体
+
+先框选蓝色粗体标题，再框选宋体正文。阅读窗里的同一段小说会跟着切换字形、颜色和换行位置。
+
+<p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/?demo=free#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/free.webp"><img src="docs/assets/free.gif" width="740" alt="自由阅读窗先后采样网页的蓝色粗体标题和宋体正文，同一段小说重新折行"></picture></a></p>
+
+演示使用 1.0.1 引擎的实际输出。前两例按行填入示例小说，光标、框选动作和时长为演示编排。
 
 ## 功能
 
@@ -43,4 +51,9 @@
 
 ## Star 趋势
 
-[![变色龙阅读器的 GitHub Star 趋势](https://e1ement-chem.github.io/Chameleon-Reader/assets/stars.svg)](https://github.com/e1ement-chem/Chameleon-Reader/stargazers)
+<a href="https://www.star-history.com/?repos=e1ement-chem%2FChameleon-Reader&amp;type=date&amp;legend=bottom-right">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=e1ement-chem/Chameleon-Reader&amp;type=date&amp;theme=dark&amp;legend=bottom-right">
+    <img alt="变色龙阅读器 GitHub Star 趋势" src="https://api.star-history.com/chart?repos=e1ement-chem/Chameleon-Reader&amp;type=date&amp;legend=bottom-right">
+  </picture>
+</a>

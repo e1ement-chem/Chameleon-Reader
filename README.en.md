@@ -8,17 +8,25 @@
 
 ## Highlights
 
-### Read in place
+### Read a story inside this README
 
-Select a paragraph on a web page or in a document. Chameleon matches the type, colors and spacing, keeping the headings, numbering and icons you choose. Close the overlay to see the original text again.
+The selection spans nine lines from the Chinese README. Watch the headings, bold labels, bullet points and blue underlined text as the story appears.
 
-<p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/?lang=en#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/chameleon.webp"><img src="docs/assets/chameleon.gif" width="700" alt="Book text appears inside the selected lines of an itinerary. The heading and numbers stay in place."></picture></a></p>
+<p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/?lang=en&amp;demo=readme#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme.webp"><img src="docs/assets/readme.gif" width="740" alt="A story replaces two headings, a bulleted list, body text and links in this project’s Chinese README"></picture></a></p>
 
-### Float and match
+### Turn a Word report into a story
 
-Sample a typeface on screen and drag the reading window wherever you like. Adjust the font size, spacing and opacity as you read.
+This Word document uses two typefaces and five sizes. The overlay keeps the green subheadings, SimSun paragraphs and blue underline. The header stays outside the selection.
 
-<p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/?lang=en#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/free.webp"><img src="docs/assets/free.gif" width="700" alt="The floating reader copies a font from the paragraph above it and moves across the screen."></picture></a></p>
+<p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/?lang=en&amp;demo=document#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/document.webp"><img src="docs/assets/document.gif" width="740" alt="An excerpt replaces the selected part of a Word report while retaining its typography and colors"></picture></a></p>
+
+### Sample two styles in one floating window
+
+Sample a bold blue heading, then a SimSun paragraph. The same passage changes type, color and line breaks to match each sample.
+
+<p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/?lang=en&amp;demo=free#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/free.webp"><img src="docs/assets/free.gif" width="740" alt="A floating reader reflows the same passage after sampling two different styles from a web page"></picture></a></p>
+
+The examples use actual output from the 1.0.1 renderer. Story text was supplied line by line in the first two examples. The cursor, selections and timing are illustrative.
 
 ## Features
 
@@ -41,4 +49,9 @@ Chameleon Reader’s own code is licensed under [GPL-3.0-only](LICENSE). Thanks 
 
 ## Star history
 
-[![Chameleon Reader GitHub stars over time](https://e1ement-chem.github.io/Chameleon-Reader/assets/stars.svg)](https://github.com/e1ement-chem/Chameleon-Reader/stargazers)
+<a href="https://www.star-history.com/?repos=e1ement-chem%2FChameleon-Reader&amp;type=date&amp;legend=bottom-right">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=e1ement-chem/Chameleon-Reader&amp;type=date&amp;theme=dark&amp;legend=bottom-right">
+    <img alt="GitHub star history of Chameleon Reader" src="https://api.star-history.com/chart?repos=e1ement-chem/Chameleon-Reader&amp;type=date&amp;legend=bottom-right">
+  </picture>
+</a>
