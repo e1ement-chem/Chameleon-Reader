@@ -1,72 +1,46 @@
 <div align="center">
-  <img src="rust/chameleon.png" width="88" alt="变色龙图标" />
+  <img src="docs/assets/logo.png" width="84" alt="变色龙阅读器图标">
   <h1>变色龙阅读器</h1>
-  <p>Chameleon Reader · Windows x64</p>
-  <p>框选一段文字，沿用它的字体和排版阅读自己的书。</p>
-  <p><a href="https://github.com/e1ement-chem/Chameleon-Reader/releases/latest">下载最新版</a> · <a href="#快速上手">快速上手</a> · <a href="CHANGELOG.md">更新记录</a> · <a href="rust/README.md">开发说明</a></p>
+  <p><strong>框选一段文字，原地读你的书。</strong></p>
+  <p>简体中文 · <a href="README.en.md">English</a></p>
+  <p><a href="https://e1ement-chem.github.io/Chameleon-Reader/">官网演示</a> · <a href="https://github.com/e1ement-chem/Chameleon-Reader/releases/download/v1.0.1/Chameleon-Reader-1.0.1-Windows-x64-Setup.exe">下载安装版</a> · <a href="https://github.com/e1ement-chem/Chameleon-Reader/releases/download/v1.0.1/Chameleon-1.0-Windows-x64.zip">下载便携版</a> · <a href="https://github.com/e1ement-chem/Chameleon-Reader/releases/latest">全部下载</a></p>
 </div>
 
-![变色龙工作台，左边预览，右边逐行调整](rust/reports/reader-light.png)
+## 亮点
 
-## 下载
+### 变色龙模式
 
-| 文件 | 适用场景 |
-| --- | --- |
-| [Windows 安装包](https://github.com/e1ement-chem/Chameleon-Reader/releases/download/v1.0.0/Chameleon-Reader-1.0.0-Windows-x64-Setup.exe) | 日常使用。安装到当前用户目录，可创建快捷方式 |
-| [Windows 便携包](https://github.com/e1ement-chem/Chameleon-Reader/releases/download/v1.0.0/Chameleon-1.0-Windows-x64.zip) | 完整解压到可写目录，运行 `变色龙.exe` |
-| [完整离线源码](https://github.com/e1ement-chem/Chameleon-Reader/releases/download/v1.0.0/Chameleon-1.0-source.zip) | 含运行资源、锁定的 Windows 构建依赖和许可原文 |
+框选网页或文档里的正文，让小说沿用原来的字体、颜色和行距。标题、编号和图标可以保留。关掉阅读层，原文还在。
 
-建议使用 Windows 10 或 11 x64。安装版和便携版均含 OCR 模型、字体与书源组件。无需单独安装 Java。如系统提示缺少运行库，请安装 [Microsoft Visual C++ x64 运行库](https://aka.ms/vs/17/release/vc_redist.x64.exe)。升级前请先从托盘退出正在运行的旧版。
+<p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/chameleon.webp"><img src="docs/assets/chameleon.gif" width="700" alt="框选海滨考察日程的正文，保留原有标题和编号，原位显示小说段落"></picture></a></p>
 
-## 快速上手
+### 自由模仿模式
 
-1. 在书架里试读《西游记》，或导入 TXT、EPUB。在正文点选起读位置。
-2. 选择 **变色龙模式**，按 `Ctrl + Alt + S` 框选网页或文档中的正文。识别完成后原位阅读，原文件内容保持不变。
-3. 需要调整时，点击托盘图标或还原任务栏窗口即可进入工作台。用「手动分区（更准确）」拆开不同区域，或用「选择保留原图区域」保留图片和图标。
+从屏幕上采样喜欢的字体，拖一个阅读窗到合适的位置。字号、间距和透明度都能自己调。
 
-**自由模仿模式**可直接打开浮窗。把鼠标移到正文顶部或右键唤出工具栏。选择采样后框选喜欢的字体，也可以自己调字号、间距和透明度。
+<p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/free.webp"><img src="docs/assets/free.gif" width="700" alt="选取上方文字的样式，应用到下方阅读窗，再拖动窗口"></picture></a></p>
 
-![自由模仿模式](rust/reports/free-mode.png)
+## 功能
 
-**页面移动后**，阅读层会尝试自动跟随。若原文错位，在工作台点击「重吸附」即可重新定位并续读。页面大幅重排、被遮挡或出现相似段落时，可能需要重新框选。应用内「关于 → 使用文档」提供完整离线手册。
+- **本地书架**　导入 TXT、EPUB，点选正文决定起读位置，自动记住进度。
+- **书源搜索**　内置 [So Novel](https://github.com/freeok/so-novel)，支持搜索、试读和下载。
+- **排版微调**　逐行调整，用格式刷统一样式，保留指定区域的原图。
+- **场景记忆**　保存常用选区，恢复后接着读。页面移动时尝试自动跟随。
 
-## 常用按键
+## 开始阅读
 
-| 操作 | 默认按键 |
-| --- | --- |
-| 框选阅读 | `Ctrl + Alt + S` |
-| 向下翻页或滚动 | `Ctrl + ↑` |
-| 向上翻页或滚动 | `Ctrl + ↓` |
-| 原位微调 | `Ctrl + Alt + D` |
-| 在工作台重吸附，或恢复已保存场景 | `Ctrl + Alt + R` |
-| 隐藏或恢复 | `Alt + Z` |
-| 明确返回主页 | `Ctrl + O` |
+打开书架，选一本书或试读内置的《西游记》。选择变色龙模式后，在目标窗口按 `Ctrl + Alt + S` 框住正文。识别完成后，在选区内滚动即可翻页。
 
-在「设置 → 快捷键」可自定义或清空组合键。两组默认方向键仅在阅读期间启用。`Ctrl + O` 是全局快捷键，若与其他软件的打开文件功能冲突，可改为其他组合键。
+[使用指南](https://e1ement-chem.github.io/Chameleon-Reader/#guide) · [常见问题](https://e1ement-chem.github.io/Chameleon-Reader/#faq) · [更新记录](CHANGELOG.md) · [问题反馈](https://github.com/e1ement-chem/Chameleon-Reader/issues)
 
-## 书源和数据
+<a id="从源码构建"></a>
 
-从「书源」搜索书名或作者，选择试读或下载。章节未全部下载时，程序保留已完成的内容。可以从其他版本手动补章，也可以保留空章合并。下载目录在书源页底部更改。
+## 开发与许可
 
-本地书籍、识别和排版可离线使用。主动搜索、打开在线章节或下载时会访问对应书源。请遵守来源站的访问条件和作品许可。配置、书签和下载默认位于 `%LOCALAPPDATA%\Chameleon`。便携版也使用该目录。屏幕共享和录制工具对窗口保护的支持各异，使用前请在目标软件中确认效果。
+[从源码构建](rust/README.md#构建) · [完整离线源码](https://github.com/e1ement-chem/Chameleon-Reader/releases/download/v1.0.1/Chameleon-1.0-source.zip) · [第三方声明](THIRD_PARTY.md)
 
-## 从源码构建
+项目自有代码使用 [GPL-3.0-only](LICENSE)。感谢 [So Novel](https://github.com/freeok/so-novel)，其组件与适配器使用 [AGPL-3.0](rust/SoNovel/LICENSE)。
 
-完整源码包支持离线编译。通过 Git 克隆的工作区省略了大体积二进制资源。先从 [v1.0.0 Release](https://github.com/e1ement-chem/Chameleon-Reader/releases/tag/v1.0.0) 下载 `Chameleon-1.0-source.zip` 和同名 `.sha256`，放在一起。
+## Star 趋势
 
-在 Windows x64 上安装 Rust stable MSVC、Visual Studio C++ 生成工具、Windows SDK 和 Python 3.11+，然后从仓库根目录运行以下 PowerShell 命令。
-
-```powershell
-python -B -X utf8 .\rust\tools\restore_resources.py -Archive "$HOME\Downloads\Chameleon-1.0-source.zip"
-Set-Location rust
-cargo build --release --locked --bin chameleon
-cargo test --release --locked
-```
-
-资源恢复脚本会核验完整归档与所需文件，不会覆盖校验失败的现有文件。发布构建、安装包生成和验收方式见[开发说明](rust/README.md)。
-
-## 反馈和许可
-
-遇到问题时，请在 [Issues](https://github.com/e1ement-chem/Chameleon-Reader/issues) 提供 Windows 版本、显示缩放、复现步骤和预期结果。上传截图前请移除个人信息和工作内容。
-
-变色龙自有代码采用 [GNU GPL v3.0](LICENSE)（GPL-3.0-only）。感谢 [So Novel](https://github.com/freeok/so-novel) 项目。其组件和适配器采用 [GNU AGPL v3.0](rust/SoNovel/LICENSE)。模型、字体、字典、书籍、图标和其他素材保留各自权利，详见[第三方说明](THIRD_PARTY.md)。
+[![变色龙阅读器的 GitHub Star 趋势](https://e1ement-chem.github.io/Chameleon-Reader/assets/stars.svg)](https://github.com/e1ement-chem/Chameleon-Reader/stargazers)
