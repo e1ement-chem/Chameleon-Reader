@@ -1,6 +1,7 @@
 <div align="center">
   <img src="docs/assets/logo.png" width="84" alt="变色龙阅读器图标">
   <h1>变色龙阅读器</h1>
+  <p>追求极致隐藏的变色龙摸鱼阅读器</p>
   <p><strong>框选一段文字，原地读小说。</strong></p>
   <p>简体中文 · <a href="README.en.md">English</a></p>
   <p><a href="https://e1ement-chem.github.io/Chameleon-Reader/">官网演示</a> · <a href="https://github.com/e1ement-chem/Chameleon-Reader/releases/download/v1.0.1/Chameleon-Reader-1.0.1-Windows-x64-Setup.exe">下载安装版</a> · <a href="https://github.com/e1ement-chem/Chameleon-Reader/releases/download/v1.0.1/Chameleon-1.0-Windows-x64.zip">下载便携版</a> · <a href="https://github.com/e1ement-chem/Chameleon-Reader/releases/latest">全部下载</a></p>
@@ -19,8 +20,6 @@
 先框选蓝色粗体标题，再框选宋体正文。阅读窗里的同一段小说会跟着切换字形、颜色和换行位置。
 
 <p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/?demo=free#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/free.webp"><img src="docs/assets/free.gif" width="740" alt="自由阅读窗先后采样网页的蓝色粗体标题和宋体正文，同一段小说重新折行"></picture></a></p>
-
-画面来自 1.0.1 实测，前两例逐行换文。光标和操作时长仅作演示。
 
 ## 功能一览
 

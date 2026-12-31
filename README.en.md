@@ -1,6 +1,7 @@
 <div align="center">
   <img src="docs/assets/logo.png" alt="Chameleon Reader icon" width="84">
   <h1>Chameleon Reader</h1>
+  <p>A discreet reader that blends into your workday.</p>
   <p><strong>Pick a spot on your screen. Read a novel right there.</strong></p>
   <p><a href="README.md">简体中文</a> · English</p>
   <p><a href="https://e1ement-chem.github.io/Chameleon-Reader/?lang=en">Live demo</a> · <a href="https://github.com/e1ement-chem/Chameleon-Reader/releases/download/v1.0.1/Chameleon-Reader-1.0.1-Windows-x64-Setup.exe">Windows installer</a> · <a href="https://github.com/e1ement-chem/Chameleon-Reader/releases/download/v1.0.1/Chameleon-1.0-Windows-x64.zip">Portable ZIP</a> · <a href="https://github.com/e1ement-chem/Chameleon-Reader/releases/latest">All downloads</a></p>
@@ -19,8 +20,6 @@
 Sample a bold blue heading, then a SimSun paragraph. The same passage changes type, color and line breaks to match each sample.
 
 <p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/?lang=en&amp;demo=free#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/free.webp"><img src="docs/assets/free.gif" width="740" alt="A floating reader reflows the same passage after sampling two different styles from a web page"></picture></a></p>
-
-Rendered with 1.0.1. The first two examples use line-by-line replacements. Cursor movements and timing are illustrative.
 
 ## Features
 
