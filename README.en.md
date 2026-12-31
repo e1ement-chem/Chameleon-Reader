@@ -11,6 +11,8 @@
 
 ### Replace text in place
 
+Select any area on your screen. Chameleon automatically detects the font, spacing and styling, then replaces the text in place.
+
 <p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/?lang=en&amp;demo=readme#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme.webp"><img src="docs/assets/readme.gif" width="740" alt="Replacing mixed styles on a web page"></picture></a></p>
 
 <p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/?lang=en&amp;demo=document#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/document.webp"><img src="docs/assets/document.gif" width="740" alt="Replacing headings, paragraphs and underlined text in a document"></picture></a></p>

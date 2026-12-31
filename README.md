@@ -11,6 +11,8 @@
 
 ### 原位变色修改替换
 
+随意截图框选区域，自动识别字体、间距、样式等，原地替换文字。
+
 <p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/?demo=readme#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/readme.webp"><img src="docs/assets/readme.gif" width="740" alt="网页中多行不同样式的文字原位换成小说"></picture></a></p>
 
 <p align="center"><a href="https://e1ement-chem.github.io/Chameleon-Reader/?demo=document#features"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/document.webp"><img src="docs/assets/document.gif" width="740" alt="文档中按原有标题、正文和下划线样式换文"></picture></a></p>
