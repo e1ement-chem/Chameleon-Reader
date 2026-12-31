@@ -126,16 +126,28 @@ try {
         preserved_data=$true
         protected_existing_folder=$true
     } | ConvertTo-Json
-    if ($Report) { [IO.File]::WriteAllText($ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Report), $summary, [Text.UTF8Encoding]::new($false)) }
-    Write-Output $summary
 } finally {
     if (Test-Path -LiteralPath $key) { Remove-Item -LiteralPath $key -ErrorAction Stop }
-    $resolved = (Resolve-Path -LiteralPath $test).Path
-    if ($id -notmatch '^CR-Check-[0-9a-f]{32}$' -or $resolved -ne $test -or
-        [IO.Path]::GetDirectoryName($resolved) -ne $work -or
-        ((Get-Item -LiteralPath $resolved).Attributes -band [IO.FileAttributes]::ReparsePoint) -or
-        (Get-ChildItem -LiteralPath $resolved -Force -Recurse -Attributes ReparsePoint)) {
-        throw 'Temporary directory could not be validated'
+    # Windows can briefly keep the last installer image open after process exit.
+    for ($attempt = 0; ; $attempt++) {
+        $resolved = (Resolve-Path -LiteralPath $test).Path
+        if ($id -notmatch '^CR-Check-[0-9a-f]{32}$' -or $resolved -ne $test -or
+            [IO.Path]::GetFileName($resolved) -ne $id -or
+            [IO.Path]::GetDirectoryName($resolved) -ne $work -or
+            ((Get-Item -LiteralPath $resolved).Attributes -band [IO.FileAttributes]::ReparsePoint) -or
+            (Get-ChildItem -LiteralPath $resolved -Force -Recurse -Attributes ReparsePoint)) {
+            throw 'Temporary directory could not be validated'
+        }
+        try {
+            [IO.Directory]::Delete($resolved, $true)
+            break
+        } catch [IO.IOException] {
+            # Retry only ERROR_SHARING_VIOLATION and ERROR_LOCK_VIOLATION.
+            $code = $_.Exception.GetBaseException().HResult
+            if ($code -notin 0x80070020, 0x80070021 -or $attempt -ge 40) { throw }
+            Start-Sleep -Milliseconds 250
+        }
     }
-    [IO.Directory]::Delete($resolved, $true)
 }
+if ($Report) { [IO.File]::WriteAllText($ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Report), $summary, [Text.UTF8Encoding]::new($false)) }
+Write-Output $summary
