@@ -1,0 +1,12 @@
+{
+  "renderer": "4.0.0 archive before the native width transform",
+  "edge": "159.0.4402.78",
+  "oversampling": 8,
+  "compiler_library_sha256": "60f44bb2a9992183d1f715db1887f3ac516db1246dfa56f6a28d6ec7976732a3",
+  "pens_sha256": "31b2d88a3dbc7dc9a585b0026d538912a7d590e02dc62157ab35acc902186ded",
+  "checksums": {
+    "v4.png": "94d877cf0ef473284e4e9f58e901c5e13a51066c7bef1be7e3ab1910ded59cf1",
+    "coverage.png": "f13ab639fe47cfd32870f3eb007991d36a8f748cf495da7481bb62a348314c39",
+    "cases.json": "7d72d4dca9507a9fc8f9ca77419266e8405eeea95219641df1c9a2e3821e938c"
+  }
+}

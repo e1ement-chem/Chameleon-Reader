@@ -1,0 +1,91 @@
+{
+  "tests": 427,
+  "skipped": 35,
+  "run": {
+    "worker_sha256": "52ea1b241cd4a20071a232638633e131a58efc813cc82b0d4f08e6d3679ba912",
+    "legacy_fixture_pacing_skipped": false,
+    "elapsed_ms": 8317.3,
+    "under_minute": true,
+    "chapters_per_second": 180.35,
+    "bytes": 4831893,
+    "mib": 4.608,
+    "txt_sha256": "01965ed6fd6e42a80890f5f4d93af714a749319927209d4cd133214ad2436dfb",
+    "chapters_verified": 1500,
+    "workers": 100,
+    "peak_concurrency": 29,
+    "connections": 29,
+    "chapter_requests": 1500,
+    "completed_before_first": 215,
+    "out_of_order": true,
+    "first_request_ms": 695.1,
+    "first_response_ms": 799.5,
+    "first_progress_ms": 812.1,
+    "first_written_ms": 1882.5,
+    "progress_frames": 1501,
+    "progress": [
+      {
+        "second": 1,
+        "responses": 38,
+        "done": 38,
+        "written": 0
+      },
+      {
+        "second": 2,
+        "responses": 239,
+        "done": 239,
+        "written": 237
+      },
+      {
+        "second": 5,
+        "responses": 839,
+        "done": 839,
+        "written": 837
+      }
+    ],
+    "last_frame": {
+      "kind": "progress",
+      "done": 1500,
+      "written": 1500,
+      "failed": 0,
+      "total": 1500,
+      "workers": 100,
+      "bytes": 4831893,
+      "requests": 1500,
+      "elapsedMs": 7631,
+      "chaptersPerSec": 196.6
+    }
+  },
+  "switches": 8,
+  "relocations": 22,
+  "updated": 16,
+  "flow": {
+    "ok": true,
+    "direct_download": true,
+    "review_before_merge": true,
+    "manual_repair": true,
+    "blank_merge": true,
+    "custom_directory": true,
+    "restart_pending": true,
+    "parallel_test": {
+      "cold_ms": 551,
+      "preview_ms": [
+        17.0,
+        2.7,
+        2.2
+      ],
+      "bulk_ms": 518,
+      "chapters": 24,
+      "max_parallel": 5,
+      "limit": 5
+    },
+    "version": "1.12.1",
+    "engine_sha256": "d0f3ee4c9bcbb94f51aff27f16ec728b7ee2b09ece76b80206ac74a1beadedb9",
+    "worker_sha256": "52ea1b241cd4a20071a232638633e131a58efc813cc82b0d4f08e6d3679ba912",
+    "fixture": "synthetic",
+    "external_requests": false,
+    "chapters": 3,
+    "copies": 1,
+    "cancelled_clean": true,
+    "previous_reading_intact": true
+  }
+}

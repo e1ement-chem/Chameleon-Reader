@@ -1,0 +1,10 @@
+# Byte-exact resource and fixture locks are shared by all platforms.
+* -text
+*.rs diff=rust
+*.py diff=python
+*.png binary
+*.ico binary
+*.webp binary
+*.bin binary
+*.class binary
+*.zip binary

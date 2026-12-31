@@ -1,0 +1,587 @@
+{
+  "cases": [
+    {
+      "id": "holdout",
+      "rows": [
+        {
+          "ocr": "待办事项预算确认优先处理。",
+          "detected": 1,
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 1932,
+              "exact": 1.0
+            },
+            "proof_text": {
+              "different": 0,
+              "ink": 1776,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 0,
+              "ink": 1714,
+              "exact": 1.0
+            },
+            "auto_text": {
+              "different": 0,
+              "ink": 1558,
+              "exact": 1.0
+            },
+            "match": {
+              "different": 0,
+              "ink": 1714,
+              "exact": 1.0
+            },
+            "same": {
+              "different": 0,
+              "ink": 1932,
+              "exact": 1.0
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        },
+        {
+          "ocr": "周会纪要已经发布，点击查看详情>",
+          "detected": 1,
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 66,
+              "ink": 2055,
+              "exact": 0.9678832116788321
+            },
+            "proof_text": {
+              "different": 61,
+              "ink": 1843,
+              "exact": 0.9669017905588714
+            },
+            "auto": {
+              "different": 2412,
+              "ink": 2742,
+              "exact": 0.12035010940919033
+            },
+            "auto_text": {
+              "different": 2372,
+              "ink": 2530,
+              "exact": 0.06245059288537547
+            },
+            "match": {
+              "different": 100,
+              "ink": 2257,
+              "exact": 0.9556933983163491
+            },
+            "same": {
+              "different": 2409,
+              "ink": 2723,
+              "exact": 0.1153139919206757
+            }
+          },
+          "icons_preserved": [
+            true,
+            false
+          ]
+        },
+        {
+          "ocr": "归档目录人员名单与采购表格",
+          "detected": 1,
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 1834,
+              "exact": 1.0
+            },
+            "proof_text": {
+              "different": 0,
+              "ink": 1619,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 0,
+              "ink": 2052,
+              "exact": 1.0
+            },
+            "auto_text": {
+              "different": 0,
+              "ink": 1837,
+              "exact": 1.0
+            },
+            "match": {
+              "different": 0,
+              "ink": 2052,
+              "exact": 1.0
+            },
+            "same": {
+              "different": 0,
+              "ink": 1834,
+              "exact": 1.0
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        },
+        {
+          "ocr": "审批状态已确认　更新于上午八点",
+          "detected": 1,
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 1718,
+              "exact": 1.0
+            },
+            "proof_text": {
+              "different": 0,
+              "ink": 1456,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 0,
+              "ink": 1763,
+              "exact": 1.0
+            },
+            "auto_text": {
+              "different": 0,
+              "ink": 1501,
+              "exact": 1.0
+            },
+            "match": {
+              "different": 0,
+              "ink": 1763,
+              "exact": 1.0
+            },
+            "same": {
+              "different": 0,
+              "ink": 1718,
+              "exact": 1.0
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        },
+        {
+          "ocr": "系统主题备用样式还原设置",
+          "detected": 1,
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 2177,
+              "exact": 1.0
+            },
+            "proof_text": {
+              "different": 0,
+              "ink": 2137,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 1204,
+              "ink": 2597,
+              "exact": 0.5363881401617251
+            },
+            "auto_text": {
+              "different": 1204,
+              "ink": 2557,
+              "exact": 0.5291357059053579
+            },
+            "match": {
+              "different": 1204,
+              "ink": 2597,
+              "exact": 0.5363881401617251
+            },
+            "same": {
+              "different": 0,
+              "ink": 2177,
+              "exact": 1.0
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        },
+        {
+          "ocr": "请核对 Main file 的配置。",
+          "detected": 1,
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 6,
+              "ink": 1417,
+              "exact": 0.9957657021877205
+            },
+            "proof_text": {
+              "different": 6,
+              "ink": 1369,
+              "exact": 0.9956172388604821
+            },
+            "auto": {
+              "different": 263,
+              "ink": 1413,
+              "exact": 0.8138711960368011
+            },
+            "auto_text": {
+              "different": 209,
+              "ink": 1359,
+              "exact": 0.8462104488594555
+            },
+            "match": {
+              "different": 263,
+              "ink": 1413,
+              "exact": 0.8138711960368011
+            },
+            "same": {
+              "different": 6,
+              "ink": 1417,
+              "exact": 0.9957657021877205
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        },
+        {
+          "ocr": "站点入口基础服务访问记录",
+          "detected": 1,
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 1717,
+              "exact": 1.0
+            },
+            "proof_text": {
+              "different": 0,
+              "ink": 1637,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 0,
+              "ink": 1729,
+              "exact": 1.0
+            },
+            "auto_text": {
+              "different": 0,
+              "ink": 1649,
+              "exact": 1.0
+            },
+            "match": {
+              "different": 0,
+              "ink": 1729,
+              "exact": 1.0
+            },
+            "same": {
+              "different": 0,
+              "ink": 1717,
+              "exact": 1.0
+            }
+          },
+          "icons_preserved": [
+            true,
+            true
+          ]
+        }
+      ],
+      "seconds": 10.0087733
+    },
+    {
+      "id": "holdout-125",
+      "rows": [
+        {
+          "ocr": "待办事项预算确认优先处理。",
+          "detected": 1,
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 2,
+              "ink": 3122,
+              "exact": 0.9993593850096092
+            },
+            "proof_text": {
+              "different": 2,
+              "ink": 2887,
+              "exact": 0.9993072393488049
+            },
+            "auto": {
+              "different": 2,
+              "ink": 2829,
+              "exact": 0.999293036408625
+            },
+            "auto_text": {
+              "different": 2,
+              "ink": 2594,
+              "exact": 0.9992289899768697
+            },
+            "match": {
+              "different": 2,
+              "ink": 2829,
+              "exact": 0.999293036408625
+            },
+            "same": {
+              "different": 2,
+              "ink": 3122,
+              "exact": 0.9993593850096092
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        },
+        {
+          "ocr": "周会纪要已经发布，点击查看详情",
+          "detected": 1,
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 19,
+              "ink": 3260,
+              "exact": 0.9941717791411043
+            },
+            "proof_text": {
+              "different": 19,
+              "ink": 2908,
+              "exact": 0.9934662998624484
+            },
+            "auto": {
+              "different": 31,
+              "ink": 3440,
+              "exact": 0.9909883720930233
+            },
+            "auto_text": {
+              "different": 31,
+              "ink": 3088,
+              "exact": 0.989961139896373
+            },
+            "match": {
+              "different": 31,
+              "ink": 3440,
+              "exact": 0.9909883720930233
+            },
+            "same": {
+              "different": 19,
+              "ink": 3260,
+              "exact": 0.9941717791411043
+            }
+          },
+          "icons_preserved": [
+            true,
+            true
+          ]
+        },
+        {
+          "ocr": "归档目录人员名单与采购表格",
+          "detected": 1,
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 2,
+              "ink": 2741,
+              "exact": 0.9992703392922291
+            },
+            "proof_text": {
+              "different": 2,
+              "ink": 2374,
+              "exact": 0.9991575400168492
+            },
+            "auto": {
+              "different": 2,
+              "ink": 3090,
+              "exact": 0.9993527508090615
+            },
+            "auto_text": {
+              "different": 2,
+              "ink": 2723,
+              "exact": 0.9992655159750276
+            },
+            "match": {
+              "different": 2,
+              "ink": 3090,
+              "exact": 0.9993527508090615
+            },
+            "same": {
+              "different": 2,
+              "ink": 2741,
+              "exact": 0.9992703392922291
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        },
+        {
+          "ocr": "审批状态已确认　更新于上午八点",
+          "detected": 1,
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 2516,
+              "exact": 1.0
+            },
+            "proof_text": {
+              "different": 0,
+              "ink": 2116,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 0,
+              "ink": 2728,
+              "exact": 1.0
+            },
+            "auto_text": {
+              "different": 0,
+              "ink": 2328,
+              "exact": 1.0
+            },
+            "match": {
+              "different": 0,
+              "ink": 2728,
+              "exact": 1.0
+            },
+            "same": {
+              "different": 0,
+              "ink": 2516,
+              "exact": 1.0
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        },
+        {
+          "ocr": "系统主题备用样式还原设置",
+          "detected": 1,
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 885,
+              "ink": 3279,
+              "exact": 0.7301006404391583
+            },
+            "proof_text": {
+              "different": 885,
+              "ink": 3195,
+              "exact": 0.7230046948356808
+            },
+            "auto": {
+              "different": 3354,
+              "ink": 4191,
+              "exact": 0.199713672154617
+            },
+            "auto_text": {
+              "different": 3354,
+              "ink": 4107,
+              "exact": 0.18334550766983204
+            },
+            "match": {
+              "different": 2882,
+              "ink": 3895,
+              "exact": 0.26007702182284975
+            },
+            "same": {
+              "different": 3000,
+              "ink": 3819,
+              "exact": 0.21445404556166536
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        },
+        {
+          "ocr": "请核对 Main file 的配置。",
+          "detected": 1,
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 2,
+              "ink": 2066,
+              "exact": 0.9990319457889641
+            },
+            "proof_text": {
+              "different": 2,
+              "ink": 1988,
+              "exact": 0.9989939637826962
+            },
+            "auto": {
+              "different": 391,
+              "ink": 2159,
+              "exact": 0.8188976377952756
+            },
+            "auto_text": {
+              "different": 308,
+              "ink": 2076,
+              "exact": 0.8516377649325626
+            },
+            "match": {
+              "different": 391,
+              "ink": 2159,
+              "exact": 0.8188976377952756
+            },
+            "same": {
+              "different": 2,
+              "ink": 2066,
+              "exact": 0.9990319457889641
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        },
+        {
+          "ocr": "站点入口基础服务访问记录",
+          "detected": 1,
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 2,
+              "ink": 2748,
+              "exact": 0.9992721979621543
+            },
+            "proof_text": {
+              "different": 2,
+              "ink": 2601,
+              "exact": 0.9992310649750096
+            },
+            "auto": {
+              "different": 2,
+              "ink": 2849,
+              "exact": 0.9992979992979993
+            },
+            "auto_text": {
+              "different": 2,
+              "ink": 2702,
+              "exact": 0.999259807549963
+            },
+            "match": {
+              "different": 2,
+              "ink": 2849,
+              "exact": 0.9992979992979993
+            },
+            "same": {
+              "different": 2,
+              "ink": 2748,
+              "exact": 0.9992721979621543
+            }
+          },
+          "icons_preserved": [
+            true,
+            true
+          ]
+        }
+      ],
+      "seconds": 13.1618849
+    }
+  ],
+  "sha256": {
+    "cases.json": "621a2d335f4ca855d9cc6bcae01f8bb704c88f3f87ce0812d13a1d4ce63b8d04",
+    "holdout-125.png": "f0beb4f29a160d0bc4cd4d5963a390e95d16bf91570c40a3b3c64b1ed6a064dc",
+    "holdout-125.target.png": "6e358d75f260eb34fca67f3be6b8f9105691c974dd43b1c0871b4cabfa820b19",
+    "holdout.png": "19f93fa020ed0fe32ef862cf4c909bac3bc9b4c2d194df563e0795683cc6bbff",
+    "holdout.target.png": "d1c3944d8453149d20e3dcef9f3bc0941b3191d4a5e383780cda1b51ab0ecedd"
+  }
+}

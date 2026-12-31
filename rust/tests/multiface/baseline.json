@@ -1,0 +1,886 @@
+{
+  "manifest_sha256": "93910e81ba90e34a08dda008ba9a35caddd2566de18ad08928f6b033e9cfa8a8",
+  "build": "2.1.2, before multi-face search",
+  "cases": [
+    {
+      "id": "office",
+      "detected": 8,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "需求进度 Release 已发布",
+          "correct": true,
+          "redraw": {
+            "ink": 1076,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 1165,
+            "different": 248
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "系统配置 Python 运行正常",
+          "correct": true,
+          "redraw": {
+            "ink": 1232,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 1453,
+            "different": 838
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "任务名称 Project 版本记录",
+          "correct": true,
+          "redraw": {
+            "ink": 1206,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 1270,
+            "different": 344
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "资料库 Network导出数据",
+          "correct": false,
+          "redraw": {
+            "ink": 1158,
+            "different": 130
+          },
+          "replacement": {
+            "ink": 1464,
+            "different": 1026
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "申请类型 Workflows 已归档",
+          "correct": true,
+          "redraw": {
+            "ink": 1136,
+            "different": 374
+          },
+          "replacement": {
+            "ink": 1348,
+            "different": 1058
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "状态 Desktop 已保存 Public",
+          "correct": true,
+          "redraw": {
+            "ink": 1156,
+            "different": 175
+          },
+          "replacement": {
+            "ink": 1271,
+            "different": 911
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "已同步到 Windows 系统",
+          "correct": true,
+          "redraw": {
+            "ink": 1004,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 1018,
+            "different": 332
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "下载中心2026最新消息",
+          "correct": false,
+          "redraw": {
+            "ink": 1211,
+            "different": 169
+          },
+          "replacement": {
+            "ink": 1292,
+            "different": 729
+          }
+        }
+      ]
+    },
+    {
+      "id": "board",
+      "detected": 8,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "需求进度 Release 已发布",
+          "correct": true,
+          "redraw": {
+            "ink": 1315,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 1427,
+            "different": 637
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "系统配置 Python 运行正常",
+          "correct": true,
+          "redraw": {
+            "ink": 1758,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 2009,
+            "different": 1035
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "任务名称 Project 版本记录",
+          "correct": true,
+          "redraw": {
+            "ink": 1534,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 1568,
+            "different": 549
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "资料库Network导出数据",
+          "correct": false,
+          "redraw": {
+            "ink": 1385,
+            "different": 161
+          },
+          "replacement": {
+            "ink": 1760,
+            "different": 1181
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "申请类型 Workflows 已归档",
+          "correct": true,
+          "redraw": {
+            "ink": 1217,
+            "different": 267
+          },
+          "replacement": {
+            "ink": 1583,
+            "different": 1282
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "状态 Desktop 已保存 Public",
+          "correct": true,
+          "redraw": {
+            "ink": 1342,
+            "different": 247
+          },
+          "replacement": {
+            "ink": 1501,
+            "different": 1087
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "已同步到 Windows 系统",
+          "correct": true,
+          "redraw": {
+            "ink": 1172,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 1374,
+            "different": 790
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "下载中心 2026 最新消息",
+          "correct": true,
+          "redraw": {
+            "ink": 1384,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 1302,
+            "different": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "headline",
+      "detected": 8,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "需求进度 Release 已发布",
+          "correct": true,
+          "redraw": {
+            "ink": 1765,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 1846,
+            "different": 476
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "系统配置 Python 运行正常",
+          "correct": true,
+          "redraw": {
+            "ink": 2308,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 2629,
+            "different": 1350
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "任务名称 Project 版本记录",
+          "correct": true,
+          "redraw": {
+            "ink": 1928,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 2013,
+            "different": 592
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "资料库 Network 导出数据",
+          "correct": true,
+          "redraw": {
+            "ink": 2047,
+            "different": 1660
+          },
+          "replacement": {
+            "ink": 2431,
+            "different": 2317
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "申请类型 Workflows 已归档",
+          "correct": true,
+          "redraw": {
+            "ink": 1676,
+            "different": 319
+          },
+          "replacement": {
+            "ink": 1874,
+            "different": 1097
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "状态 Desktop 已保存 Public",
+          "correct": true,
+          "redraw": {
+            "ink": 1733,
+            "different": 285
+          },
+          "replacement": {
+            "ink": 2012,
+            "different": 1473
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "已同步到 Windows 系统",
+          "correct": true,
+          "redraw": {
+            "ink": 1511,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 1545,
+            "different": 505
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "下载中心 2026最新消息",
+          "correct": false,
+          "redraw": {
+            "ink": 1672,
+            "different": 131
+          },
+          "replacement": {
+            "ink": 1702,
+            "different": 856
+          }
+        }
+      ]
+    },
+    {
+      "id": "windows",
+      "detected": 8,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "需求进度 Release 已发布",
+          "correct": true,
+          "redraw": {
+            "ink": 1302,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 1473,
+            "different": 688
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "系统配置 Python 运行正常",
+          "correct": true,
+          "redraw": {
+            "ink": 1764,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 1973,
+            "different": 1002
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "任务名称 Project 版本记录",
+          "correct": true,
+          "redraw": {
+            "ink": 1493,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 1499,
+            "different": 175
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "资料库Network导出数据",
+          "correct": false,
+          "redraw": {
+            "ink": 1451,
+            "different": 158
+          },
+          "replacement": {
+            "ink": 1619,
+            "different": 959
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "申请类型 Workflows 已归档",
+          "correct": true,
+          "redraw": {
+            "ink": 1274,
+            "different": 270
+          },
+          "replacement": {
+            "ink": 1380,
+            "different": 1010
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "状态Desktop 已保存 Public",
+          "correct": false,
+          "redraw": {
+            "ink": 1333,
+            "different": 251
+          },
+          "replacement": {
+            "ink": 1674,
+            "different": 1279
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "已同步到 Windows 系统",
+          "correct": true,
+          "redraw": {
+            "ink": 1185,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 1264,
+            "different": 657
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "下载中心 2026 最新消息",
+          "correct": true,
+          "redraw": {
+            "ink": 1422,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 1382,
+            "different": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "latin",
+      "detected": 8,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "Project Archive",
+          "correct": true,
+          "redraw": {
+            "ink": 679,
+            "different": 364
+          },
+          "replacement": {
+            "ink": 867,
+            "different": 823
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "Monthly Report",
+          "correct": true,
+          "redraw": {
+            "ink": 913,
+            "different": 566
+          },
+          "replacement": {
+            "ink": 896,
+            "different": 713
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "Client Settings",
+          "correct": true,
+          "redraw": {
+            "ink": 770,
+            "different": 484
+          },
+          "replacement": {
+            "ink": 991,
+            "different": 981
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "Shipments Today",
+          "correct": true,
+          "redraw": {
+            "ink": 740,
+            "different": 310
+          },
+          "replacement": {
+            "ink": 635,
+            "different": 423
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "Release Notes",
+          "correct": true,
+          "redraw": {
+            "ink": 694,
+            "different": 357
+          },
+          "replacement": {
+            "ink": 707,
+            "different": 450
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "Annual Report",
+          "correct": true,
+          "redraw": {
+            "ink": 793,
+            "different": 553
+          },
+          "replacement": {
+            "ink": 760,
+            "different": 667
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "Review Schedule",
+          "correct": true,
+          "redraw": {
+            "ink": 872,
+            "different": 627
+          },
+          "replacement": {
+            "ink": 1058,
+            "different": 977
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "Active Files",
+          "correct": true,
+          "redraw": {
+            "ink": 705,
+            "different": 364
+          },
+          "replacement": {
+            "ink": 995,
+            "different": 905
+          }
+        }
+      ]
+    },
+    {
+      "id": "zoom",
+      "detected": 8,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "Project Archive",
+          "correct": true,
+          "redraw": {
+            "ink": 846,
+            "different": 466
+          },
+          "replacement": {
+            "ink": 1074,
+            "different": 1006
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "Monthly Report",
+          "correct": true,
+          "redraw": {
+            "ink": 1069,
+            "different": 876
+          },
+          "replacement": {
+            "ink": 1133,
+            "different": 1071
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "Client Settings",
+          "correct": true,
+          "redraw": {
+            "ink": 944,
+            "different": 510
+          },
+          "replacement": {
+            "ink": 1262,
+            "different": 1254
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "Shipments Today",
+          "correct": true,
+          "redraw": {
+            "ink": 857,
+            "different": 418
+          },
+          "replacement": {
+            "ink": 762,
+            "different": 579
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "Release Notes",
+          "correct": true,
+          "redraw": {
+            "ink": 877,
+            "different": 376
+          },
+          "replacement": {
+            "ink": 959,
+            "different": 876
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "Annual Report",
+          "correct": true,
+          "redraw": {
+            "ink": 976,
+            "different": 417
+          },
+          "replacement": {
+            "ink": 858,
+            "different": 630
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "Review Schedule",
+          "correct": true,
+          "redraw": {
+            "ink": 1199,
+            "different": 540
+          },
+          "replacement": {
+            "ink": 1483,
+            "different": 1415
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "Active Files",
+          "correct": true,
+          "redraw": {
+            "ink": 793,
+            "different": 436
+          },
+          "replacement": {
+            "ink": 1127,
+            "different": 1005
+          }
+        }
+      ]
+    },
+    {
+      "id": "opacity",
+      "detected": 8,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "需求进度Release已发布",
+          "correct": false,
+          "redraw": {
+            "ink": 1079,
+            "different": 450
+          },
+          "replacement": {
+            "ink": 1171,
+            "different": 607
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "系统配置 Python 运行正常",
+          "correct": true,
+          "redraw": {
+            "ink": 1233,
+            "different": 443
+          },
+          "replacement": {
+            "ink": 1412,
+            "different": 1023
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "任务名称 Project 版本记录",
+          "correct": true,
+          "redraw": {
+            "ink": 1214,
+            "different": 292
+          },
+          "replacement": {
+            "ink": 1290,
+            "different": 629
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "资料库Network导出数据",
+          "correct": false,
+          "redraw": {
+            "ink": 1155,
+            "different": 507
+          },
+          "replacement": {
+            "ink": 1392,
+            "different": 1146
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "申请类型 Workflows 已归档",
+          "correct": true,
+          "redraw": {
+            "ink": 1124,
+            "different": 512
+          },
+          "replacement": {
+            "ink": 1256,
+            "different": 950
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "状态Desktop 已保存 Public",
+          "correct": false,
+          "redraw": {
+            "ink": 1204,
+            "different": 507
+          },
+          "replacement": {
+            "ink": 1359,
+            "different": 979
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "已同步到Windows系统",
+          "correct": false,
+          "redraw": {
+            "ink": 1007,
+            "different": 465
+          },
+          "replacement": {
+            "ink": 1063,
+            "different": 753
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "下载中心2026最新消息",
+          "correct": false,
+          "redraw": {
+            "ink": 1205,
+            "different": 471
+          },
+          "replacement": {
+            "ink": 1261,
+            "different": 863
+          }
+        }
+      ]
+    },
+    {
+      "id": "gray",
+      "detected": 8,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "Project Archive",
+          "correct": true,
+          "redraw": {
+            "ink": 719,
+            "different": 628
+          },
+          "replacement": {
+            "ink": 919,
+            "different": 876
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "MonthlyReport",
+          "correct": false,
+          "redraw": {
+            "ink": 901,
+            "different": 780
+          },
+          "replacement": {
+            "ink": 956,
+            "different": 912
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "Client Settings",
+          "correct": true,
+          "redraw": {
+            "ink": 797,
+            "different": 718
+          },
+          "replacement": {
+            "ink": 1057,
+            "different": 1052
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "Shipments Today",
+          "correct": true,
+          "redraw": {
+            "ink": 821,
+            "different": 342
+          },
+          "replacement": {
+            "ink": 717,
+            "different": 416
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "Release Notes",
+          "correct": true,
+          "redraw": {
+            "ink": 728,
+            "different": 284
+          },
+          "replacement": {
+            "ink": 748,
+            "different": 353
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "Annual Report",
+          "correct": true,
+          "redraw": {
+            "ink": 863,
+            "different": 371
+          },
+          "replacement": {
+            "ink": 747,
+            "different": 545
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "Review Schedule",
+          "correct": true,
+          "redraw": {
+            "ink": 967,
+            "different": 769
+          },
+          "replacement": {
+            "ink": 1241,
+            "different": 1222
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "Active Files",
+          "correct": true,
+          "redraw": {
+            "ink": 708,
+            "different": 667
+          },
+          "replacement": {
+            "ink": 1002,
+            "different": 993
+          }
+        }
+      ]
+    }
+  ]
+}

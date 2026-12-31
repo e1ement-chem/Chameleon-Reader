@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>变色龙 5.1 · 行内样式与图标</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182d36;background:#f3f6f5;font:14px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1496px;margin:auto;padding:30px 32px 52px}header,.bar,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(25px,2.2vw,36px);line-height:1.25;margin:8px 0 12px;letter-spacing:.01em}h2{font-size:18px;margin:0 0 8px}p{margin:5px 0}
+small,.muted{color:#526a71;font-size:13px}.brand{font-size:13px;font-weight:650;letter-spacing:.14em;color:#04765e}
+.scores,.pair{display:grid;gap:14px;margin:20px 0}.scores{grid-template-columns:repeat(4,minmax(0,1fr))}.pair{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:14px}
+section,.tile{background:#fff;border:1px solid #dde5e3;border-radius:16px;box-shadow:0 1px 2px #183b3010;padding:18px 20px}
+.tile strong{font-size:29px;font-weight:670;line-height:1.5;display:block;font-variant-numeric:tabular-nums;color:#00694f}
+.bad,.tile strong.bad{color:#b74521}button,select{font:inherit;color:inherit;background:white;border:1px solid #d2dedb;padding:6px 12px;border-radius:8px;cursor:pointer}
+button:hover,select:hover{background:#eaf3ef}button.on{background:#135c50;color:white;border-color:#135c50}
+.flex{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.bar{margin-top:24px}
+.preview{background:white;border-radius:14px;border:1px solid #dae4e2;overflow:hidden}
+.caption{min-height:54px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 16px;background:#f8fbfa;border-bottom:1px solid #dce6e3;font-weight:600}
+.stage{position:relative;margin:auto;max-width:100%}img{width:100%;display:block}svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin:0 0 14px}.legend span:before,.swatch{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;background:var(--c)}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:13px;font-variant-numeric:tabular-nums;text-align:right}td,th{padding:9px 10px;border-bottom:1px solid #ebefee}th{color:#56706f;font-weight:550;background:#f8faf9}
+td:nth-child(2),th:nth-child(2){text-align:left}tbody tr:last-child td{border:0}tbody tr{cursor:pointer}tbody tr:hover{background:#eef6f3}tbody tr.picked{background:#e3f3ed;color:#0f5747}
+.scroll{overflow:auto}.detail{border-radius:12px;background:#f5f8f7;margin:14px 0 0;padding:15px 18px}.detail b{color:#105c51}
+.chip{display:inline-flex;align-items:center;gap:7px;border:1px solid #dae4e2;border-radius:8px;padding:5px 9px;background:white;white-space:pre-wrap}
+.chip i{display:inline-block;width:12px;height:12px;border-radius:3px}.chip small{font-size:12px}
+details{margin:18px 0}summary{cursor:pointer;font-weight:600}li{margin:5px 0}
+code{font:13px/1.65 Consolas,monospace;word-break:break-all}.fine{font-size:12px;color:#526a71}
+@media(max-width:1020px){main{padding:18px}.scores{grid-template-columns:repeat(2,minmax(0,1fr))}.pair{grid-template-columns:1fr}}
+@media(max-width:600px){main{padding:13px}section,.tile{padding:12px}.scores{gap:8px}.tile strong{font-size:22px}.tile small{font-size:11px}}
+</style>
+<main>
+<header><div>
+<div class="brand">变色龙 5.1　/　离线验证</div>
+<h1>一行文字里的字体、链接与图标</h1>
+<p class="muted">比较浏览器原图、独立目标图与实际换文。选择图片下方的文字行，查看它的样式区间。</p>
+</div><select id="scale" aria-label="截图缩放"><option value="1">浏览器 100%</option><option value="1.25">浏览器 125%</option></select></header>
+<div class="scores" id="scores"></div>
+<div class="bar"><div id="filters" class="flex"></div><div class="flex"><label><input type="checkbox" id="boxes" checked> 标记区间</label><label><input type="checkbox" id="zoom"> 放大到栏宽</label></div></div>
+<div class="pair">
+<div class="preview"><div class="caption"><span id="left-title">浏览器原图</span><small id="size"></small></div><div class="stage" id="a"><img id="left" alt="独立浏览器参考图"><svg id="layers"></svg></div></div>
+<div class="preview"><div class="caption"><span id="right-title"></span><select id="mode" aria-label="比较图">
+<option value="auto">自动换文</option><option value="proof">原文重绘</option><option value="same">原文作为换文</option><option value="edited">手工编辑</option><option value="match">原样匹配换文</option></select></div><div class="stage" id="b"><img id="right" alt="实际软件输出"></div></div>
+</div>
+<div class="legend fine"><span style="--c:#178374">字体段</span><span style="--c:#c06a13">固定图标</span><span style="--c:#9c45ce">下划线</span><span style="--c:#d0e6fd">当前行</span><div id="hint"></div></div>
+<section><div class="row"><h2>逐行结果</h2><small>数值按前景 RGB 完全一致率计算，悬停可查看像素差。</small></div>
+<div class="scroll"><table><thead><tr><th>行</th><th>原文</th><th>字体段</th><th>图标</th><th>下划线</th><th>首测重绘</th><th>复测重绘</th><th>首测换文</th><th>复测换文</th><th>编辑</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="detail" id="info"></div>
+</section>
+<details open><summary>追加测试　同色图标与交错样式</summary>
+<section><p>以下 7 个新句子各测两个缩放档位，单独统计 14 行次。首测前未参与开发，复测前已依据失败案例改进算法。表中数值为通过行数。</p>
+<div class="scroll"><table><thead><tr><th>阶段</th><th>原文全对</th><th>重绘 ≥ 99%</th><th>换文 ≥ 99%</th></tr></thead><tbody id="extra-summary"></tbody></table></div>
+<h2 style="margin-top:16px">英文变宽时，末尾图标会怎样？</h2><p>把 Main file 换成 Team work 后，Edge 将省略号图标向右移动。变色龙保留图标在截图中的原始坐标。下方展示两处实际差异，整行一致率包含图标的移动。</p>
+<div id="extra-samples" class="pair"></div><p class="fine">100% 档的句号占用原 SVG 外围留白中的 2 个像素，图标本身没有被改写。自动换文整行结果采用原始差异，正文部分差异单列作定位参考。</p>
+</section></details>
+<details open><summary>验证范围与结果</summary>
+<section><div id="summary"></div>
+<ul>
+<li>全部为本机自制的无头 Edge 页面，使用白底、微软雅黑、宋体、Arial 和 Consolas。四组各 7 行，同一内容分别在 100% 与 125% 截图。共 28 种行内容和 56 个测试行次。</li>
+<li>首测在细分功能加入前执行，复测使用相同输入与独立目标。此组属于开发回归集，样例用于改进算法，无法据此承诺其他应用、字体或新页面的准确率。</li>
+<li>标准识别只读取原图。拟合结束后才给每个识别行输入等字符数的固定换文，保留自动启用状态。首测若误拆成多行，后续行可能收到错位文案。目标图、原文与浏览器标记只用于外部核验。本组未测试跨行分页。</li>
+<li>像素差按 RGB 任一通道不同计一个像素。分母是期望图和实际输出中非白像素的并集，包含原地保留的图标。另列剔除浏览器图标矩形后的纯文字与下划线结果。重绘、原文换文各与原图比，自动和原样匹配换文各与目标图比。</li>
+<li>样式核对按可见字符逐一检查字体族、字重、颜色、下划线与物理字号，字号容差 0.501 像素。空格没有可见笔画，归属相邻段可能存在歧义。可选标记使用原图坐标，图标在换文时保持原位。</li>
+<li>手工编辑用原文做输入。已带下划线时关闭第一条线，其余行对最初两字设置字重 700、红色及下划线。检查区间属性、线条像素变化和恢复效果。此项没有独立目标图，不计入换文一致率。</li>
+</ul></section></details>
+<details><summary>复跑说明</summary><p>在源码包的 rust 目录内运行以下命令，需要 Windows、Rust、Python、NumPy、Pillow、项目随附的 OCR 模型与运行库。使用固定截图，无需启动浏览器。</p>
+<code>python tools/inline_detail.py --out target/detail --report<br>cargo test --release --offline --locked --test inline_detail</code>
+<p>单独测量追加的 14 行次可运行 <code>python tools/inline_detail.py --extra --out target/detail-extra</code>，固定输入在 tests/inline-detail/extra 目录。</p>
+<p>tests/inline-detail/first.json 保存首测逐行数据和输入 SHA-256。报告内所有图像均已嵌入，查看时无需网络。</p></details>
+</main>
+<script>
+const report=/*DATA*/, pictures=/*IMAGES*/;
+const $=id=>document.getElementById(id);
+const esc=v=>String(v).replace(/[&<>"']/g,x=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[x]));
+const hex=c=>"#"+c.map(x=>x.toString(16).padStart(2,"0")).join("");
+const pct=x=>(x*100).toFixed(3)+"%";
+const n=report.current.lines,m=report.cases.length,checks=report.checks,current=report.current,prior=report.first;
+const extra=report.extra;
+$("extra-summary").innerHTML=[["首测",extra.first],["复测",extra.current]].map(([label,s])=>"<tr><td>"+label+"</td><td>"+s.ocr+"/14</td><td>"+s.proof.passed+"/14</td><td>"+s.auto.passed+"/14</td></tr>").join("");
+for(const c of extra.cases){
+ const r=c.rows.find(row=>row.tail&&row.tail.shift>0);
+ if(!r)continue;
+ const v=r.metrics.auto;
+ const shot=(key,label)=>'<div class="fine">'+label+'</div><div style="overflow:hidden;width:100%;max-width:'+Math.round(c.width*.65*1.7)+'px;aspect-ratio:'+Math.round(c.width*.65)+'/'+(r.bottom-r.top)+'"><img alt="'+label+'" style="width:153.846%;transform:translateY(-'+r.top/c.height*100+'%)" src="'+pictures[c.id][key]+'"></div>';
+ $("extra-samples").insertAdjacentHTML("beforeend",'<div class="detail"><b>'+Math.round(c.scale*100)+'% 缩放　'+pct(v.exact)+'</b>　差异 '+v.different+' / '+v.ink+' 像素'+shot("target","Edge 目标")+shot("auto","变色龙自动换文")+'<p>图标右端相差 '+r.tail.shift+' 像素。原图标左侧的文字区域有 '+r.tail.prefix_difference+' 像素不同。原图标区域改变 '+r.tail.icon_damage+' 像素。</p></div>');
+}
+function tile(name,score,total,note){return '<div class="tile">'+name+'<strong class="'+(score<total?"bad":"")+'">'+score+' / '+total+'</strong><small>'+note+'</small></div>'}
+$("scores").innerHTML=tile("整行原文与行数正确",current.ocr,n,"首测 "+prior.ocr+" 行")+tile("原文重绘 ≥ 99%",current.proof.passed,n,"首测 "+prior.proof.passed+" 行 · 最低 "+pct(current.proof.minimum))+tile("自动换文 ≥ 99%",current.auto.passed,n,"首测 "+prior.auto.passed+" 行 · 最低 "+pct(current.auto.minimum))+tile("图标区域逐像素保留",checks.icons_preserved,checks.icons,checks.links+" 条下划线 · "+checks.styled+" 个样式字符通过");
+const overall=(name,stats)=>name+" "+stats.passed+"/"+n+" 行达标，差异 "+stats.different+" / "+stats.ink+" 像素";
+$("summary").innerHTML="<p>"+overall("原文重绘",current.proof)+"。"+overall("自动换文",current.auto)+"。"+overall("原样匹配换文",current.match)+"。</p><p>排除图标后，"+overall("重绘",current.proof_text)+"。"+overall("自动换文",current.auto_text)+"。</p><p>图标锚点正确 "+checks.icon_anchor_rows+"/"+n+" 行。下划线区间正确 "+checks.underline_rows+"/"+n+" 行。可见字符样式正确 "+checks.styled+"/"+checks.style_total+"。原文字位与重绘一致 "+checks.same+"/"+n+" 行。完整换文 "+checks.replaced+"/"+n+" 行。手工编辑属性与可见变化 "+checks.edited+"/"+n+" 行。</p><p>仅切段不改图像 "+checks.cuts_unchanged+"/"+m+" 张，手工样式不改原文重绘 "+checks.proof_unchanged+"/"+m+" 张，清除样式后精确复原 "+checks.restore_unchanged+"/"+m+" 张。</p>";
+const names={workbench:"工作台",icons:"行内图标",links:"下划线",sizes:"字体与字号"};
+let key="workbench",active=2;
+const group=()=>report.cases.find(c=>c.id===key+($("scale").value==="1"?"":"-125"));
+for(const [k,label] of Object.entries(names)){
+ const button=document.createElement("button");button.textContent=label;button.dataset.key=k;button.onclick=()=>{key=k;active=0;draw()};$("filters").append(button);
+}
+function box(r,c,a,width=1.5){return '<rect x="'+r.x+'" y="'+r.y+'" width="'+r.w+'" height="'+r.h+'" fill="'+c+'" fill-opacity="'+a+'" stroke="'+c+'" stroke-width="'+width+'" rx="2"/>'}
+function details(){
+ const c=group(),r=c.rows[active],mode=$("mode").value;
+ const sv=$("layers");sv.setAttribute("viewBox","0 0 "+c.width+" "+c.height);
+ let markup=box({x:1,y:r.top+1,w:c.width-2,h:r.bottom-r.top-2},"#91bcf2",.13,.7);
+ for(const line of c.rows){
+  for(const s of line.spans)markup+=box(s[2],"#178374",.03,1);
+  for(const a of line.art)markup+=box(a[1],"#c06a13",.13);
+  for(const u of line.marks)markup+=box(u[2],"#9c45ce",.3);
+ }
+ sv.innerHTML=$("boxes").checked?markup:"";
+ document.querySelectorAll("#rows tr").forEach((tr,i)=>tr.classList.toggle("picked",i===active));
+ const op=r.edit,action=op.add?"改为红色粗体并加下划线":"移除第一条下划线";
+ const chips=r.spans.map(([a,b,rect,f,color,u])=>'<span class="chip"><i style="background:'+hex(color)+'"></i><span style="text-decoration:'+(u?"underline":"none")+'">'+esc([...r.ocr].slice(a,b).join(""))+'</span><small>'+esc(f.family)+" "+f.size+" px · "+f.weight+" · "+hex(color)+"</small></span>").join("");
+ const data=mode==="edited"?"编辑区间 "+(op.start+1)+"–"+op.end+" 字，"+action+"，改变 "+op.different+" 像素。":"本行 "+r.metrics[mode].different+" / "+r.metrics[mode].ink+" 像素不同。";
+ $("info").innerHTML="<b>第 "+(active+1)+" 行</b>　"+data+"<p>首测识别　"+esc(r.initial.ocr)+"　<small>检测到 "+r.initial.detected+" 行</small></p><p>本次识别　"+esc(r.ocr)+"</p><p>目标换文　"+esc(r.target)+"</p><div class='flex'>"+chips+"</div>";
+}
+function metric(stat){return '<td class="'+(stat.exact<.99?"bad":"")+'" title="差异 '+stat.different+" / "+stat.ink+' 像素">'+pct(stat.exact)+'</td>'}
+function draw(){
+ const c=group(),mode=$("mode").value,images=pictures[c.id],replace=["auto","match"].includes(mode);
+ document.querySelectorAll("#filters button").forEach(b=>b.classList.toggle("on",b.dataset.key===key));
+ $("left-title").textContent="浏览器原图";$("size").textContent=c.width+" × "+c.height+" px";
+ $("left").src=images.source;$("right").src=images[mode];
+ $("right-title").textContent=replace?"实际换文":"软件输出";
+ $("hint").textContent=replace?"按住右图查看浏览器目标图":"按住右图切换到浏览器原图";
+ $("right").onpointerdown=e=>{e.currentTarget.setPointerCapture(e.pointerId);$("right").src=replace?images.target:images.source};
+ $("right").onpointerup=$("right").onpointercancel=$("right").onlostpointercapture=()=>{$("right").src=images[mode]};
+ $("right").ondragstart=()=>false;
+ for(const id of ["a","b"])$(id).style.width=$("zoom").checked?"100%":c.width+"px";
+ $("rows").innerHTML=c.rows.map((r,i)=>"<tr><td>"+(i+1)+"</td><td>"+esc(r.expected)+"</td><td>"+r.spans.length+"</td><td>"+r.art.length+"</td><td>"+r.marks.length+"</td>"+metric(r.initial.metrics.proof)+metric(r.metrics.proof)+metric(r.initial.metrics.auto)+metric(r.metrics.auto)+"<td>"+(r.edit.visible&&r.edit.applied?"通过":"待查")+"</td></tr>").join("");
+ document.querySelectorAll("#rows tr").forEach((tr,i)=>{tr.tabIndex=0;tr.onclick=()=>{active=i;details()};tr.onkeydown=e=>{if(e.key==="Enter")tr.click()}});
+ details();
+}
+$("left").onclick=e=>{const c=group(),y=e.offsetY*c.height/e.currentTarget.clientHeight;active=c.rows.findIndex(r=>y>=r.top&&y<r.bottom);if(active<0)active=0;details()};
+for(const id of ["scale","mode","zoom","boxes"])$(id).onchange=draw;
+draw();
+</script>
+</html>

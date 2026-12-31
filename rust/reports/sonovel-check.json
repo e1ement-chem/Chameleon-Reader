@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "direct_download": true,
+  "review_before_merge": true,
+  "manual_repair": true,
+  "blank_merge": true,
+  "custom_directory": true,
+  "restart_pending": true,
+  "parallel_test": {
+    "cold_ms": 551,
+    "preview_ms": [
+      17.0,
+      2.7,
+      2.2
+    ],
+    "bulk_ms": 518,
+    "chapters": 24,
+    "max_parallel": 5,
+    "limit": 5
+  },
+  "version": "1.12.1",
+  "engine_sha256": "d0f3ee4c9bcbb94f51aff27f16ec728b7ee2b09ece76b80206ac74a1beadedb9",
+  "worker_sha256": "52ea1b241cd4a20071a232638633e131a58efc813cc82b0d4f08e6d3679ba912",
+  "fixture": "synthetic",
+  "external_requests": false,
+  "chapters": 3,
+  "copies": 1,
+  "cancelled_clean": true,
+  "previous_reading_intact": true
+}

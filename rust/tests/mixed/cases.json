@@ -1,0 +1,193 @@
+{
+  "groups": {
+    "numbers": {
+      "text": [
+        "文档编号 A1245 状态正常",
+        "第 3 版报表已于 2026-01-15 更新",
+        "项目 Anytext 的版本为 2.0",
+        "今天 10:30 在 B2 会议室开会",
+        "Word 和 Excel 格式均支持",
+        "使用 Rust 进行 UI 开发",
+        "完成进度 90% 用时 15 分钟",
+        "TOP 10 销售排行榜",
+        "12. 产品需求评审记录",
+        "01 工作流程及注意事项",
+        "8、2026 年度培训计划",
+        "（1）阅读 Terms and Conditions",
+        "微信 WeChat 客户端 4.0 版",
+        "系统管理员 • Admin",
+        "2026 年第 3 次需求评审",
+        "数据导出为 PDF 文件"
+      ],
+      "replace": [
+        "夜色映照河岸",
+        "山顶传来钟声",
+        "白云绕过山头",
+        "水面漂来落叶",
+        "湖面余晖",
+        "风起灯影摇曳",
+        "风吹过小巷",
+        "秋雨落在瓦片",
+        "车站灯火通明",
+        "清晨我还在等",
+        "远山隐入暮色",
+        "她打开旧信封",
+        "海鸥向北飞去",
+        "烟雨满城",
+        "半山群峰隐约",
+        "清晨有鸟鸣"
+      ]
+    },
+    "styles": {
+      "text": [
+        "可查看详情或选择自动保存",
+        "采购计划 2026 年第 1 季度",
+        "请点击 下载 Excel 后查看",
+        "同事 张小明 于 11:28 回复",
+        "申请人：李明　3 分钟前",
+        "新消息 9 条，未读 2 条",
+        "更新完成 100% 共 25 个文件",
+        "客户支持：service@example.com",
+        "项目 A 已完成，项目 B 进行中",
+        "Anytext 最新版本 2.0.0",
+        "点击查看 2025 年总结 了解详情"
+      ],
+      "markup": [
+        "可<span style=\"color:#1e74c7\">查看详情</span>或选择自动保存",
+        "<b>采购计划</b> 2026 年第 1 季度",
+        "请点击 <span style=\"color:#2371da\">下载 Excel</span> 后查看",
+        "同事 <b>张小明</b> 于 11:28 回复",
+        "申请人：李明　<span style=\"color:#999\">3 分钟前</span>",
+        "<b>新消息</b> 9 条，未读 2 条",
+        "更新完成 <strong>100%</strong> 共 25 个文件",
+        "客户支持：<span style=\"color:#37b\">service@example.com</span>",
+        "项目 A <span style=\"color:#42a45e\">已完成</span>，项目 B 进行中",
+        "<b>Anytext</b> 最新版本 2.0.0",
+        "点击查看 <a style=\"color:#0174bc\">2025 年总结</a> 了解详情"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "0_0",
+      "group": "numbers",
+      "family": "Arial,Microsoft YaHei",
+      "px": 16,
+      "scale": 1
+    },
+    {
+      "id": "0_1",
+      "group": "numbers",
+      "family": "system-ui",
+      "px": 14,
+      "scale": 1
+    },
+    {
+      "id": "0_2",
+      "group": "numbers",
+      "family": "Segoe UI,Microsoft YaHei",
+      "px": 16,
+      "scale": 1.25
+    },
+    {
+      "id": "0_3",
+      "group": "numbers",
+      "family": "Microsoft YaHei",
+      "px": 15,
+      "scale": 1.0625
+    },
+    {
+      "id": "0_4",
+      "group": "numbers",
+      "family": "Arial,SimSun",
+      "px": 14,
+      "scale": 1
+    },
+    {
+      "id": "0_5",
+      "group": "numbers",
+      "family": "Calibri,DengXian",
+      "px": 16,
+      "scale": 1
+    },
+    {
+      "id": "0_6",
+      "group": "numbers",
+      "family": "system-ui",
+      "px": 13,
+      "scale": 1.25
+    },
+    {
+      "id": "1_0",
+      "group": "styles",
+      "family": "Arial,Microsoft YaHei",
+      "px": 16,
+      "scale": 1
+    },
+    {
+      "id": "1_1",
+      "group": "styles",
+      "family": "system-ui",
+      "px": 14,
+      "scale": 1
+    },
+    {
+      "id": "1_2",
+      "group": "styles",
+      "family": "Segoe UI,Microsoft YaHei",
+      "px": 16,
+      "scale": 1.25
+    },
+    {
+      "id": "1_3",
+      "group": "styles",
+      "family": "Microsoft YaHei",
+      "px": 15,
+      "scale": 1.0625
+    },
+    {
+      "id": "1_4",
+      "group": "styles",
+      "family": "Arial,SimSun",
+      "px": 14,
+      "scale": 1
+    },
+    {
+      "id": "1_5",
+      "group": "styles",
+      "family": "Calibri,DengXian",
+      "px": 16,
+      "scale": 1
+    },
+    {
+      "id": "1_6",
+      "group": "styles",
+      "family": "system-ui",
+      "px": 13,
+      "scale": 1.25
+    }
+  ],
+  "checksums": {
+    "0_0.png": "a99a9ac5ec4b38e4f66f3808a961bb3259a9c30bbe022f58ff80d01d1d1d8ca1",
+    "0_0.target.png": "a86d8bf2b48ab429d46cd4d74e5708305be12d09d6bba0e0f20aa88768663648",
+    "0_1.png": "bf8f6d4e041c79ac2753fb8642304aff0fcf4884f6caf4f15a95b9eeece76ecd",
+    "0_1.target.png": "9d295979ae05992e589340b935c3c5cf1efd04bfefaea82a26e1ccc900285203",
+    "0_2.png": "9b52ce107416da6ea37eb4335a9903abd882ec15eee610c3d62c8d63b2144e0d",
+    "0_2.target.png": "84317bb4b45cc8c61454b7a6883e6e1ff6cd766e16dc93d31ab8a588c0886e55",
+    "0_3.png": "7c85f66844e63b98791a3b38656ccb442a88db77c352e6bffb96c2f31d1843cb",
+    "0_3.target.png": "4560b07c08273729a440e4bf22ba6ae996ab42ca38448eea27b34b7f29a6312a",
+    "0_4.png": "8728e3f46361f6ea216805a9dd5de473f4b1869f948ce1a1d2df68d1e45e50a3",
+    "0_4.target.png": "344e35d2dd5e55b9cf836e89f6e09e7ba79fbcedf290f149fe38fdaf6382a97d",
+    "0_5.png": "999f7ffd8453e0ce4fbf090100ab30e0116fd6c1f2d68955094e33867ea1f6e8",
+    "0_5.target.png": "eba3f2c36c79f61e70c4b92b04b0a74ba41a9e56c9b6d12d442581e7e5aad1d0",
+    "0_6.png": "4b58d7b90ba201bdf664bee8ba2bf9792d56f530f212e593a773129ae04b9a6c",
+    "0_6.target.png": "f519193a7574139effb013c644cb67aa925e60a8a2afbf12d75303e445863f19",
+    "1_0.png": "8c057faa62c532262be9f53ab73e6f804ed28938eefac2a8ce2e842991bc2a0f",
+    "1_1.png": "6c9789a5606998818825b82fe7c0eabeaaea2a1369aa9ebf7a5272cf1ef07ca3",
+    "1_2.png": "ddc2b4ee00bbd37bdaca05216f9469cb0d65d5bce5f00fe78d6df113ff01bc5e",
+    "1_3.png": "c83583ca7f1b778cd4f3d90fb912ecdf1042d581b8e8f485d9893460e203b5d2",
+    "1_4.png": "638da1771f88f28d3e8caa52fbf897b85bb47d2f2cd366b2534cf3d82bb3785b",
+    "1_5.png": "0aa36dec2f12aacd82c8ee4cc11280b5ab1984cef9d6b626eba521f48612ac08",
+    "1_6.png": "e5053f649132f8350145e852b0ea654c374052c342eefd8d7bdf9bff2cd6e692"
+  }
+}

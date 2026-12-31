@@ -1,0 +1,866 @@
+[
+  {
+    "id": "holdout",
+    "scale": 1,
+    "rows": [
+      {
+        "source": "待办事项预算确认优先处理。",
+        "elements": [
+          {
+            "role": "bold",
+            "icon": false,
+            "rect": [
+              22,
+              19,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "flag",
+            "icon": true,
+            "rect": [
+              93,
+              20,
+              20,
+              20
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "link",
+            "icon": false,
+            "rect": [
+              120,
+              19,
+              64,
+              21
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              184,
+              19,
+              80,
+              21
+            ],
+            "start": 8,
+            "end": 13
+          }
+        ],
+        "target": "工作任务报表复核正在进行。"
+      },
+      {
+        "source": "周会纪要已经发布，点击查看详情",
+        "elements": [
+          {
+            "role": "box",
+            "icon": true,
+            "rect": [
+              29,
+              56,
+              20,
+              20
+            ],
+            "start": 0,
+            "end": 0
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              56,
+              55,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "success",
+            "icon": false,
+            "rect": [
+              120,
+              55,
+              64,
+              21
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              184,
+              55,
+              48,
+              21
+            ],
+            "start": 8,
+            "end": 11
+          },
+          {
+            "role": "under",
+            "icon": false,
+            "rect": [
+              232,
+              55,
+              64,
+              21
+            ],
+            "start": 11,
+            "end": 15
+          },
+          {
+            "role": "next",
+            "icon": true,
+            "rect": [
+              303,
+              56,
+              20,
+              20
+            ],
+            "start": 15,
+            "end": 15
+          }
+        ],
+        "target": "培训讲义可以查阅，通过阅读原文"
+      },
+      {
+        "source": "归档目录人员名单与采购表格",
+        "elements": [
+          {
+            "role": "notice",
+            "icon": false,
+            "rect": [
+              22,
+              91,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "folder",
+            "icon": true,
+            "rect": [
+              93,
+              92,
+              20,
+              20
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "serif",
+            "icon": false,
+            "rect": [
+              120,
+              93,
+              72,
+              18
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              192,
+              91,
+              16,
+              21
+            ],
+            "start": 8,
+            "end": 9
+          },
+          {
+            "role": "link",
+            "icon": false,
+            "rect": [
+              208,
+              91,
+              64,
+              21
+            ],
+            "start": 9,
+            "end": 13
+          }
+        ],
+        "target": "项目档案系统清单和最新报表"
+      },
+      {
+        "source": "审批状态已确认　更新于上午八点",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              127,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "check",
+            "icon": true,
+            "rect": [
+              93,
+              128,
+              20,
+              20
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "success",
+            "icon": false,
+            "rect": [
+              120,
+              127,
+              48,
+              21
+            ],
+            "start": 4,
+            "end": 7
+          },
+          {
+            "role": "small",
+            "icon": false,
+            "rect": [
+              168,
+              130,
+              104,
+              17
+            ],
+            "start": 7,
+            "end": 15
+          }
+        ],
+        "target": "提交进度已结束　会议在午后两点"
+      },
+      {
+        "source": "系统主题　备用样式还原设置",
+        "elements": [
+          {
+            "role": "title",
+            "icon": false,
+            "rect": [
+              22,
+              161,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "small",
+            "icon": false,
+            "rect": [
+              102,
+              168,
+              65,
+              17
+            ],
+            "start": 4,
+            "end": 9
+          },
+          {
+            "role": "next",
+            "icon": true,
+            "rect": [
+              174,
+              166,
+              20,
+              20
+            ],
+            "start": 9,
+            "end": 9
+          },
+          {
+            "role": "link",
+            "icon": false,
+            "rect": [
+              201,
+              165,
+              64,
+              21
+            ],
+            "start": 9,
+            "end": 13
+          }
+        ],
+        "target": "界面外观　全局方案启用配置"
+      },
+      {
+        "source": "请核对 Main file 的配置。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              199,
+              53,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "web",
+            "icon": false,
+            "rect": [
+              75,
+              202,
+              60,
+              17
+            ],
+            "start": 4,
+            "end": 13
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              134,
+              199,
+              69,
+              21
+            ],
+            "start": 13,
+            "end": 18
+          },
+          {
+            "role": "more",
+            "icon": true,
+            "rect": [
+              210,
+              200,
+              20,
+              20
+            ],
+            "start": 18,
+            "end": 18
+          }
+        ],
+        "target": "请打开 Team work 的资料。"
+      },
+      {
+        "source": "站点入口基础服务访问记录",
+        "elements": [
+          {
+            "role": "under",
+            "icon": false,
+            "rect": [
+              22,
+              235,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "next",
+            "icon": true,
+            "rect": [
+              93,
+              236,
+              20,
+              20
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "bold",
+            "icon": false,
+            "rect": [
+              120,
+              235,
+              64,
+              21
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "next",
+            "icon": true,
+            "rect": [
+              191,
+              236,
+              20,
+              20
+            ],
+            "start": 8,
+            "end": 8
+          },
+          {
+            "role": "notice",
+            "icon": false,
+            "rect": [
+              218,
+              235,
+              64,
+              21
+            ],
+            "start": 8,
+            "end": 12
+          }
+        ],
+        "target": "系统主页通知管理消息中心"
+      }
+    ]
+  },
+  {
+    "id": "holdout-125",
+    "scale": 1.25,
+    "rows": [
+      {
+        "source": "待办事项预算确认优先处理。",
+        "elements": [
+          {
+            "role": "bold",
+            "icon": false,
+            "rect": [
+              28,
+              24,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "flag",
+            "icon": true,
+            "rect": [
+              116,
+              25,
+              25,
+              25
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "link",
+            "icon": false,
+            "rect": [
+              150,
+              24,
+              80,
+              26
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              230,
+              24,
+              100,
+              26
+            ],
+            "start": 8,
+            "end": 13
+          }
+        ],
+        "target": "工作任务报表复核正在进行。"
+      },
+      {
+        "source": "周会纪要已经发布，点击查看详情",
+        "elements": [
+          {
+            "role": "box",
+            "icon": true,
+            "rect": [
+              36,
+              70,
+              25,
+              25
+            ],
+            "start": 0,
+            "end": 0
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              70,
+              69,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "success",
+            "icon": false,
+            "rect": [
+              150,
+              69,
+              80,
+              26
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              230,
+              69,
+              60,
+              26
+            ],
+            "start": 8,
+            "end": 11
+          },
+          {
+            "role": "under",
+            "icon": false,
+            "rect": [
+              290,
+              69,
+              80,
+              26
+            ],
+            "start": 11,
+            "end": 15
+          },
+          {
+            "role": "next",
+            "icon": true,
+            "rect": [
+              379,
+              70,
+              25,
+              25
+            ],
+            "start": 15,
+            "end": 15
+          }
+        ],
+        "target": "培训讲义可以查阅，通过阅读原文"
+      },
+      {
+        "source": "归档目录人员名单与采购表格",
+        "elements": [
+          {
+            "role": "notice",
+            "icon": false,
+            "rect": [
+              28,
+              114,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "folder",
+            "icon": true,
+            "rect": [
+              116,
+              115,
+              25,
+              25
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "serif",
+            "icon": false,
+            "rect": [
+              150,
+              116,
+              90,
+              22
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              240,
+              114,
+              20,
+              26
+            ],
+            "start": 8,
+            "end": 9
+          },
+          {
+            "role": "link",
+            "icon": false,
+            "rect": [
+              260,
+              114,
+              80,
+              26
+            ],
+            "start": 9,
+            "end": 13
+          }
+        ],
+        "target": "项目档案系统清单和最新报表"
+      },
+      {
+        "source": "审批状态已确认　更新于上午八点",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              159,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "check",
+            "icon": true,
+            "rect": [
+              116,
+              160,
+              25,
+              25
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "success",
+            "icon": false,
+            "rect": [
+              150,
+              159,
+              60,
+              26
+            ],
+            "start": 4,
+            "end": 7
+          },
+          {
+            "role": "small",
+            "icon": false,
+            "rect": [
+              210,
+              162,
+              130,
+              21
+            ],
+            "start": 7,
+            "end": 15
+          }
+        ],
+        "target": "提交进度已结束　会议在午后两点"
+      },
+      {
+        "source": "系统主题　备用样式还原设置",
+        "elements": [
+          {
+            "role": "title",
+            "icon": false,
+            "rect": [
+              28,
+              201,
+              100,
+              32
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "small",
+            "icon": false,
+            "rect": [
+              128,
+              210,
+              81,
+              21
+            ],
+            "start": 4,
+            "end": 9
+          },
+          {
+            "role": "next",
+            "icon": true,
+            "rect": [
+              218,
+              208,
+              25,
+              25
+            ],
+            "start": 9,
+            "end": 9
+          },
+          {
+            "role": "link",
+            "icon": false,
+            "rect": [
+              251,
+              206,
+              80,
+              26
+            ],
+            "start": 9,
+            "end": 13
+          }
+        ],
+        "target": "界面外观　全局方案启用配置"
+      },
+      {
+        "source": "请核对 Main file 的配置。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              249,
+              66,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "web",
+            "icon": false,
+            "rect": [
+              93,
+              252,
+              74,
+              21
+            ],
+            "start": 4,
+            "end": 13
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              168,
+              249,
+              86,
+              26
+            ],
+            "start": 13,
+            "end": 18
+          },
+          {
+            "role": "more",
+            "icon": true,
+            "rect": [
+              263,
+              250,
+              25,
+              25
+            ],
+            "start": 18,
+            "end": 18
+          }
+        ],
+        "target": "请打开 Team work 的资料。"
+      },
+      {
+        "source": "站点入口基础服务访问记录",
+        "elements": [
+          {
+            "role": "under",
+            "icon": false,
+            "rect": [
+              28,
+              294,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "next",
+            "icon": true,
+            "rect": [
+              116,
+              295,
+              25,
+              25
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "bold",
+            "icon": false,
+            "rect": [
+              150,
+              294,
+              80,
+              26
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "next",
+            "icon": true,
+            "rect": [
+              239,
+              295,
+              25,
+              25
+            ],
+            "start": 8,
+            "end": 8
+          },
+          {
+            "role": "notice",
+            "icon": false,
+            "rect": [
+              272,
+              294,
+              80,
+              26
+            ],
+            "start": 8,
+            "end": 12
+          }
+        ],
+        "target": "系统主页通知管理消息中心"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+Linux 下安装 Node.js、ImageMagick 6、FFmpeg 和 fonts-noto-cjk 后运行 bash render.sh。output/Chameleon.html 为独立 CSS 动画。base.png 和 yellow.png 是输入素材。

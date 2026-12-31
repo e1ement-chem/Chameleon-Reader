@@ -1,0 +1,2498 @@
+[
+  {
+    "id": "workbench",
+    "scale": 1,
+    "rows": [
+      {
+        "source": "项目周报　当前计划已同步，详情请查看共享文档",
+        "elements": [
+          {
+            "role": "title",
+            "icon": false,
+            "rect": [
+              22,
+              17,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              102,
+              21,
+              224,
+              21
+            ],
+            "start": 4,
+            "end": 18
+          },
+          {
+            "role": "link",
+            "icon": false,
+            "rect": [
+              326,
+              21,
+              64,
+              21
+            ],
+            "start": 18,
+            "end": 22
+          }
+        ],
+        "target": "团队月报　相关资料已整理，完整内容见项目档案"
+      },
+      {
+        "source": "更新说明　桌面客户端已完成版本升级，请及时保存资料。",
+        "elements": [
+          {
+            "role": "bold",
+            "icon": false,
+            "rect": [
+              22,
+              55,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              86,
+              55,
+              144,
+              21
+            ],
+            "start": 4,
+            "end": 13
+          },
+          {
+            "role": "success",
+            "icon": false,
+            "rect": [
+              230,
+              55,
+              64,
+              21
+            ],
+            "start": 13,
+            "end": 17
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              294,
+              55,
+              144,
+              21
+            ],
+            "start": 17,
+            "end": 26
+          }
+        ],
+        "target": "工作安排　今日会议记录已经归档备份，请尽快确认结果。"
+      },
+      {
+        "source": "工作空间设计方案与交付清单已整理完毕。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              91,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "folder",
+            "icon": true,
+            "rect": [
+              93,
+              92,
+              20,
+              20
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "bold",
+            "icon": false,
+            "rect": [
+              120,
+              91,
+              64,
+              21
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              184,
+              91,
+              176,
+              21
+            ],
+            "start": 8,
+            "end": 19
+          }
+        ],
+        "target": "资源中心测试计划及开发文档已同步完成。"
+      },
+      {
+        "source": "审批通过　材料齐全，可以开始下一步流程。",
+        "elements": [
+          {
+            "role": "check",
+            "icon": true,
+            "rect": [
+              29,
+              128,
+              20,
+              20
+            ],
+            "start": 0,
+            "end": 0
+          },
+          {
+            "role": "success",
+            "icon": false,
+            "rect": [
+              56,
+              127,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              120,
+              127,
+              256,
+              21
+            ],
+            "start": 4,
+            "end": 20
+          },
+          {
+            "role": "next",
+            "icon": true,
+            "rect": [
+              383,
+              128,
+              20,
+              20
+            ],
+            "start": 20,
+            "end": 20
+          }
+        ],
+        "target": "任务完成　数据完整，可以进入下一轮测试。"
+      },
+      {
+        "source": "文件导出 Export 已完成，请到下载中心查看记录。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              163,
+              69,
+              21
+            ],
+            "start": 0,
+            "end": 5
+          },
+          {
+            "role": "latin",
+            "icon": false,
+            "rect": [
+              91,
+              166,
+              51,
+              17
+            ],
+            "start": 5,
+            "end": 11
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              141,
+              163,
+              101,
+              21
+            ],
+            "start": 11,
+            "end": 18
+          },
+          {
+            "role": "link",
+            "icon": false,
+            "rect": [
+              242,
+              163,
+              64,
+              21
+            ],
+            "start": 18,
+            "end": 22
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              306,
+              163,
+              80,
+              21
+            ],
+            "start": 22,
+            "end": 27
+          }
+        ],
+        "target": "报告生成 Report 已提交，请在消息中心查阅结果。"
+      },
+      {
+        "source": "截止时间　周五下午　如有调整将另行通知。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              201,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "big",
+            "icon": false,
+            "rect": [
+              86,
+              196,
+              105,
+              27
+            ],
+            "start": 4,
+            "end": 9
+          },
+          {
+            "role": "small",
+            "icon": false,
+            "rect": [
+              191,
+              204,
+              143,
+              17
+            ],
+            "start": 9,
+            "end": 20
+          }
+        ],
+        "target": "会议日期　周二上午　具体安排请查阅邮件。"
+      },
+      {
+        "source": "提醒设置重要消息将优先显示在列表顶部。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              235,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "flag",
+            "icon": true,
+            "rect": [
+              93,
+              236,
+              20,
+              20
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "notice",
+            "icon": false,
+            "rect": [
+              120,
+              235,
+              64,
+              21
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              184,
+              235,
+              176,
+              21
+            ],
+            "start": 8,
+            "end": 19
+          },
+          {
+            "role": "more",
+            "icon": true,
+            "rect": [
+              367,
+              236,
+              20,
+              20
+            ],
+            "start": 19,
+            "end": 19
+          }
+        ],
+        "target": "通知管理更新记录会自动展示在页面上方。"
+      }
+    ]
+  },
+  {
+    "id": "workbench-125",
+    "scale": 1.25,
+    "rows": [
+      {
+        "source": "项目周报　当前计划已同步，详情请查看共享文档",
+        "elements": [
+          {
+            "role": "title",
+            "icon": false,
+            "rect": [
+              28,
+              21,
+              100,
+              32
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              128,
+              26,
+              280,
+              26
+            ],
+            "start": 4,
+            "end": 18
+          },
+          {
+            "role": "link",
+            "icon": false,
+            "rect": [
+              408,
+              26,
+              80,
+              26
+            ],
+            "start": 18,
+            "end": 22
+          }
+        ],
+        "target": "团队月报　相关资料已整理，完整内容见项目档案"
+      },
+      {
+        "source": "更新说明　桌面客户端已完成版本升级，请及时保存资料。",
+        "elements": [
+          {
+            "role": "bold",
+            "icon": false,
+            "rect": [
+              28,
+              69,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              108,
+              69,
+              180,
+              26
+            ],
+            "start": 4,
+            "end": 13
+          },
+          {
+            "role": "success",
+            "icon": false,
+            "rect": [
+              288,
+              69,
+              80,
+              26
+            ],
+            "start": 13,
+            "end": 17
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              368,
+              69,
+              180,
+              26
+            ],
+            "start": 17,
+            "end": 26
+          }
+        ],
+        "target": "工作安排　今日会议记录已经归档备份，请尽快确认结果。"
+      },
+      {
+        "source": "工作空间设计方案与交付清单已整理完毕。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              114,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "folder",
+            "icon": true,
+            "rect": [
+              116,
+              115,
+              25,
+              25
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "bold",
+            "icon": false,
+            "rect": [
+              150,
+              114,
+              80,
+              26
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              230,
+              114,
+              220,
+              26
+            ],
+            "start": 8,
+            "end": 19
+          }
+        ],
+        "target": "资源中心测试计划及开发文档已同步完成。"
+      },
+      {
+        "source": "审批通过　材料齐全，可以开始下一步流程。",
+        "elements": [
+          {
+            "role": "check",
+            "icon": true,
+            "rect": [
+              36,
+              160,
+              25,
+              25
+            ],
+            "start": 0,
+            "end": 0
+          },
+          {
+            "role": "success",
+            "icon": false,
+            "rect": [
+              70,
+              159,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              150,
+              159,
+              320,
+              26
+            ],
+            "start": 4,
+            "end": 20
+          },
+          {
+            "role": "next",
+            "icon": true,
+            "rect": [
+              479,
+              160,
+              25,
+              25
+            ],
+            "start": 20,
+            "end": 20
+          }
+        ],
+        "target": "任务完成　数据完整，可以进入下一轮测试。"
+      },
+      {
+        "source": "文件导出 Export 已完成，请到下载中心查看记录。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              204,
+              86,
+              26
+            ],
+            "start": 0,
+            "end": 5
+          },
+          {
+            "role": "latin",
+            "icon": false,
+            "rect": [
+              113,
+              208,
+              63,
+              21
+            ],
+            "start": 5,
+            "end": 11
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              177,
+              204,
+              126,
+              26
+            ],
+            "start": 11,
+            "end": 18
+          },
+          {
+            "role": "link",
+            "icon": false,
+            "rect": [
+              303,
+              204,
+              80,
+              26
+            ],
+            "start": 18,
+            "end": 22
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              383,
+              204,
+              100,
+              26
+            ],
+            "start": 22,
+            "end": 27
+          }
+        ],
+        "target": "报告生成 Report 已提交，请在消息中心查阅结果。"
+      },
+      {
+        "source": "截止时间　周五下午　如有调整将另行通知。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              251,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "big",
+            "icon": false,
+            "rect": [
+              108,
+              245,
+              131,
+              34
+            ],
+            "start": 4,
+            "end": 9
+          },
+          {
+            "role": "small",
+            "icon": false,
+            "rect": [
+              239,
+              255,
+              179,
+              21
+            ],
+            "start": 9,
+            "end": 20
+          }
+        ],
+        "target": "会议日期　周二上午　具体安排请查阅邮件。"
+      },
+      {
+        "source": "提醒设置重要消息将优先显示在列表顶部。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              294,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "flag",
+            "icon": true,
+            "rect": [
+              116,
+              295,
+              25,
+              25
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "notice",
+            "icon": false,
+            "rect": [
+              150,
+              294,
+              80,
+              26
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              230,
+              294,
+              220,
+              26
+            ],
+            "start": 8,
+            "end": 19
+          },
+          {
+            "role": "more",
+            "icon": true,
+            "rect": [
+              459,
+              295,
+              25,
+              25
+            ],
+            "start": 19,
+            "end": 19
+          }
+        ],
+        "target": "通知管理更新记录会自动展示在页面上方。"
+      }
+    ]
+  },
+  {
+    "id": "links",
+    "scale": 1,
+    "rows": [
+      {
+        "source": "打开共享资料了解后续安排。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              19,
+              32,
+              21
+            ],
+            "start": 0,
+            "end": 2
+          },
+          {
+            "role": "link",
+            "icon": false,
+            "rect": [
+              54,
+              19,
+              64,
+              21
+            ],
+            "start": 2,
+            "end": 6
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              118,
+              19,
+              112,
+              21
+            ],
+            "start": 6,
+            "end": 13
+          }
+        ],
+        "target": "查看详细清单核对本期记录。"
+      },
+      {
+        "source": "用户手册已同步至工作台。",
+        "elements": [
+          {
+            "role": "under",
+            "icon": false,
+            "rect": [
+              22,
+              55,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              86,
+              55,
+              128,
+              21
+            ],
+            "start": 4,
+            "end": 12
+          }
+        ],
+        "target": "项目指引可在首页中查阅。"
+      },
+      {
+        "source": "关注资产管理下的更新说明。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              91,
+              32,
+              21
+            ],
+            "start": 0,
+            "end": 2
+          },
+          {
+            "role": "double",
+            "icon": false,
+            "rect": [
+              54,
+              91,
+              64,
+              21
+            ],
+            "start": 2,
+            "end": 6
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              118,
+              91,
+              112,
+              21
+            ],
+            "start": 6,
+            "end": 13
+          }
+        ],
+        "target": "查看服务中心里的项目计划。"
+      },
+      {
+        "source": "请查阅 Project guide 中的注意事项。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              127,
+              53,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "web",
+            "icon": false,
+            "rect": [
+              75,
+              130,
+              93,
+              17
+            ],
+            "start": 4,
+            "end": 17
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              168,
+              127,
+              117,
+              21
+            ],
+            "start": 17,
+            "end": 25
+          }
+        ],
+        "target": "请打开 Product notes 里的更新记录。"
+      },
+      {
+        "source": "工作计划与进度回顾已经发布。",
+        "elements": [
+          {
+            "role": "link",
+            "icon": false,
+            "rect": [
+              22,
+              163,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              86,
+              163,
+              16,
+              21
+            ],
+            "start": 4,
+            "end": 5
+          },
+          {
+            "role": "link",
+            "icon": false,
+            "rect": [
+              102,
+              163,
+              64,
+              21
+            ],
+            "start": 5,
+            "end": 9
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              166,
+              163,
+              80,
+              21
+            ],
+            "start": 9,
+            "end": 14
+          }
+        ],
+        "target": "项目清单和会议纪要已可查阅。"
+      },
+      {
+        "source": "确认资料后，请点击继续操作",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              199,
+              144,
+              21
+            ],
+            "start": 0,
+            "end": 9
+          },
+          {
+            "role": "under",
+            "icon": false,
+            "rect": [
+              166,
+              199,
+              64,
+              21
+            ],
+            "start": 9,
+            "end": 13
+          }
+        ],
+        "target": "完成核对后，请查看服务记录"
+      },
+      {
+        "source": "普通文字没有下划线，也应保持原来的背景。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              235,
+              320,
+              21
+            ],
+            "start": 0,
+            "end": 20
+          }
+        ],
+        "target": "背景装饰保持在原位，文字部分作局部替换。"
+      }
+    ]
+  },
+  {
+    "id": "links-125",
+    "scale": 1.25,
+    "rows": [
+      {
+        "source": "打开共享资料了解后续安排。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              24,
+              40,
+              26
+            ],
+            "start": 0,
+            "end": 2
+          },
+          {
+            "role": "link",
+            "icon": false,
+            "rect": [
+              68,
+              24,
+              80,
+              26
+            ],
+            "start": 2,
+            "end": 6
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              148,
+              24,
+              140,
+              26
+            ],
+            "start": 6,
+            "end": 13
+          }
+        ],
+        "target": "查看详细清单核对本期记录。"
+      },
+      {
+        "source": "用户手册已同步至工作台。",
+        "elements": [
+          {
+            "role": "under",
+            "icon": false,
+            "rect": [
+              28,
+              69,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              108,
+              69,
+              160,
+              26
+            ],
+            "start": 4,
+            "end": 12
+          }
+        ],
+        "target": "项目指引可在首页中查阅。"
+      },
+      {
+        "source": "关注资产管理下的更新说明。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              114,
+              40,
+              26
+            ],
+            "start": 0,
+            "end": 2
+          },
+          {
+            "role": "double",
+            "icon": false,
+            "rect": [
+              68,
+              114,
+              80,
+              26
+            ],
+            "start": 2,
+            "end": 6
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              148,
+              114,
+              140,
+              26
+            ],
+            "start": 6,
+            "end": 13
+          }
+        ],
+        "target": "查看服务中心里的项目计划。"
+      },
+      {
+        "source": "请查阅 Project guide 中的注意事项。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              159,
+              66,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "web",
+            "icon": false,
+            "rect": [
+              93,
+              162,
+              117,
+              21
+            ],
+            "start": 4,
+            "end": 17
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              210,
+              159,
+              146,
+              26
+            ],
+            "start": 17,
+            "end": 25
+          }
+        ],
+        "target": "请打开 Product notes 里的更新记录。"
+      },
+      {
+        "source": "工作计划与进度回顾已经发布。",
+        "elements": [
+          {
+            "role": "link",
+            "icon": false,
+            "rect": [
+              28,
+              204,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              108,
+              204,
+              20,
+              26
+            ],
+            "start": 4,
+            "end": 5
+          },
+          {
+            "role": "link",
+            "icon": false,
+            "rect": [
+              128,
+              204,
+              80,
+              26
+            ],
+            "start": 5,
+            "end": 9
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              208,
+              204,
+              100,
+              26
+            ],
+            "start": 9,
+            "end": 14
+          }
+        ],
+        "target": "项目清单和会议纪要已可查阅。"
+      },
+      {
+        "source": "确认资料后，请点击继续操作",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              249,
+              180,
+              26
+            ],
+            "start": 0,
+            "end": 9
+          },
+          {
+            "role": "under",
+            "icon": false,
+            "rect": [
+              208,
+              249,
+              80,
+              26
+            ],
+            "start": 9,
+            "end": 13
+          }
+        ],
+        "target": "完成核对后，请查看服务记录"
+      },
+      {
+        "source": "普通文字没有下划线，也应保持原来的背景。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              294,
+              400,
+              26
+            ],
+            "start": 0,
+            "end": 20
+          }
+        ],
+        "target": "背景装饰保持在原位，文字部分作局部替换。"
+      }
+    ]
+  },
+  {
+    "id": "icons",
+    "scale": 1,
+    "rows": [
+      {
+        "source": "项目状态流程已经提交",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              19,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "check",
+            "icon": true,
+            "rect": [
+              93,
+              20,
+              20,
+              20
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              120,
+              19,
+              96,
+              21
+            ],
+            "start": 4,
+            "end": 10
+          }
+        ],
+        "target": "任务进度数据已经更新"
+      },
+      {
+        "source": "重要提醒请明天上午准时参加会议。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              55,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "flag",
+            "icon": true,
+            "rect": [
+              93,
+              56,
+              20,
+              20
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              120,
+              55,
+              192,
+              21
+            ],
+            "start": 4,
+            "end": 16
+          }
+        ],
+        "target": "特别通知请今天下班之前提交报表。"
+      },
+      {
+        "source": "共享资料市场分析季度报告",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              91,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "folder",
+            "icon": true,
+            "rect": [
+              93,
+              92,
+              20,
+              20
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              120,
+              91,
+              64,
+              21
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "next",
+            "icon": true,
+            "rect": [
+              191,
+              92,
+              20,
+              20
+            ],
+            "start": 8,
+            "end": 8
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              218,
+              91,
+              64,
+              21
+            ],
+            "start": 8,
+            "end": 12
+          }
+        ],
+        "target": "工作空间资源管理产品清单"
+      },
+      {
+        "source": "同意服务协议并确认提交。",
+        "elements": [
+          {
+            "role": "box",
+            "icon": true,
+            "rect": [
+              29,
+              128,
+              20,
+              20
+            ],
+            "start": 0,
+            "end": 0
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              56,
+              127,
+              192,
+              21
+            ],
+            "start": 0,
+            "end": 12
+          }
+        ],
+        "target": "阅读相关资料并进行操作。"
+      },
+      {
+        "source": "项目管理与团队安排",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              163,
+              144,
+              21
+            ],
+            "start": 0,
+            "end": 9
+          },
+          {
+            "role": "more",
+            "icon": true,
+            "rect": [
+              173,
+              164,
+              20,
+              20
+            ],
+            "start": 9,
+            "end": 9
+          }
+        ],
+        "target": "任务清单和会议纪要"
+      },
+      {
+        "source": "账号设置查看历史版本",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              199,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "next",
+            "icon": true,
+            "rect": [
+              93,
+              200,
+              20,
+              20
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              120,
+              199,
+              96,
+              21
+            ],
+            "start": 4,
+            "end": 10
+          }
+        ],
+        "target": "信息管理更新设备状态"
+      },
+      {
+        "source": "服务状态系统运行正常。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              235,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "dot",
+            "icon": true,
+            "rect": [
+              93,
+              236,
+              20,
+              20
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              120,
+              235,
+              112,
+              21
+            ],
+            "start": 4,
+            "end": 11
+          }
+        ],
+        "target": "计划调整本次修改完成。"
+      }
+    ]
+  },
+  {
+    "id": "icons-125",
+    "scale": 1.25,
+    "rows": [
+      {
+        "source": "项目状态流程已经提交",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              24,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "check",
+            "icon": true,
+            "rect": [
+              116,
+              25,
+              25,
+              25
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              150,
+              24,
+              120,
+              26
+            ],
+            "start": 4,
+            "end": 10
+          }
+        ],
+        "target": "任务进度数据已经更新"
+      },
+      {
+        "source": "重要提醒请明天上午准时参加会议。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              69,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "flag",
+            "icon": true,
+            "rect": [
+              116,
+              70,
+              25,
+              25
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              150,
+              69,
+              240,
+              26
+            ],
+            "start": 4,
+            "end": 16
+          }
+        ],
+        "target": "特别通知请今天下班之前提交报表。"
+      },
+      {
+        "source": "共享资料市场分析季度报告",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              114,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "folder",
+            "icon": true,
+            "rect": [
+              116,
+              115,
+              25,
+              25
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              150,
+              114,
+              80,
+              26
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "next",
+            "icon": true,
+            "rect": [
+              239,
+              115,
+              25,
+              25
+            ],
+            "start": 8,
+            "end": 8
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              272,
+              114,
+              80,
+              26
+            ],
+            "start": 8,
+            "end": 12
+          }
+        ],
+        "target": "工作空间资源管理产品清单"
+      },
+      {
+        "source": "同意服务协议并确认提交。",
+        "elements": [
+          {
+            "role": "box",
+            "icon": true,
+            "rect": [
+              36,
+              160,
+              25,
+              25
+            ],
+            "start": 0,
+            "end": 0
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              70,
+              159,
+              240,
+              26
+            ],
+            "start": 0,
+            "end": 12
+          }
+        ],
+        "target": "阅读相关资料并进行操作。"
+      },
+      {
+        "source": "项目管理与团队安排",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              204,
+              180,
+              26
+            ],
+            "start": 0,
+            "end": 9
+          },
+          {
+            "role": "more",
+            "icon": true,
+            "rect": [
+              216,
+              205,
+              25,
+              25
+            ],
+            "start": 9,
+            "end": 9
+          }
+        ],
+        "target": "任务清单和会议纪要"
+      },
+      {
+        "source": "账号设置查看历史版本",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              249,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "next",
+            "icon": true,
+            "rect": [
+              116,
+              250,
+              25,
+              25
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              150,
+              249,
+              120,
+              26
+            ],
+            "start": 4,
+            "end": 10
+          }
+        ],
+        "target": "信息管理更新设备状态"
+      },
+      {
+        "source": "服务状态系统运行正常。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              294,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "dot",
+            "icon": true,
+            "rect": [
+              116,
+              295,
+              25,
+              25
+            ],
+            "start": 4,
+            "end": 4
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              150,
+              294,
+              140,
+              26
+            ],
+            "start": 4,
+            "end": 11
+          }
+        ],
+        "target": "计划调整本次修改完成。"
+      }
+    ]
+  },
+  {
+    "id": "sizes",
+    "scale": 1,
+    "rows": [
+      {
+        "source": "今天完成十二项资料整理任务。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              21,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "big",
+            "icon": false,
+            "rect": [
+              86,
+              16,
+              63,
+              27
+            ],
+            "start": 4,
+            "end": 7
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              149,
+              21,
+              112,
+              21
+            ],
+            "start": 7,
+            "end": 14
+          }
+        ],
+        "target": "昨日新增三十份项目交接记录。"
+      },
+      {
+        "source": "客户中心　查看最近的服务记录",
+        "elements": [
+          {
+            "role": "title",
+            "icon": false,
+            "rect": [
+              22,
+              53,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "small",
+            "icon": false,
+            "rect": [
+              102,
+              60,
+              130,
+              17
+            ],
+            "start": 4,
+            "end": 14
+          }
+        ],
+        "target": "订单管理　更新本周的采购清单"
+      },
+      {
+        "source": "操作指南参考资料和附件已发送。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              91,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "serif",
+            "icon": false,
+            "rect": [
+              86,
+              93,
+              72,
+              18
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              158,
+              91,
+              112,
+              21
+            ],
+            "start": 8,
+            "end": 15
+          }
+        ],
+        "target": "培训安排考核内容与通知已归档。"
+      },
+      {
+        "source": "说明　文件已经更新至最新版本。",
+        "elements": [
+          {
+            "role": "small",
+            "icon": false,
+            "rect": [
+              22,
+              130,
+              26,
+              17
+            ],
+            "start": 0,
+            "end": 2
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              48,
+              127,
+              208,
+              21
+            ],
+            "start": 2,
+            "end": 15
+          }
+        ],
+        "target": "提示　消息已经发布到团队空间。"
+      },
+      {
+        "source": "报告截至周三上午，详细信息可在工作台查看。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              163,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "bold",
+            "icon": false,
+            "rect": [
+              86,
+              163,
+              64,
+              21
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              150,
+              163,
+              112,
+              21
+            ],
+            "start": 8,
+            "end": 15
+          },
+          {
+            "role": "notice",
+            "icon": false,
+            "rect": [
+              262,
+              163,
+              48,
+              21
+            ],
+            "start": 15,
+            "end": 18
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              310,
+              163,
+              48,
+              21
+            ],
+            "start": 18,
+            "end": 21
+          }
+        ],
+        "target": "计划定于今日下午，具体内容请在资料库核对。"
+      },
+      {
+        "source": "预设名称 Canvas 已保存。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              22,
+              199,
+              69,
+              21
+            ],
+            "start": 0,
+            "end": 5
+          },
+          {
+            "role": "mono",
+            "icon": false,
+            "rect": [
+              91,
+              200,
+              56,
+              20
+            ],
+            "start": 5,
+            "end": 11
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              147,
+              199,
+              69,
+              21
+            ],
+            "start": 11,
+            "end": 16
+          }
+        ],
+        "target": "任务编号 Module 已生成。"
+      },
+      {
+        "source": "今日发布　新增功能 和操作说明可随时查阅。",
+        "elements": [
+          {
+            "role": "bold",
+            "icon": false,
+            "rect": [
+              22,
+              237,
+              64,
+              21
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "big",
+            "icon": false,
+            "rect": [
+              86,
+              232,
+              105,
+              27
+            ],
+            "start": 4,
+            "end": 9
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              191,
+              237,
+              181,
+              21
+            ],
+            "start": 9,
+            "end": 21
+          }
+        ],
+        "target": "本次更新　优化内容 及相关材料可直接下载。"
+      }
+    ]
+  },
+  {
+    "id": "sizes-125",
+    "scale": 1.25,
+    "rows": [
+      {
+        "source": "今天完成十二项资料整理任务。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              26,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "big",
+            "icon": false,
+            "rect": [
+              108,
+              20,
+              79,
+              34
+            ],
+            "start": 4,
+            "end": 7
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              186,
+              26,
+              140,
+              26
+            ],
+            "start": 7,
+            "end": 14
+          }
+        ],
+        "target": "昨日新增三十份项目交接记录。"
+      },
+      {
+        "source": "客户中心　查看最近的服务记录",
+        "elements": [
+          {
+            "role": "title",
+            "icon": false,
+            "rect": [
+              28,
+              66,
+              100,
+              32
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "small",
+            "icon": false,
+            "rect": [
+              128,
+              75,
+              162,
+              21
+            ],
+            "start": 4,
+            "end": 14
+          }
+        ],
+        "target": "订单管理　更新本周的采购清单"
+      },
+      {
+        "source": "操作指南参考资料和附件已发送。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              114,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "serif",
+            "icon": false,
+            "rect": [
+              108,
+              116,
+              90,
+              22
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              198,
+              114,
+              140,
+              26
+            ],
+            "start": 8,
+            "end": 15
+          }
+        ],
+        "target": "培训安排考核内容与通知已归档。"
+      },
+      {
+        "source": "说明　文件已经更新至最新版本。",
+        "elements": [
+          {
+            "role": "small",
+            "icon": false,
+            "rect": [
+              28,
+              162,
+              32,
+              21
+            ],
+            "start": 0,
+            "end": 2
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              60,
+              159,
+              260,
+              26
+            ],
+            "start": 2,
+            "end": 15
+          }
+        ],
+        "target": "提示　消息已经发布到团队空间。"
+      },
+      {
+        "source": "报告截至周三上午，详细信息可在工作台查看。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              204,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "bold",
+            "icon": false,
+            "rect": [
+              108,
+              204,
+              80,
+              26
+            ],
+            "start": 4,
+            "end": 8
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              188,
+              204,
+              140,
+              26
+            ],
+            "start": 8,
+            "end": 15
+          },
+          {
+            "role": "notice",
+            "icon": false,
+            "rect": [
+              328,
+              204,
+              60,
+              26
+            ],
+            "start": 15,
+            "end": 18
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              388,
+              204,
+              60,
+              26
+            ],
+            "start": 18,
+            "end": 21
+          }
+        ],
+        "target": "计划定于今日下午，具体内容请在资料库核对。"
+      },
+      {
+        "source": "预设名称 Canvas 已保存。",
+        "elements": [
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              28,
+              249,
+              86,
+              26
+            ],
+            "start": 0,
+            "end": 5
+          },
+          {
+            "role": "mono",
+            "icon": false,
+            "rect": [
+              113,
+              250,
+              70,
+              25
+            ],
+            "start": 5,
+            "end": 11
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              184,
+              249,
+              86,
+              26
+            ],
+            "start": 11,
+            "end": 16
+          }
+        ],
+        "target": "任务编号 Module 已生成。"
+      },
+      {
+        "source": "今日发布　新增功能 和操作说明可随时查阅。",
+        "elements": [
+          {
+            "role": "bold",
+            "icon": false,
+            "rect": [
+              28,
+              296,
+              80,
+              26
+            ],
+            "start": 0,
+            "end": 4
+          },
+          {
+            "role": "big",
+            "icon": false,
+            "rect": [
+              108,
+              290,
+              131,
+              34
+            ],
+            "start": 4,
+            "end": 9
+          },
+          {
+            "role": "",
+            "icon": false,
+            "rect": [
+              239,
+              296,
+              226,
+              26
+            ],
+            "start": 9,
+            "end": 21
+          }
+        ],
+        "target": "本次更新　优化内容 及相关材料可直接下载。"
+      }
+    ]
+  }
+]

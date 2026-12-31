@@ -1,0 +1,1405 @@
+{
+  "sha256": {
+    "cases.json": "9c81e0bcd77a4840301f514ec1d4187a3ad748230861cb89b0cf23f465375f7a",
+    "workbench.png": "992168b9a9a6b9cd87f8c0f99d31bdbbd34a8d37273c7c33dce0a60705d6c489",
+    "workbench.target.png": "5e70242721a6f3b40951332666cc01373ac168cd9a6b77b35ea559640d90a2ff",
+    "workbench-125.png": "381dfc90fb73791f30771149c9c7d93c008e8c21fb1db10e02179b45c39bfadb",
+    "workbench-125.target.png": "d297007b1c9de5199510245ad91f4db6989ddeb8abdba7fcafb22f39e2cc99e3",
+    "links.png": "fc1e7cd80485826467cde8e2872ab27c2b244cda8ddd5d4b11093d579c6b1ed7",
+    "links.target.png": "6ddb7567686e296573772c51de2b114e01fe084afc38721b10b2c6f761339044",
+    "links-125.png": "2b19b75189411add696f5da5e4fe5300371d8506bc2f4bd23443a1babbbf7957",
+    "links-125.target.png": "47b77d62d5f09b33e5792c45261cfd7257dff739170f8610237ad8fc348c2287",
+    "icons.png": "8799e4ffa31e5ec47e5720f9362e0e17164c5cb4bafa745092745853f5eecef6",
+    "icons.target.png": "f8661e7a980956d44debaac0a0ed626722558f1a5ecd29bf43b2731249fe22be",
+    "icons-125.png": "170149a3812d6a95b0dbbb33c5be72c5c8cbe4bc30b44b01c0651f26e67088fa",
+    "icons-125.target.png": "64c1ae35d0a8d82b28a405f1135eda7be41f7696f2721f621ff64b9ee3b514c6",
+    "sizes.png": "97778ad27244f43914626c5f528d864b2c993154e34971c35a97c10297b20751",
+    "sizes.target.png": "ec8b4116f08aa0cdc268a5292dc0f8f14edce1db719978cea05f0175cad3284b",
+    "sizes-125.png": "bc3985ef7880a512fcd4893303b8589ad59f49d20e0da9d62635347079a7eea2",
+    "sizes-125.target.png": "2fa1ff5235ff175d9a1ffbc2c467b266feed9794bf254380d11195db08facbbb"
+  },
+  "cases": [
+    {
+      "id": "workbench",
+      "rows": [
+        {
+          "detected": 1,
+          "ocr": "项目周报 当前计划已同步，详情请查看共享文档",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 64,
+              "ink": 3116,
+              "exact": 0.9794608472400513
+            },
+            "auto": {
+              "different": 4154,
+              "ink": 4564,
+              "exact": 0.08983347940403152
+            },
+            "match": {
+              "different": 2663,
+              "ink": 4176,
+              "exact": 0.3623084291187739
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "更新说明　桌面客户端已完成版本升级，请及时保存资料。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 3241,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 0,
+              "ink": 2972,
+              "exact": 1.0
+            },
+            "match": {
+              "different": 0,
+              "ink": 2972,
+              "exact": 1.0
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "工作空间设计方案与交付清单已整理完毕。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 215,
+              "ink": 2328,
+              "exact": 0.9076460481099656
+            },
+            "auto": {
+              "different": 3003,
+              "ink": 3170,
+              "exact": 0.052681388012618346
+            },
+            "match": {
+              "different": 215,
+              "ink": 2473,
+              "exact": 0.9130610594419734
+            }
+          },
+          "icons_preserved": [
+            false
+          ]
+        },
+        {
+          "detected": 1,
+          "ocr": "审批通过　材料齐全，可以开始下一步流程。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 2417,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 0,
+              "ink": 2444,
+              "exact": 1.0
+            },
+            "match": {
+              "different": 0,
+              "ink": 2444,
+              "exact": 1.0
+            }
+          },
+          "icons_preserved": [
+            true,
+            true
+          ]
+        },
+        {
+          "detected": 1,
+          "ocr": "文件导出 Export 已完成，请到下载中心查看记录。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 3,
+              "ink": 2395,
+              "exact": 0.9987473903966597
+            },
+            "auto": {
+              "different": 4,
+              "ink": 2488,
+              "exact": 0.9983922829581994
+            },
+            "match": {
+              "different": 4,
+              "ink": 2488,
+              "exact": 0.9983922829581994
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 2,
+          "ocr": "截止时间　周五下午如有调整将另行通知。",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 2464,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 1916,
+              "ink": 3397,
+              "exact": 0.4359729172799529
+            },
+            "match": {
+              "different": 1916,
+              "ink": 3397,
+              "exact": 0.4359729172799529
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "提醒设置⭐重要消息将优先显示在列表顶部。",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 116,
+              "ink": 2553,
+              "exact": 0.954563258911085
+            },
+            "auto": {
+              "different": 2608,
+              "ink": 3278,
+              "exact": 0.20439292251372787
+            },
+            "match": {
+              "different": 2608,
+              "ink": 3278,
+              "exact": 0.20439292251372787
+            }
+          },
+          "icons_preserved": [
+            true,
+            true
+          ]
+        }
+      ],
+      "seconds": 7.9665369
+    },
+    {
+      "id": "workbench-125",
+      "rows": [
+        {
+          "detected": 1,
+          "ocr": "项目周报　当前计划已同步，详情请查看共享文档",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 4591,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 0,
+              "ink": 4741,
+              "exact": 1.0
+            },
+            "match": {
+              "different": 0,
+              "ink": 4741,
+              "exact": 1.0
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "更新说明　桌面客户端已完成版本升级，请及时保存资料。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 5043,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 0,
+              "ink": 4772,
+              "exact": 1.0
+            },
+            "match": {
+              "different": 0,
+              "ink": 4772,
+              "exact": 1.0
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "工作空间设计方案与交付清单已整理完毕。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 367,
+              "ink": 3569,
+              "exact": 0.897170075651443
+            },
+            "auto": {
+              "different": 4144,
+              "ink": 4714,
+              "exact": 0.12091641917691986
+            },
+            "match": {
+              "different": 367,
+              "ink": 3759,
+              "exact": 0.9023676509710029
+            }
+          },
+          "icons_preserved": [
+            false
+          ]
+        },
+        {
+          "detected": 1,
+          "ocr": "审批通过　材料齐全，可以开始下一步流程。>",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 30,
+              "ink": 3640,
+              "exact": 0.9917582417582418
+            },
+            "auto": {
+              "different": 68,
+              "ink": 3836,
+              "exact": 0.9822732012513035
+            },
+            "match": {
+              "different": 68,
+              "ink": 3836,
+              "exact": 0.9822732012513035
+            }
+          },
+          "icons_preserved": [
+            true,
+            false
+          ]
+        },
+        {
+          "detected": 1,
+          "ocr": "文件导出 Export 已完成，请到下载中心查看记录。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 3,
+              "ink": 3394,
+              "exact": 0.9991160872127284
+            },
+            "auto": {
+              "different": 9,
+              "ink": 3587,
+              "exact": 0.9974909395037636
+            },
+            "match": {
+              "different": 9,
+              "ink": 3587,
+              "exact": 0.9974909395037636
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 2,
+          "ocr": "截止时间　周五下午如有调整将另行通知。",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 3446,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 2590,
+              "ink": 4700,
+              "exact": 0.448936170212766
+            },
+            "match": {
+              "different": 2590,
+              "ink": 4700,
+              "exact": 0.448936170212766
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "提醒设置★，重要消息将优先显示在列表顶部。",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 84,
+              "ink": 3639,
+              "exact": 0.9769167353668591
+            },
+            "auto": {
+              "different": 3830,
+              "ink": 4743,
+              "exact": 0.19249420198186806
+            },
+            "match": {
+              "different": 3830,
+              "ink": 4743,
+              "exact": 0.19249420198186806
+            }
+          },
+          "icons_preserved": [
+            true,
+            true
+          ]
+        }
+      ],
+      "seconds": 9.0956116
+    },
+    {
+      "id": "links",
+      "rows": [
+        {
+          "detected": 1,
+          "ocr": "打开共享资料了解后续安排。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 64,
+              "ink": 1492,
+              "exact": 0.9571045576407506
+            },
+            "auto": {
+              "different": 2098,
+              "ink": 2127,
+              "exact": 0.013634226610249156
+            },
+            "match": {
+              "different": 64,
+              "ink": 1593,
+              "exact": 0.9598242310106717
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "用户手册已同步至工作台。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 1186,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 0,
+              "ink": 1330,
+              "exact": 1.0
+            },
+            "match": {
+              "different": 0,
+              "ink": 1330,
+              "exact": 1.0
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "关注资产管理下的更新说明。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 1610,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 0,
+              "ink": 1552,
+              "exact": 1.0
+            },
+            "match": {
+              "different": 0,
+              "ink": 1552,
+              "exact": 1.0
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "请查阅 Project guide 中的注意事项。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 81,
+              "ink": 1827,
+              "exact": 0.9556650246305418
+            },
+            "auto": {
+              "different": 2266,
+              "ink": 2319,
+              "exact": 0.022854678740836576
+            },
+            "match": {
+              "different": 862,
+              "ink": 1867,
+              "exact": 0.5382967327262989
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "工作计划与进度回顾已经发布。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 128,
+              "ink": 1635,
+              "exact": 0.9217125382262997
+            },
+            "auto": {
+              "different": 2238,
+              "ink": 2289,
+              "exact": 0.022280471821756187
+            },
+            "match": {
+              "different": 128,
+              "ink": 1713,
+              "exact": 0.9252772913018097
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "确认资料后，请点击继续操作",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 63,
+              "ink": 1614,
+              "exact": 0.9609665427509294
+            },
+            "auto": {
+              "different": 2062,
+              "ink": 2096,
+              "exact": 0.016221374045801484
+            },
+            "match": {
+              "different": 55,
+              "ink": 1553,
+              "exact": 0.9645846748229234
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "普通文字没有下划线，也应保持原来的背景。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 2158,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 0,
+              "ink": 2270,
+              "exact": 1.0
+            },
+            "match": {
+              "different": 0,
+              "ink": 2270,
+              "exact": 1.0
+            }
+          },
+          "icons_preserved": []
+        }
+      ],
+      "seconds": 4.1281918
+    },
+    {
+      "id": "links-125",
+      "rows": [
+        {
+          "detected": 1,
+          "ocr": "打开共享资料了解后续安排。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 2193,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 3,
+              "ink": 2306,
+              "exact": 0.9986990459670425
+            },
+            "match": {
+              "different": 3,
+              "ink": 2306,
+              "exact": 0.9986990459670425
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "用户手册已同步至工作台。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 19,
+              "ink": 1694,
+              "exact": 0.9887839433293979
+            },
+            "auto": {
+              "different": 2248,
+              "ink": 2593,
+              "exact": 0.13305052063247202
+            },
+            "match": {
+              "different": 44,
+              "ink": 1937,
+              "exact": 0.977284460505937
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "关注资产管理下的更新说明。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 2272,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 1,
+              "ink": 2281,
+              "exact": 0.9995615957913196
+            },
+            "match": {
+              "different": 1,
+              "ink": 2281,
+              "exact": 0.9995615957913196
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "请查阅 Project guide 中的注意事项。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 118,
+              "ink": 2765,
+              "exact": 0.9573236889692586
+            },
+            "auto": {
+              "different": 3173,
+              "ink": 3410,
+              "exact": 0.06950146627565978
+            },
+            "match": {
+              "different": 1189,
+              "ink": 2789,
+              "exact": 0.5736823234134099
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "工作计划与进度回顾已经发布。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 2442,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 6,
+              "ink": 2534,
+              "exact": 0.9976322020520916
+            },
+            "match": {
+              "different": 6,
+              "ink": 2534,
+              "exact": 0.9976322020520916
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "确认资料后，请点击继续操作",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 119,
+              "ink": 2330,
+              "exact": 0.9489270386266094
+            },
+            "auto": {
+              "different": 2880,
+              "ink": 3112,
+              "exact": 0.07455012853470433
+            },
+            "match": {
+              "different": 104,
+              "ink": 2201,
+              "exact": 0.9527487505679236
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "普通文字没有下划线，也应保持原来的背景。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 3075,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 0,
+              "ink": 3213,
+              "exact": 1.0
+            },
+            "match": {
+              "different": 0,
+              "ink": 3213,
+              "exact": 1.0
+            }
+          },
+          "icons_preserved": []
+        }
+      ],
+      "seconds": 5.2458565
+    },
+    {
+      "id": "icons",
+      "rows": [
+        {
+          "detected": 2,
+          "ocr": "项目状态流程已经提交",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 1437,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 2063,
+              "ink": 2862,
+              "exact": 0.27917540181691125
+            },
+            "match": {
+              "different": 2063,
+              "ink": 2862,
+              "exact": 0.27917540181691125
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        },
+        {
+          "detected": 1,
+          "ocr": "重要提醒 ⭐ 请明天上午准时参加会议。",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 116,
+              "ink": 2064,
+              "exact": 0.9437984496124031
+            },
+            "auto": {
+              "different": 3021,
+              "ink": 3051,
+              "exact": 0.009832841691248762
+            },
+            "match": {
+              "different": 2673,
+              "ink": 2806,
+              "exact": 0.047398431931575224
+            }
+          },
+          "icons_preserved": [
+            false
+          ]
+        },
+        {
+          "detected": 1,
+          "ocr": "共享资料市场分析〉季度报告",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 255,
+              "ink": 1662,
+              "exact": 0.8465703971119134
+            },
+            "auto": {
+              "different": 2590,
+              "ink": 2613,
+              "exact": 0.008802143130501316
+            },
+            "match": {
+              "different": 2191,
+              "ink": 2398,
+              "exact": 0.0863219349457881
+            }
+          },
+          "icons_preserved": [
+            false,
+            false
+          ]
+        },
+        {
+          "detected": 1,
+          "ocr": "同意服务协议并确认提交。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 1599,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 1867,
+              "ink": 2110,
+              "exact": 0.11516587677725121
+            },
+            "match": {
+              "different": 1867,
+              "ink": 2110,
+              "exact": 0.11516587677725121
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        },
+        {
+          "detected": 1,
+          "ocr": "项目管理与团队安排",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 1156,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 1534,
+              "ink": 1653,
+              "exact": 0.07199032062915911
+            },
+            "match": {
+              "different": 1534,
+              "ink": 1653,
+              "exact": 0.07199032062915911
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        },
+        {
+          "detected": 1,
+          "ocr": "账号设置〉查看历史版本",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 44,
+              "ink": 1304,
+              "exact": 0.9662576687116564
+            },
+            "auto": {
+              "different": 2004,
+              "ink": 2020,
+              "exact": 0.007920792079207928
+            },
+            "match": {
+              "different": 1760,
+              "ink": 1872,
+              "exact": 0.05982905982905984
+            }
+          },
+          "icons_preserved": [
+            false
+          ]
+        },
+        {
+          "detected": 1,
+          "ocr": "服务状态O系统运行正常。",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 166,
+              "ink": 1420,
+              "exact": 0.8830985915492958
+            },
+            "auto": {
+              "different": 1747,
+              "ink": 2005,
+              "exact": 0.12867830423940152
+            },
+            "match": {
+              "different": 1747,
+              "ink": 2005,
+              "exact": 0.12867830423940152
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        }
+      ],
+      "seconds": 5.2006871
+    },
+    {
+      "id": "icons-125",
+      "rows": [
+        {
+          "detected": 2,
+          "ocr": "项目状态流程已经提交",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 2053,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 2965,
+              "ink": 4121,
+              "exact": 0.2805144382431448
+            },
+            "match": {
+              "different": 2965,
+              "ink": 4121,
+              "exact": 0.2805144382431448
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        },
+        {
+          "detected": 1,
+          "ocr": "重要提醒 ⭐ 请明天上午准时参加会议。",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 179,
+              "ink": 2868,
+              "exact": 0.9375871687587168
+            },
+            "auto": {
+              "different": 4367,
+              "ink": 4418,
+              "exact": 0.011543684925305553
+            },
+            "match": {
+              "different": 3842,
+              "ink": 4013,
+              "exact": 0.042611512584101674
+            }
+          },
+          "icons_preserved": [
+            false
+          ]
+        },
+        {
+          "detected": 1,
+          "ocr": "共享资料市场分析季度报告",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 435,
+              "ink": 2437,
+              "exact": 0.821501846532622
+            },
+            "auto": {
+              "different": 3649,
+              "ink": 3746,
+              "exact": 0.025894287239722424
+            },
+            "match": {
+              "different": 3109,
+              "ink": 3388,
+              "exact": 0.08234946871310511
+            }
+          },
+          "icons_preserved": [
+            false,
+            false
+          ]
+        },
+        {
+          "detected": 1,
+          "ocr": "同意服务协议并确认提交。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 2304,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 2666,
+              "ink": 3060,
+              "exact": 0.1287581699346405
+            },
+            "match": {
+              "different": 2666,
+              "ink": 3060,
+              "exact": 0.1287581699346405
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        },
+        {
+          "detected": 1,
+          "ocr": "项目管理与团队安排",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 1647,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 2141,
+              "ink": 2370,
+              "exact": 0.09662447257383966
+            },
+            "match": {
+              "different": 2141,
+              "ink": 2370,
+              "exact": 0.09662447257383966
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        },
+        {
+          "detected": 1,
+          "ocr": "账号设置〉查看历史版本",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 55,
+              "ink": 1829,
+              "exact": 0.9699289229086933
+            },
+            "auto": {
+              "different": 2925,
+              "ink": 2996,
+              "exact": 0.02369826435246991
+            },
+            "match": {
+              "different": 2599,
+              "ink": 2743,
+              "exact": 0.052497265767407986
+            }
+          },
+          "icons_preserved": [
+            false
+          ]
+        },
+        {
+          "detected": 1,
+          "ocr": "服务状态O系统运行正常。",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 245,
+              "ink": 1996,
+              "exact": 0.877254509018036
+            },
+            "auto": {
+              "different": 2523,
+              "ink": 2905,
+              "exact": 0.1314974182444062
+            },
+            "match": {
+              "different": 2523,
+              "ink": 2905,
+              "exact": 0.1314974182444062
+            }
+          },
+          "icons_preserved": [
+            true
+          ]
+        }
+      ],
+      "seconds": 5.6456512
+    },
+    {
+      "id": "sizes",
+      "rows": [
+        {
+          "detected": 1,
+          "ocr": "今天完成十二项资料整理任务。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 551,
+              "ink": 1900,
+              "exact": 0.71
+            },
+            "auto": {
+              "different": 2426,
+              "ink": 2432,
+              "exact": 0.002467105263157854
+            },
+            "match": {
+              "different": 688,
+              "ink": 1974,
+              "exact": 0.6514690982776089
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 2,
+          "ocr": "客户中心查查看最近的服务记录",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 1667,
+              "ink": 1890,
+              "exact": 0.11798941798941798
+            },
+            "auto": {
+              "different": 2535,
+              "ink": 2623,
+              "exact": 0.033549370949294666
+            },
+            "match": {
+              "different": 2374,
+              "ink": 2622,
+              "exact": 0.09458428680396647
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "操作指南参考资料和附件已发送。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 580,
+              "ink": 1967,
+              "exact": 0.7051347229283172
+            },
+            "auto": {
+              "different": 2783,
+              "ink": 2800,
+              "exact": 0.0060714285714286165
+            },
+            "match": {
+              "different": 2522,
+              "ink": 2608,
+              "exact": 0.03297546012269936
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "说明　文件已经更新至最新版本。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 1536,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 2804,
+              "ink": 2934,
+              "exact": 0.044308111792774385
+            },
+            "match": {
+              "different": 2804,
+              "ink": 2934,
+              "exact": 0.044308111792774385
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "报告截至周三上午，详细信息可在工作台查看。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 2177,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 2796,
+              "ink": 2896,
+              "exact": 0.03453038674033149
+            },
+            "match": {
+              "different": 2796,
+              "ink": 2896,
+              "exact": 0.03453038674033149
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "预设名称 Canvas 已保存。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 1174,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 2747,
+              "ink": 2797,
+              "exact": 0.017876296031462235
+            },
+            "match": {
+              "different": 2747,
+              "ink": 2797,
+              "exact": 0.017876296031462235
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 2,
+          "ocr": "今日发布新增功能和操作说明可随时查阅。",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 1191,
+              "ink": 3476,
+              "exact": 0.6573647871116226
+            },
+            "auto": {
+              "different": 3740,
+              "ink": 4179,
+              "exact": 0.10504905479779847
+            },
+            "match": {
+              "different": 3740,
+              "ink": 4179,
+              "exact": 0.10504905479779847
+            }
+          },
+          "icons_preserved": []
+        }
+      ],
+      "seconds": 6.5908124
+    },
+    {
+      "id": "sizes-125",
+      "rows": [
+        {
+          "detected": 1,
+          "ocr": "今天完成十二项资料整理任务。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 722,
+              "ink": 2665,
+              "exact": 0.7290806754221388
+            },
+            "auto": {
+              "different": 3315,
+              "ink": 3457,
+              "exact": 0.04107607752386466
+            },
+            "match": {
+              "different": 976,
+              "ink": 2806,
+              "exact": 0.6521739130434783
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 2,
+          "ocr": "客户中心查查看最近的服务记录",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 2261,
+              "ink": 2584,
+              "exact": 0.125
+            },
+            "auto": {
+              "different": 3490,
+              "ink": 3661,
+              "exact": 0.04670854957661841
+            },
+            "match": {
+              "different": 3271,
+              "ink": 3659,
+              "exact": 0.10603990161246246
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "操作指南参考资料和附件已发送。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 828,
+              "ink": 2828,
+              "exact": 0.7072135785007072
+            },
+            "auto": {
+              "different": 4036,
+              "ink": 4082,
+              "exact": 0.011268985791278774
+            },
+            "match": {
+              "different": 3465,
+              "ink": 3604,
+              "exact": 0.03856825749167592
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "说明　文件已经更新至最新版本。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 2189,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 3922,
+              "ink": 4073,
+              "exact": 0.03707341026270561
+            },
+            "match": {
+              "different": 3922,
+              "ink": 4073,
+              "exact": 0.03707341026270561
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "报告截至周三上午，详细信息可在工作台查看。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 3322,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 4170,
+              "ink": 4341,
+              "exact": 0.03939184519695926
+            },
+            "match": {
+              "different": 4170,
+              "ink": 4341,
+              "exact": 0.03939184519695926
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "预设名称 Canvas 已保存。",
+          "correct": true,
+          "metrics": {
+            "proof": {
+              "different": 0,
+              "ink": 1694,
+              "exact": 1.0
+            },
+            "auto": {
+              "different": 4009,
+              "ink": 4058,
+              "exact": 0.01207491375061609
+            },
+            "match": {
+              "different": 4009,
+              "ink": 4058,
+              "exact": 0.01207491375061609
+            }
+          },
+          "icons_preserved": []
+        },
+        {
+          "detected": 1,
+          "ocr": "今日发布，新增功能和操作说明可随时查阅。",
+          "correct": false,
+          "metrics": {
+            "proof": {
+              "different": 1706,
+              "ink": 5093,
+              "exact": 0.665030433928922
+            },
+            "auto": {
+              "different": 5544,
+              "ink": 6286,
+              "exact": 0.1180400890868597
+            },
+            "match": {
+              "different": 5544,
+              "ink": 6286,
+              "exact": 0.1180400890868597
+            }
+          },
+          "icons_preserved": []
+        }
+      ],
+      "seconds": 8.6517728
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+# Local environments, builds and installer output
+/.venv/
+/build/
+/dist/
+/work/
+/archive/
+/.pytest_cache/
+/.ruff_cache/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.obj
+*.pdb
+*.exp
+*.lib
+*.exe
+/rust/target/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Large runtime assets are restored from the versioned full source archive.
+/anytext/models69/*.onnx
+/rust/assets/fonts/
+/rust/assets/NotoSansSC.ttf
+/rust/SoNovel/app.jar
+/rust/SoNovel/SoNovel-*-source.zip
+/rust/SoNovel/runtime/
+/rust/runtime/*.dll
+/rust/SoNovel/bridge/*.part
+/rust/SoNovel/bridge/book.txt
+/rust/SoNovel/bridge/missing.json
+
+# Keep the curated reference inputs and manual figures already tracked.
+/reports/*
+!/reports/independent/
+/rust/reports/*
+/.cargo/config.toml
+/vendor/
+*.zip
+!/rust/assets/books/classics.zip
+
+# Private runtime documents
+**/profile.json
+**/progress.json
+**/pending.json
+**/downloads/
+**/screenshots/
+**/.env

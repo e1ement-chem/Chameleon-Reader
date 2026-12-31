@@ -1,0 +1,19 @@
+{
+  "inputs": [
+    "今天请查收 <span>Windows</span> 版本的更新说明。",
+    "门口有一家 <span>Coffee</span> 店，旁边就是公园。",
+    "先用 <span>Word</span> 编写，再用 <span>Excel</span> 整理表格。",
+    "系统 <span>Release</span> 发布后，请重启 <span>Office</span>。",
+    "在 <span>Visual Studio Code</span> 里打开项目文件。",
+    "使用 <span>Rust</span> 编写 <span>Windows</span> 原生客户端。"
+  ],
+  "target": [
+    "远处的 <span>Station</span> 门前停着班车。",
+    "我看见 <span>River</span> 边的长椅。",
+    "从 <span>West</span> 到 <span>East</span> 穿过小镇。",
+    "一辆 <span>Bus</span> 路过 <span>Lake</span>。",
+    "我们在 <span>North</span> 的街角碰面。",
+    "这本 <span>Book</span> 叫 <span>Morning</span>。"
+  ],
+  "browser": "159.0.4402.78"
+}

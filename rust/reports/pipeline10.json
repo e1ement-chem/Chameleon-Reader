@@ -1,0 +1,65 @@
+{
+  "synthetic_loopback": true,
+  "settings": {
+    "chapters": 1500,
+    "delay_ms": 140,
+    "first_delay_ms": 1200,
+    "min_interval_ms": 500,
+    "limit": 100,
+    "keep_alive": true
+  },
+  "current": {
+    "worker_sha256": "52ea1b241cd4a20071a232638633e131a58efc813cc82b0d4f08e6d3679ba912",
+    "legacy_fixture_pacing_skipped": false,
+    "elapsed_ms": 8317.3,
+    "under_minute": true,
+    "chapters_per_second": 180.35,
+    "bytes": 4831893,
+    "mib": 4.608,
+    "txt_sha256": "01965ed6fd6e42a80890f5f4d93af714a749319927209d4cd133214ad2436dfb",
+    "chapters_verified": 1500,
+    "workers": 100,
+    "peak_concurrency": 29,
+    "connections": 29,
+    "chapter_requests": 1500,
+    "completed_before_first": 215,
+    "out_of_order": true,
+    "first_request_ms": 695.1,
+    "first_response_ms": 799.5,
+    "first_progress_ms": 812.1,
+    "first_written_ms": 1882.5,
+    "progress_frames": 1501,
+    "progress": [
+      {
+        "second": 1,
+        "responses": 38,
+        "done": 38,
+        "written": 0
+      },
+      {
+        "second": 2,
+        "responses": 239,
+        "done": 239,
+        "written": 237
+      },
+      {
+        "second": 5,
+        "responses": 839,
+        "done": 839,
+        "written": 837
+      }
+    ],
+    "last_frame": {
+      "kind": "progress",
+      "done": 1500,
+      "written": 1500,
+      "failed": 0,
+      "total": 1500,
+      "workers": 100,
+      "bytes": 4831893,
+      "requests": 1500,
+      "elapsedMs": 7631,
+      "chaptersPerSec": 196.6
+    }
+  }
+}

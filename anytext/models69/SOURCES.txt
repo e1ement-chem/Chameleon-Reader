@@ -1,0 +1,31 @@
+Chameleon 6.9 modified all three upstream ONNX files for offline CPU inference.
+Modification: large floating weights are stored in FP16 with Cast to FP32.
+Detector: partitioned the stem with an 8-row halo and two pointwise blocks by height.
+FP32 input, output and activation types, small constants and CTC alphabets are retained.
+Original models and rights belong to their respective authors and licensors.
+See LICENSE.txt and MODEL_LICENSES.md for license and attribution.
+
+Modified files distributed with Chameleon
+PP-OCRv6_det_medium.onnx  SHA256 3d5e68378c73a33912987831289b09f2960b07854ae9021d2ca57cfa71834611
+PP-OCRv6_rec_medium.onnx  SHA256 fb4c2bafce6101bdec748e7aaa7426afb3f296156643ad28016754a45ad578b8
+ch_PP-OCRv5_rec_server.onnx  SHA256 43562a6fbc0cc3b8c28f549d9aaf0c0ab8a15b08ec5a543f1cc1832837f0af46
+
+Upstream originals and checksums before conversion
+RapidOCR registry v3.10.0, as included in the RapidOCR 3.10.1 Python wheel.
+Source record and notices
+https://github.com/RapidAI/RapidOCR/blob/main/python/rapidocr/default_models.yaml
+https://github.com/RapidAI/RapidOCR/blob/main/python/MODEL_LICENSES.md
+
+Detector
+https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv6/det/PP-OCRv6_det_medium.onnx
+SHA256 92078b7355007ccfffcd4c8cd441a3afd4538904d06881b29a155e1e679907c2
+
+First recognizer
+https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv6/rec/PP-OCRv6_rec_medium.onnx
+SHA256 eef444829dbbe18d7fea59a3f6eb75647518d2b3a9568d27c92e42940204894b
+
+Second recognizer
+https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv5/rec/ch_PP-OCRv5_rec_server.onnx
+SHA256 e09385400eaaaef34ceff54aeb7c4f0f1fe014c27fa8b9905d4709b65746562a
+
+See LICENSE.txt and MODEL_LICENSES.md for license and attribution.

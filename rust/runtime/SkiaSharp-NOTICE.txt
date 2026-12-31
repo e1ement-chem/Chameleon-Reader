@@ -1,0 +1,14 @@
+Anytext Rust 2.1 - optional synthetic bold rasterization
+
+The package contains the unmodified Windows x64 native library libSkiaSharp.dll
+from SkiaSharp.NativeAssets.Win32 4.159.0.
+https://www.nuget.org/packages/SkiaSharp.NativeAssets.Win32/4.159.0
+SHA256 9F01058A37F223FD03CE5E25CDF7A7D986EA5421CC6F291DC27520E646138A44
+
+See SkiaSharp-LICENSE.txt and SkiaSharp-THIRD-PARTY-NOTICES.txt for the
+upstream licenses, including the Skia copyright and BSD license under "skia".
+The Rust implementation in src/outline.rs uses the 4x LCD sampling method
+and filter coefficients from Skia. The path conversion in src/outline/sink.rs
+follows the quadratic reconstruction approach in the Windows Skia backend.
+https://github.com/google/skia/blob/main/src/core/SkScalerContext.cpp
+https://github.com/google/skia/blob/main/src/utils/win/SkDWriteGeometrySink.cpp

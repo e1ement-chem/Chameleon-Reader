@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data:;style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>变色龙 5.3 · 中文自适应排版测试</title>
+<style>
+:root{--ink:#152d31;--sub:#506669;--brand:#087c67;--line:#d8e5e2;--paper:#f3f7f6;--green:#e3f4ed}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:14px/1.7 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{margin:auto;max-width:1590px;padding:30px 32px 46px}header,.bar,.title{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+h1,h2,p{margin:0}h1{font-size:clamp(25px,2.2vw,34px);line-height:1.45;letter-spacing:.01em;margin:6px 0}h2{font-size:17px;line-height:1.7}
+.brand{font-size:13px;font-weight:650;color:var(--brand);letter-spacing:.13em}.sub,small{color:var(--sub);font-size:13px}
+.metrics,.compare{display:grid;gap:14px;margin:18px 0}.metrics{grid-template-columns:repeat(4,minmax(0,1fr))}.compare{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:12px}
+section,.card,.result{border:1px solid var(--line);background:white;border-radius:15px;box-shadow:0 1px 2px #153e3208}
+section,.card{padding:15px 19px}.card strong{display:block;font-size:28px;color:var(--brand);letter-spacing:.01em}.card small{display:block;font-size:12px}
+button,select{border:1px solid #d4e1df;border-radius:8px;color:var(--ink);background:white;padding:7px 13px;cursor:pointer;font:inherit}
+button:hover,select:hover{background:#eef6f4}button.active{background:var(--brand);color:white;border-color:var(--brand)}
+button:focus-visible,select:focus-visible,tr:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.flex{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.result{overflow:hidden}.title{min-height:54px;padding:11px 15px;background:#fbfdfc;border-bottom:1px solid var(--line);font-weight:600}
+.picture{margin:auto;max-width:100%;position:relative;cursor:pointer}.picture img{display:block;width:100%}
+.highlight{position:absolute;left:0;right:0;background:#42b6a511;outline:1px solid #29a88790;outline-offset:-1px;pointer-events:none}
+.scroll{overflow:auto;margin:9px 0 14px}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:13px;text-align:right}
+th,td{border-bottom:1px solid #e9eeed;padding:8px 10px}th{background:#f7faf9;color:var(--sub);font-weight:520}
+tbody tr:last-child td{border:0}td:nth-child(2),th:nth-child(2){text-align:left}tbody tr{cursor:pointer}tbody tr:hover{background:#f3f9f6}tr.active{background:var(--green);color:#055945}.bad{color:#ae432a}
+#inspect{background:#f4f8f7;border-radius:11px;padding:13px 17px}#inspect b{color:#145b50}
+.chip{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;background:white;border:1px solid #d9e3e0;border-radius:8px;padding:3px 9px;max-width:100%;white-space:pre-wrap}
+.chip i{display:inline-block;border-radius:3px;height:10px;width:10px}#inspect .flex{margin-top:7px}
+details{margin:17px 0}summary{font-weight:620;cursor:pointer}details section{margin-top:6px}p+p{margin-top:6px}
+code{font:13px/1.75 Consolas,monospace;word-break:break-all}li{margin:5px 0}
+@media(max-width:1060px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.compare{grid-template-columns:1fr}main{padding:17px}}
+@media(max-width:620px){main{padding:11px}.metrics{gap:8px}.card,section{padding:12px}.card strong{font-size:21px}.card small{font-size:11px}button,select{padding:5px 9px}}
+</style>
+<main>
+<header>
+<div><div class="brand">变色龙 5.3　/　离线排版验证</div>
+<h1>把中英文界面换成连续中文</h1>
+<p class="sub">同一份识别结果，同一段文字。对照两种排版的实际截图，检查字号、字重、基线和标点。</p></div>
+<select id="scale" aria-label="浏览器显示比例"><option value="100">浏览器 100%</option><option value="125">浏览器 125%</option></select>
+</header>
+<div class="metrics" id="metrics"></div>
+<div class="bar">
+<div class="flex" id="groups"></div>
+<div class="flex">
+<select id="mode" aria-label="对照图">
+<option value="before,after">关闭与开启</option>
+<option value="target,after">浏览器目标与实际换文</option>
+<option value="source,after">原图与实际换文</option>
+<option value="source,proof">原图与原文重绘</option>
+<option value="after,manual">手动修改前后</option>
+</select>
+<label><input id="frame" type="checkbox" checked> 标记选中行</label>
+<label><input id="zoom" type="checkbox"> 放大</label>
+</div>
+</div>
+<div class="compare">
+<div class="result"><div class="title"><span id="title0"></span><small id="size"></small></div>
+<div class="picture" id="pane0"><img id="img0" alt="对照图"><div class="highlight"></div></div></div>
+<div class="result"><div class="title"><span id="title1"></span><small id="case-score"></small></div>
+<div class="picture" id="pane1"><img id="img1" alt="输出图"><div class="highlight"></div></div></div>
+</div>
+<section>
+<div class="bar"><h2>逐行对比</h2><small>单击图片或表格选行。表中显示 RGB 完全一致的前景像素比例。</small></div>
+<div class="scroll"><table><thead><tr><th>行</th><th>阅读文字</th><th>作用</th><th>原文重绘</th><th>关闭</th><th>开启</th><th>开启后差异像素</th><th>分隔保留</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div id="inspect"></div>
+</section>
+<details open><summary>如何核对结果</summary><section>
+<div id="summary"></div>
+<ul>
+<li>本机无头 Edge 生成白底列表、全英文、分隔符及深色面板四组原创页面，每组各测 100% 与 125%。同一段内容在两个显示比例下重复测量。此为开发回归集。</li>
+<li>识别程序先在隔离目录读取原始 PNG，完成 OCR、字形拟合和原文重绘，随后才通过标准输入收到替换段落。它无法从输入目录读取浏览器参考图。每段文字以换行结束，按实际行宽排版，未给出原文字数或参考字体。</li>
+<li>两列使用同一版软件的自动绘制质量和同一份识别数据。关闭时沿用原字位排版，开启时参考同列汉字和替换文字，协调字号、粗细、基线与标点。全英文区域缺少中文字体证据，软件会选择本机中文字体并参考该字体的渲染信息。</li>
+<li>目标图由 Edge 另行绘制。每行差异按 RGB 任一通道不相同计一个像素，分母为输出或参考中异于背景色的像素并集。主分数包含图标和分隔符，同时报告排除其布局矩形后的文字分数。</li>
+<li>分隔符样例中，小说文本未包含原图中的分隔符。参考页沿用原有分隔位置。日期、数字、连接词、普通标点和人名中点作为反例。图标及分隔元素的可见位置单独检查。</li>
+<li>每张图另取一行进行手动修改，把前两个字设为红色、宋体、加粗、增大一像素并加下划线，其余改为绿色。核对实际着色、保护区、固定文字、校对原文和分页。手动修改没有独立参考图，不计入主分数。</li>
+<li>无相邻中文、字体缺失、原图背景复杂或辨识不清时仍可能匹配失败。这里的数值不能推算任意桌面窗口或小说全文的准确率。</li>
+</ul></section></details>
+<details><summary>在源码包中复跑</summary><section>
+<p>在 Windows 的 rust 目录中运行，需具备 Rust 环境、项目依赖、OCR 运行库和模型、Python、NumPy 及 Pillow。使用固定截图时无需浏览器。</p>
+<code>python tools/adaptive.py --out target/adaptive-check --report<br>cargo test --release --offline --locked --test adaptive_layout</code>
+<p>原始输入、目标图及页面生成器位于 tests/adaptive，测量结果保存在 reports/adaptive.json。目录内的 render.py 可在安装 Playwright 和 Edge 后生成另一份截图到 target/adaptive-edge，不会覆盖固定输入。</p>
+</section></details>
+</main>
+<script>
+const {data,pics}=/*PAYLOAD*/;
+const $=id=>document.getElementById(id), s=data.summary;
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pct=x=>(x*100).toFixed(4)+"%";
+const hex=c=>"#"+c.map(n=>n.toString(16).padStart(2,"0")).join("");
+function card(label,n,total,info){return '<div class="card">'+label+'<strong>'+n+' / '+total+'</strong><small>'+info+'</small></div>'}
+$("metrics").innerHTML=card("原文识别正确",s.ocr,s.lines,"原文重绘达标 "+s.proof.passed+" 行次")+card("关闭后换文 ≥ 99%",s.before.passed,s.lines,"差异 "+s.before.different+" / "+s.before.ink+" 像素")+card("开启后换文 ≥ 99%",s.after.passed,s.lines,"最低 "+pct(s.after.minimum)+" · 完全一致 "+s.after.perfect+" 行次")+card("保留独立分隔符",s.recognized,s.positive,"误判 "+s.false_positives+" 处 · 正文完整 "+s.complete+" 行次");
+$("summary").innerHTML="<p>开启后的总前景一致率为 "+pct(s.after.exact)+"，有 "+s.after.different+" / "+s.after.ink+" 个像素不同。排除图标与分隔矩形后，差异为 "+s.text.different+" / "+s.text.ink+"。保留区域逐像素不变 "+s.protected_ok+" / "+s.protected+" 处。</p><p>实际切换排版的行数为 "+s.adaptive+"，其余沿用原布局。手动覆盖、校对原文和阅读控制器验证完整通过 "+s.checked+" / "+data.cases.length+" 张。</p>";
+let group="desk",active=3;
+const names={desk:"日间列表",latin:"全英文",dividers:"分隔符",night:"深色面板"};
+const labels={before:"关闭中文自适应",after:"开启中文自适应",target:"浏览器独立目标",source:"原始截图",proof:"原文重绘",manual:"手动修改字体与颜色"};
+for(const [id,title]of Object.entries(names)){
+ const b=document.createElement("button");b.textContent=title;b.dataset.key=id;
+ b.onclick=()=>{group=id;active=group==="dividers"?0:group==="latin"?2:3;draw()};$("groups").append(b);
+}
+const page=()=>data.cases.find(c=>c.id===group+"-"+$("scale").value);
+function runs(items){
+ return items.map(([start,end,face,color])=>'<span class="chip"><i style="background:'+hex(color)+'"></i>'+esc(face.family)+" "+face.size+" px · "+face.weight+' <small>第 '+(start+1)+"–"+end+" 字</small></span>").join("");
+}
+function selection(){
+ const c=page(),r=c.rows[active];
+ document.querySelectorAll(".highlight").forEach(b=>{b.style.display=$("frame").checked?"block":"none";b.style.top=100*r.top/c.height+"%";b.style.height=100*(r.bottom-r.top)/c.height+"%"});
+ document.querySelectorAll("#rows tr").forEach((tr,i)=>tr.classList.toggle("active",i===active));
+ const check=c.controls;
+ $("inspect").innerHTML="<b>第 "+r.index+" 行</b>　原文　"+esc(r.original)+"<p>TXT 输入　"+esc(r.book)+"</p><p>参考画面　"+esc(r.target)+"</p><div class='flex'>关闭　"+runs(r.before_spans)+"</div><div class='flex'>开启　"+runs(r.spans)+"</div><p class='sub'>基线 y = "+r.baseline+" px。手动修改试验选在第 "+check.row+" 行，检出 "+check.colored_pixels+" 个接近指定颜色的字形像素。</p>";
+}
+function val(m){return '<td class="'+(m.exact<.99?"bad":"")+'" title="差异 '+m.different+' / '+m.ink+' 像素">'+pct(m.exact)+'</td>'}
+function draw(){
+ const c=page(),modes=$("mode").value.split(",");
+ if(modes[1]==="manual")active=c.controls.row-1;
+ document.querySelectorAll("#groups button").forEach(b=>b.classList.toggle("active",b.dataset.key===group));
+ $("size").textContent=c.width+" × "+c.height+" px";
+ $("case-score").textContent="当前图片换文达标 "+c.rows.filter(r=>r.metrics.after.exact>=.99).length+" / "+c.rows.length+" 行";
+ modes.forEach((mode,j)=>{
+  $("title"+j).textContent=labels[mode];$("img"+j).src=pics[c.id][mode];
+  const pane=$("pane"+j);pane.style.width=$("zoom").checked?"100%":c.width+"px";
+  pane.onclick=ev=>{const y=(ev.clientY-pane.getBoundingClientRect().top)/pane.clientHeight*c.height;const index=c.rows.findIndex(r=>r.top<=y&&r.bottom>y);if(index>=0){active=index;selection()}};
+ });
+ const role={body:"正文",title:"标题",note:"小注"};
+ $("rows").innerHTML=c.rows.map(r=>"<tr><td>"+r.index+"</td><td>"+esc(r.book)+"</td><td>"+role[r.role]+"</td>"+val(r.metrics.proof)+val(r.metrics.before)+val(r.metrics.after)+"<td>"+r.metrics.after.different+" / "+r.metrics.after.ink+"</td><td>"+(r.divider?esc(r.divider)+" "+(r.divider_correct&&r.protected?"保留":"待查"):r.anchors.length?"误判":"—")+"</td></tr>").join("");
+ document.querySelectorAll("#rows tr").forEach((tr,i)=>{tr.tabIndex=0;tr.onclick=()=>{active=i;selection()};tr.onkeydown=e=>{if(e.key==="Enter")tr.click()}});
+ selection();
+}
+for(const id of ["scale","mode","frame","zoom"])$(id).onchange=draw;
+draw();
+</script>
+</html>

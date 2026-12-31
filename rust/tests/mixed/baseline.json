@@ -1,0 +1,2238 @@
+{
+  "manifest_sha256": "14248e5d038b36fe45cabf8fcc6463928a4c8f7d3605c1553b9f766231a45d28",
+  "cases": [
+    {
+      "id": "0_0",
+      "detected": 16,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "文档编号 A1245 状态正常",
+          "correct": true,
+          "redraw": {
+            "ink": 1264,
+            "different": 154
+          },
+          "replacement": {
+            "ink": 886,
+            "different": 620
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "第 3 版报表已于 2026-01-15 更新",
+          "correct": true,
+          "redraw": {
+            "ink": 1599,
+            "different": 504
+          },
+          "replacement": {
+            "ink": 842,
+            "different": 594
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "项目 Anytext 的版本为 2.0",
+          "correct": true,
+          "redraw": {
+            "ink": 1252,
+            "different": 337
+          },
+          "replacement": {
+            "ink": 807,
+            "different": 593
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "今天 10:30 在 B2 会议室开会",
+          "correct": true,
+          "redraw": {
+            "ink": 1278,
+            "different": 693
+          },
+          "replacement": {
+            "ink": 836,
+            "different": 610
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "Word 和 Excel 格式均支持",
+          "correct": true,
+          "redraw": {
+            "ink": 1289,
+            "different": 391
+          },
+          "replacement": {
+            "ink": 661,
+            "different": 552
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "使用 Rust 进行 UI 开发",
+          "correct": true,
+          "redraw": {
+            "ink": 1077,
+            "different": 239
+          },
+          "replacement": {
+            "ink": 903,
+            "different": 621
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "完成进度 90% 用时 15 分钟",
+          "correct": true,
+          "redraw": {
+            "ink": 1347,
+            "different": 254
+          },
+          "replacement": {
+            "ink": 658,
+            "different": 441
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "TOP 10 销售排行榜",
+          "correct": true,
+          "redraw": {
+            "ink": 990,
+            "different": 171
+          },
+          "replacement": {
+            "ink": 752,
+            "different": 496
+          }
+        },
+        {
+          "row": 9,
+          "ocr": "12. 产品需求评审记录",
+          "correct": true,
+          "redraw": {
+            "ink": 1007,
+            "different": 63
+          },
+          "replacement": {
+            "ink": 745,
+            "different": 0
+          }
+        },
+        {
+          "row": 10,
+          "ocr": "01 工作流程及注意事项",
+          "correct": true,
+          "redraw": {
+            "ink": 1189,
+            "different": 58
+          },
+          "replacement": {
+            "ink": 824,
+            "different": 572
+          }
+        },
+        {
+          "row": 11,
+          "ocr": "8、2026 年度培训计划",
+          "correct": true,
+          "redraw": {
+            "ink": 1077,
+            "different": 385
+          },
+          "replacement": {
+            "ink": 884,
+            "different": 770
+          }
+        },
+        {
+          "row": 12,
+          "ocr": "（1） 阅读 Terms and Conditions",
+          "correct": false,
+          "redraw": {
+            "ink": 1445,
+            "different": 743
+          },
+          "replacement": {
+            "ink": 963,
+            "different": 707
+          }
+        },
+        {
+          "row": 13,
+          "ocr": "微信 WeChat 客户端 4.0 版",
+          "correct": true,
+          "redraw": {
+            "ink": 1389,
+            "different": 383
+          },
+          "replacement": {
+            "ink": 805,
+            "different": 557
+          }
+        },
+        {
+          "row": 14,
+          "ocr": "系统管理员·Admin",
+          "correct": false,
+          "redraw": {
+            "ink": 993,
+            "different": 268
+          },
+          "replacement": {
+            "ink": 696,
+            "different": 445
+          }
+        },
+        {
+          "row": 15,
+          "ocr": "2026 年第 3 次需求评审",
+          "correct": true,
+          "redraw": {
+            "ink": 1120,
+            "different": 233
+          },
+          "replacement": {
+            "ink": 942,
+            "different": 805
+          }
+        },
+        {
+          "row": 16,
+          "ocr": "数据导出为 PDF 文件",
+          "correct": true,
+          "redraw": {
+            "ink": 1059,
+            "different": 133
+          },
+          "replacement": {
+            "ink": 665,
+            "different": 367
+          }
+        }
+      ]
+    },
+    {
+      "id": "0_1",
+      "detected": 16,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "文档编号 A1245 状态正常",
+          "correct": true,
+          "redraw": {
+            "ink": 994,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 622,
+            "different": 0
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "第 3 版报表已于 2026-01-15 更新",
+          "correct": true,
+          "redraw": {
+            "ink": 1263,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 555,
+            "different": 0
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "项目 Anytext 的版本为 2.0",
+          "correct": true,
+          "redraw": {
+            "ink": 1018,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 478,
+            "different": 0
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "今天 10:30 在 B2 会议室开会",
+          "correct": true,
+          "redraw": {
+            "ink": 980,
+            "different": 215
+          },
+          "replacement": {
+            "ink": 633,
+            "different": 119
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "Word 和 Excel 格式均支持",
+          "correct": true,
+          "redraw": {
+            "ink": 1037,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 465,
+            "different": 94
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "使用 Rust 进行 UI 开发",
+          "correct": true,
+          "redraw": {
+            "ink": 881,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 650,
+            "different": 0
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "完成进度 90% 用时 15 分钟",
+          "correct": true,
+          "redraw": {
+            "ink": 1124,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 489,
+            "different": 0
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "TOP 10 销售排行榜",
+          "correct": true,
+          "redraw": {
+            "ink": 772,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 584,
+            "different": 0
+          }
+        },
+        {
+          "row": 9,
+          "ocr": "12.产品需求评审记录",
+          "correct": false,
+          "redraw": {
+            "ink": 825,
+            "different": 12
+          },
+          "replacement": {
+            "ink": 584,
+            "different": 0
+          }
+        },
+        {
+          "row": 10,
+          "ocr": "01 工作流程及注意事项",
+          "correct": true,
+          "redraw": {
+            "ink": 976,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 634,
+            "different": 0
+          }
+        },
+        {
+          "row": 11,
+          "ocr": "8、2026 年度培训计划",
+          "correct": true,
+          "redraw": {
+            "ink": 866,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 553,
+            "different": 0
+          }
+        },
+        {
+          "row": 12,
+          "ocr": "（1） 阅读 Terms and Conditions",
+          "correct": false,
+          "redraw": {
+            "ink": 1143,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 636,
+            "different": 328
+          }
+        },
+        {
+          "row": 13,
+          "ocr": "微信 WeChat 客户端 4.0 版",
+          "correct": true,
+          "redraw": {
+            "ink": 1096,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 570,
+            "different": 0
+          }
+        },
+        {
+          "row": 14,
+          "ocr": "系统管理员·Admin",
+          "correct": false,
+          "redraw": {
+            "ink": 819,
+            "different": 20
+          },
+          "replacement": {
+            "ink": 517,
+            "different": 0
+          }
+        },
+        {
+          "row": 15,
+          "ocr": "2026 年第 3 次需求评审",
+          "correct": true,
+          "redraw": {
+            "ink": 900,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 612,
+            "different": 0
+          }
+        },
+        {
+          "row": 16,
+          "ocr": "数据导出为 PDF 文件",
+          "correct": true,
+          "redraw": {
+            "ink": 849,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 532,
+            "different": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "0_2",
+      "detected": 16,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "文档编号 A1245 状态正常",
+          "correct": true,
+          "redraw": {
+            "ink": 1806,
+            "different": 393
+          },
+          "replacement": {
+            "ink": 1292,
+            "different": 918
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "第 3 版报表已于 2026-01-15 更新",
+          "correct": true,
+          "redraw": {
+            "ink": 2253,
+            "different": 768
+          },
+          "replacement": {
+            "ink": 1283,
+            "different": 977
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "项目 Anytext 的版本为 2.0",
+          "correct": true,
+          "redraw": {
+            "ink": 1862,
+            "different": 728
+          },
+          "replacement": {
+            "ink": 1065,
+            "different": 791
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "今天 10:30 在 B2 会议室开会",
+          "correct": true,
+          "redraw": {
+            "ink": 1738,
+            "different": 568
+          },
+          "replacement": {
+            "ink": 1345,
+            "different": 971
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "Word 和 Excel 格式均支持",
+          "correct": true,
+          "redraw": {
+            "ink": 1844,
+            "different": 739
+          },
+          "replacement": {
+            "ink": 1028,
+            "different": 880
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "使用 Rust 进行 UI 开发",
+          "correct": true,
+          "redraw": {
+            "ink": 1466,
+            "different": 398
+          },
+          "replacement": {
+            "ink": 1400,
+            "different": 1030
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "完成进度 90% 用时 15 分钟",
+          "correct": true,
+          "redraw": {
+            "ink": 1893,
+            "different": 474
+          },
+          "replacement": {
+            "ink": 1015,
+            "different": 709
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "TOP 10 销售排行榜",
+          "correct": true,
+          "redraw": {
+            "ink": 1417,
+            "different": 408
+          },
+          "replacement": {
+            "ink": 1336,
+            "different": 1172
+          }
+        },
+        {
+          "row": 9,
+          "ocr": "12. 产品需求评审记录",
+          "correct": true,
+          "redraw": {
+            "ink": 1438,
+            "different": 129
+          },
+          "replacement": {
+            "ink": 1091,
+            "different": 909
+          }
+        },
+        {
+          "row": 10,
+          "ocr": "01 工作流程及注意事项",
+          "correct": true,
+          "redraw": {
+            "ink": 1656,
+            "different": 171
+          },
+          "replacement": {
+            "ink": 1192,
+            "different": 887
+          }
+        },
+        {
+          "row": 11,
+          "ocr": "8、2026年度培训计划",
+          "correct": false,
+          "redraw": {
+            "ink": 1541,
+            "different": 1268
+          },
+          "replacement": {
+            "ink": 1049,
+            "different": 786
+          }
+        },
+        {
+          "row": 12,
+          "ocr": "(1) 阅读 Terms and Conditions",
+          "correct": false,
+          "redraw": {
+            "ink": 2036,
+            "different": 1846
+          },
+          "replacement": {
+            "ink": 1523,
+            "different": 1489
+          }
+        },
+        {
+          "row": 13,
+          "ocr": "微信 WeChat 客户端 4.0 版",
+          "correct": true,
+          "redraw": {
+            "ink": 1990,
+            "different": 764
+          },
+          "replacement": {
+            "ink": 1239,
+            "different": 933
+          }
+        },
+        {
+          "row": 14,
+          "ocr": "系统管理员·Admin",
+          "correct": false,
+          "redraw": {
+            "ink": 1557,
+            "different": 630
+          },
+          "replacement": {
+            "ink": 903,
+            "different": 0
+          }
+        },
+        {
+          "row": 15,
+          "ocr": "2026 年第 3 次需求评审",
+          "correct": true,
+          "redraw": {
+            "ink": 1675,
+            "different": 459
+          },
+          "replacement": {
+            "ink": 1291,
+            "different": 1097
+          }
+        },
+        {
+          "row": 16,
+          "ocr": "数据导出为 PDF 文件",
+          "correct": true,
+          "redraw": {
+            "ink": 1501,
+            "different": 208
+          },
+          "replacement": {
+            "ink": 985,
+            "different": 587
+          }
+        }
+      ]
+    },
+    {
+      "id": "0_3",
+      "detected": 16,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "文档编号 A1245 状态正常",
+          "correct": true,
+          "redraw": {
+            "ink": 1224,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 796,
+            "different": 275
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "第 3 版报表已于 2026-01-15 更新",
+          "correct": true,
+          "redraw": {
+            "ink": 1486,
+            "different": 18
+          },
+          "replacement": {
+            "ink": 821,
+            "different": 569
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "项目 Anytext 的版本为 2.0",
+          "correct": true,
+          "redraw": {
+            "ink": 1306,
+            "different": 13
+          },
+          "replacement": {
+            "ink": 740,
+            "different": 533
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "今天 10:30 在 B2 会议室开会",
+          "correct": true,
+          "redraw": {
+            "ink": 1198,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 802,
+            "different": 307
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "Word 和 Excel 格式均支持",
+          "correct": true,
+          "redraw": {
+            "ink": 1255,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 573,
+            "different": 201
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "使用 Rust 进行 UI 开发",
+          "correct": true,
+          "redraw": {
+            "ink": 1033,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 833,
+            "different": 448
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "完成进度 90% 用时 15 分钟",
+          "correct": true,
+          "redraw": {
+            "ink": 1322,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 595,
+            "different": 248
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "TOP 10 销售排行榜",
+          "correct": true,
+          "redraw": {
+            "ink": 966,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 741,
+            "different": 299
+          }
+        },
+        {
+          "row": 9,
+          "ocr": "12. 产品需求评审记录",
+          "correct": true,
+          "redraw": {
+            "ink": 1015,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 739,
+            "different": 210
+          }
+        },
+        {
+          "row": 10,
+          "ocr": "01 工作流程及注意事项",
+          "correct": true,
+          "redraw": {
+            "ink": 1173,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 780,
+            "different": 218
+          }
+        },
+        {
+          "row": 11,
+          "ocr": "8、2026 年度培训计划",
+          "correct": true,
+          "redraw": {
+            "ink": 1083,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 731,
+            "different": 267
+          }
+        },
+        {
+          "row": 12,
+          "ocr": "（1） 阅读 Terms and Conditions",
+          "correct": false,
+          "redraw": {
+            "ink": 1389,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 737,
+            "different": 337
+          }
+        },
+        {
+          "row": 13,
+          "ocr": "微信 WeChat 客户端 4.0 版",
+          "correct": true,
+          "redraw": {
+            "ink": 1354,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 707,
+            "different": 208
+          }
+        },
+        {
+          "row": 14,
+          "ocr": "系统管理员·Admin",
+          "correct": false,
+          "redraw": {
+            "ink": 1020,
+            "different": 104
+          },
+          "replacement": {
+            "ink": 653,
+            "different": 145
+          }
+        },
+        {
+          "row": 15,
+          "ocr": "2026 年第 3 次需求评审",
+          "correct": true,
+          "redraw": {
+            "ink": 1111,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 829,
+            "different": 383
+          }
+        },
+        {
+          "row": 16,
+          "ocr": "数据导出为 PDF 文件",
+          "correct": true,
+          "redraw": {
+            "ink": 1037,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 666,
+            "different": 279
+          }
+        }
+      ]
+    },
+    {
+      "id": "0_4",
+      "detected": 16,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "文档编号A1245状态正常",
+          "correct": false,
+          "redraw": {
+            "ink": 682,
+            "different": 209
+          },
+          "replacement": {
+            "ink": 536,
+            "different": 342
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "第 3 版报表已于 2026-01-15 更新",
+          "correct": true,
+          "redraw": {
+            "ink": 937,
+            "different": 402
+          },
+          "replacement": {
+            "ink": 405,
+            "different": 166
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "项目Anytext的版本为2.0",
+          "correct": false,
+          "redraw": {
+            "ink": 739,
+            "different": 397
+          },
+          "replacement": {
+            "ink": 371,
+            "different": 170
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "今天 10:30 在 B2 会议室开会",
+          "correct": true,
+          "redraw": {
+            "ink": 688,
+            "different": 296
+          },
+          "replacement": {
+            "ink": 462,
+            "different": 248
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "Word和 Excel格式均支持",
+          "correct": false,
+          "redraw": {
+            "ink": 760,
+            "different": 433
+          },
+          "replacement": {
+            "ink": 446,
+            "different": 378
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "使用 Rust 进行 UI 开发",
+          "correct": true,
+          "redraw": {
+            "ink": 665,
+            "different": 321
+          },
+          "replacement": {
+            "ink": 467,
+            "different": 196
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "完成进度90%用时 15分钟",
+          "correct": false,
+          "redraw": {
+            "ink": 777,
+            "different": 370
+          },
+          "replacement": {
+            "ink": 373,
+            "different": 252
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "TOP 10 销售排行榜",
+          "correct": true,
+          "redraw": {
+            "ink": 573,
+            "different": 225
+          },
+          "replacement": {
+            "ink": 543,
+            "different": 448
+          }
+        },
+        {
+          "row": 9,
+          "ocr": "12.产品需求评审记录",
+          "correct": false,
+          "redraw": {
+            "ink": 536,
+            "different": 60
+          },
+          "replacement": {
+            "ink": 533,
+            "different": 418
+          }
+        },
+        {
+          "row": 10,
+          "ocr": "01 工作流程及注意事项",
+          "correct": true,
+          "redraw": {
+            "ink": 590,
+            "different": 71
+          },
+          "replacement": {
+            "ink": 402,
+            "different": 56
+          }
+        },
+        {
+          "row": 11,
+          "ocr": "8、2026 年度培训计划",
+          "correct": true,
+          "redraw": {
+            "ink": 576,
+            "different": 227
+          },
+          "replacement": {
+            "ink": 437,
+            "different": 210
+          }
+        },
+        {
+          "row": 12,
+          "ocr": "(1) 阅读 Terms and Conditions",
+          "correct": false,
+          "redraw": {
+            "ink": 955,
+            "different": 815
+          },
+          "replacement": {
+            "ink": 594,
+            "different": 514
+          }
+        },
+        {
+          "row": 13,
+          "ocr": "微信WeChat 客户端4.0版",
+          "correct": false,
+          "redraw": {
+            "ink": 808,
+            "different": 421
+          },
+          "replacement": {
+            "ink": 417,
+            "different": 212
+          }
+        },
+        {
+          "row": 14,
+          "ocr": "系统管理员·Admin",
+          "correct": false,
+          "redraw": {
+            "ink": 598,
+            "different": 258
+          },
+          "replacement": {
+            "ink": 268,
+            "different": 0
+          }
+        },
+        {
+          "row": 15,
+          "ocr": "2026 年第 3 次需求评审",
+          "correct": true,
+          "redraw": {
+            "ink": 637,
+            "different": 208
+          },
+          "replacement": {
+            "ink": 497,
+            "different": 300
+          }
+        },
+        {
+          "row": 16,
+          "ocr": "数据导出为 PDF 文件",
+          "correct": true,
+          "redraw": {
+            "ink": 543,
+            "different": 139
+          },
+          "replacement": {
+            "ink": 349,
+            "different": 70
+          }
+        }
+      ]
+    },
+    {
+      "id": "0_5",
+      "detected": 16,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "文档编号 A1245 状态正常",
+          "correct": true,
+          "redraw": {
+            "ink": 1195,
+            "different": 326
+          },
+          "replacement": {
+            "ink": 868,
+            "different": 701
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "第 3 版报表已于 2026-01-15 更新",
+          "correct": true,
+          "redraw": {
+            "ink": 1462,
+            "different": 574
+          },
+          "replacement": {
+            "ink": 859,
+            "different": 734
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "项目 Anytext 的版本为 2.0",
+          "correct": true,
+          "redraw": {
+            "ink": 1168,
+            "different": 472
+          },
+          "replacement": {
+            "ink": 697,
+            "different": 572
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "今天10:30 在B2会议室开会",
+          "correct": false,
+          "redraw": {
+            "ink": 1167,
+            "different": 415
+          },
+          "replacement": {
+            "ink": 879,
+            "different": 742
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "Word 和 Excel 格式均支持",
+          "correct": true,
+          "redraw": {
+            "ink": 1168,
+            "different": 476
+          },
+          "replacement": {
+            "ink": 543,
+            "different": 362
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "使用 Rust 进行 UI 开发",
+          "correct": true,
+          "redraw": {
+            "ink": 989,
+            "different": 295
+          },
+          "replacement": {
+            "ink": 907,
+            "different": 757
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "完成进度 90% 用时 15 分钟",
+          "correct": true,
+          "redraw": {
+            "ink": 1312,
+            "different": 346
+          },
+          "replacement": {
+            "ink": 583,
+            "different": 345
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "TOP 10 销售排行榜",
+          "correct": true,
+          "redraw": {
+            "ink": 961,
+            "different": 288
+          },
+          "replacement": {
+            "ink": 821,
+            "different": 757
+          }
+        },
+        {
+          "row": 9,
+          "ocr": "12. 产品需求评审记录",
+          "correct": true,
+          "redraw": {
+            "ink": 960,
+            "different": 127
+          },
+          "replacement": {
+            "ink": 711,
+            "different": 636
+          }
+        },
+        {
+          "row": 10,
+          "ocr": "01 工作流程及注意事项",
+          "correct": true,
+          "redraw": {
+            "ink": 1130,
+            "different": 115
+          },
+          "replacement": {
+            "ink": 845,
+            "different": 717
+          }
+        },
+        {
+          "row": 11,
+          "ocr": "8、2026 年度培训计划",
+          "correct": true,
+          "redraw": {
+            "ink": 1017,
+            "different": 364
+          },
+          "replacement": {
+            "ink": 765,
+            "different": 685
+          }
+        },
+        {
+          "row": 12,
+          "ocr": "（1） 阅读 Terms and Conditions",
+          "correct": false,
+          "redraw": {
+            "ink": 1245,
+            "different": 951
+          },
+          "replacement": {
+            "ink": 886,
+            "different": 785
+          }
+        },
+        {
+          "row": 13,
+          "ocr": "微信WeChat客户端4.0版",
+          "correct": false,
+          "redraw": {
+            "ink": 1247,
+            "different": 486
+          },
+          "replacement": {
+            "ink": 772,
+            "different": 622
+          }
+        },
+        {
+          "row": 14,
+          "ocr": "系统管理员·Admin",
+          "correct": false,
+          "redraw": {
+            "ink": 1043,
+            "different": 394
+          },
+          "replacement": {
+            "ink": 602,
+            "different": 117
+          }
+        },
+        {
+          "row": 15,
+          "ocr": "2026 年第 3 次需求评审",
+          "correct": true,
+          "redraw": {
+            "ink": 1099,
+            "different": 377
+          },
+          "replacement": {
+            "ink": 946,
+            "different": 903
+          }
+        },
+        {
+          "row": 16,
+          "ocr": "数据导出为 PDF 文件",
+          "correct": true,
+          "redraw": {
+            "ink": 983,
+            "different": 131
+          },
+          "replacement": {
+            "ink": 657,
+            "different": 432
+          }
+        }
+      ]
+    },
+    {
+      "id": "0_6",
+      "detected": 16,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "文档编号 A1245 状态正常",
+          "correct": true,
+          "redraw": {
+            "ink": 1223,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 820,
+            "different": 545
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "第 3 版报表已于 2026-01-15 更新",
+          "correct": true,
+          "redraw": {
+            "ink": 1495,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 786,
+            "different": 528
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "项目 Anytext 的版本为 2.0",
+          "correct": true,
+          "redraw": {
+            "ink": 1266,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 711,
+            "different": 485
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "今天 10:30 在 B2 会议室开会",
+          "correct": true,
+          "redraw": {
+            "ink": 1198,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 774,
+            "different": 223
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "Word 和 Excel 格式均支持",
+          "correct": true,
+          "redraw": {
+            "ink": 1223,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 570,
+            "different": 0
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "使用 Rust 进行 UI 开发",
+          "correct": true,
+          "redraw": {
+            "ink": 1054,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 813,
+            "different": 121
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "完成进度 90% 用时 15 分钟",
+          "correct": true,
+          "redraw": {
+            "ink": 1322,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 593,
+            "different": 64
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "TOP 10 销售排行榜",
+          "correct": true,
+          "redraw": {
+            "ink": 989,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 749,
+            "different": 84
+          }
+        },
+        {
+          "row": 9,
+          "ocr": "12. 产品需求评审记录",
+          "correct": true,
+          "redraw": {
+            "ink": 1035,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 709,
+            "different": 0
+          }
+        },
+        {
+          "row": 10,
+          "ocr": "01 工作流程及注意事项",
+          "correct": true,
+          "redraw": {
+            "ink": 1146,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 764,
+            "different": 0
+          }
+        },
+        {
+          "row": 11,
+          "ocr": "8、2026 年度培训计划",
+          "correct": true,
+          "redraw": {
+            "ink": 1080,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 722,
+            "different": 68
+          }
+        },
+        {
+          "row": 12,
+          "ocr": "（1） 阅读 Terms and Conditions",
+          "correct": false,
+          "redraw": {
+            "ink": 1384,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 795,
+            "different": 506
+          }
+        },
+        {
+          "row": 13,
+          "ocr": "微信 WeChat 客户端 4.0 版",
+          "correct": true,
+          "redraw": {
+            "ink": 1367,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 750,
+            "different": 495
+          }
+        },
+        {
+          "row": 14,
+          "ocr": "系统管理员·Admin",
+          "correct": false,
+          "redraw": {
+            "ink": 1230,
+            "different": 918
+          },
+          "replacement": {
+            "ink": 883,
+            "different": 847
+          }
+        },
+        {
+          "row": 15,
+          "ocr": "2026 年第 3 次需求评审",
+          "correct": true,
+          "redraw": {
+            "ink": 1125,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 853,
+            "different": 632
+          }
+        },
+        {
+          "row": 16,
+          "ocr": "数据导出为 PDF 文件",
+          "correct": true,
+          "redraw": {
+            "ink": 1040,
+            "different": 0
+          },
+          "replacement": {
+            "ink": 658,
+            "different": 359
+          }
+        }
+      ]
+    },
+    {
+      "id": "1_0",
+      "detected": 11,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "可查看详情或选择自动保存",
+          "correct": true,
+          "redraw": {
+            "ink": 1493,
+            "different": 2
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "采购计划 2026 年第 1 季度",
+          "correct": true,
+          "redraw": {
+            "ink": 1528,
+            "different": 1118
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "请点击 下载 Excel 后查看",
+          "correct": true,
+          "redraw": {
+            "ink": 1188,
+            "different": 474
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "同事张小明于11:28回复",
+          "correct": false,
+          "redraw": {
+            "ink": 1392,
+            "different": 969
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "申请人：李明 3分钟前",
+          "correct": false,
+          "redraw": {
+            "ink": 1278,
+            "different": 712
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "新消息9条，未读2条",
+          "correct": false,
+          "redraw": {
+            "ink": 1426,
+            "different": 768
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "更新完成 100%共 25 个文件",
+          "correct": false,
+          "redraw": {
+            "ink": 1378,
+            "different": 414
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "客户支持：service@example.com",
+          "correct": true,
+          "redraw": {
+            "ink": 1504,
+            "different": 1306
+          }
+        },
+        {
+          "row": 9,
+          "ocr": "项目 A 已完成，项目 B 进行中",
+          "correct": true,
+          "redraw": {
+            "ink": 1259,
+            "different": 412
+          }
+        },
+        {
+          "row": 10,
+          "ocr": "Anytext 最新版本 2.0.0",
+          "correct": true,
+          "redraw": {
+            "ink": 1233,
+            "different": 576
+          }
+        },
+        {
+          "row": 11,
+          "ocr": "点击查看2025年总结了解详情",
+          "correct": false,
+          "redraw": {
+            "ink": 1518,
+            "different": 579
+          }
+        }
+      ]
+    },
+    {
+      "id": "1_1",
+      "detected": 11,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "可查看详情或选择自动保存",
+          "correct": true,
+          "redraw": {
+            "ink": 1223,
+            "different": 0
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "采购计划 2026 年第 1 季度",
+          "correct": true,
+          "redraw": {
+            "ink": 1244,
+            "different": 597
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "请点击 下载 Excel 后查看",
+          "correct": true,
+          "redraw": {
+            "ink": 941,
+            "different": 457
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "同事张小明于11:28回复",
+          "correct": false,
+          "redraw": {
+            "ink": 1106,
+            "different": 749
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "申请人：李明 3分钟前",
+          "correct": false,
+          "redraw": {
+            "ink": 965,
+            "different": 605
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "新消息 9 条，未读 2 条",
+          "correct": true,
+          "redraw": {
+            "ink": 888,
+            "different": 289
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "更新完成 100%共 25 个文件",
+          "correct": false,
+          "redraw": {
+            "ink": 1130,
+            "different": 467
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "客户支持：service@example.com",
+          "correct": true,
+          "redraw": {
+            "ink": 1187,
+            "different": 347
+          }
+        },
+        {
+          "row": 9,
+          "ocr": "项目 A 已完成，项目 B 进行中",
+          "correct": true,
+          "redraw": {
+            "ink": 1082,
+            "different": 279
+          }
+        },
+        {
+          "row": 10,
+          "ocr": "Anytext 最新版本 2.0.0",
+          "correct": true,
+          "redraw": {
+            "ink": 1006,
+            "different": 342
+          }
+        },
+        {
+          "row": 11,
+          "ocr": "点击查看 2025 年总结了解详情",
+          "correct": false,
+          "redraw": {
+            "ink": 1206,
+            "different": 489
+          }
+        }
+      ]
+    },
+    {
+      "id": "1_2",
+      "detected": 11,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "可查看详情或选择自动保存",
+          "correct": true,
+          "redraw": {
+            "ink": 2021,
+            "different": 0
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "采购计划 2026 年第 1 季度",
+          "correct": true,
+          "redraw": {
+            "ink": 2275,
+            "different": 1647
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "请点击 下载 Excel 后查看",
+          "correct": true,
+          "redraw": {
+            "ink": 1661,
+            "different": 716
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "同事张小明于 11:28 回复",
+          "correct": false,
+          "redraw": {
+            "ink": 2077,
+            "different": 1195
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "申请人：李明 3分钟前",
+          "correct": false,
+          "redraw": {
+            "ink": 1748,
+            "different": 941
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "新消息 9 条，未读 2 条",
+          "correct": true,
+          "redraw": {
+            "ink": 1826,
+            "different": 1004
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "更新完成 100% 共 25 个文件",
+          "correct": true,
+          "redraw": {
+            "ink": 1899,
+            "different": 596
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "客户支持：service@example.com",
+          "correct": true,
+          "redraw": {
+            "ink": 2094,
+            "different": 1790
+          }
+        },
+        {
+          "row": 9,
+          "ocr": "项目 A 已完成，项目 B 进行中",
+          "correct": true,
+          "redraw": {
+            "ink": 1791,
+            "different": 656
+          }
+        },
+        {
+          "row": 10,
+          "ocr": "Anytext 最新版本 2.0.0",
+          "correct": true,
+          "redraw": {
+            "ink": 1801,
+            "different": 848
+          }
+        },
+        {
+          "row": 11,
+          "ocr": "点击查看2025年总结了解详情",
+          "correct": false,
+          "redraw": {
+            "ink": 2160,
+            "different": 837
+          }
+        }
+      ]
+    },
+    {
+      "id": "1_3",
+      "detected": 11,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "可查看详情或选择自动保存",
+          "correct": true,
+          "redraw": {
+            "ink": 1485,
+            "different": 520
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "采购计划 2026 年第 1 季度",
+          "correct": true,
+          "redraw": {
+            "ink": 1520,
+            "different": 941
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "请点击 下载 Excel 后查看",
+          "correct": true,
+          "redraw": {
+            "ink": 1186,
+            "different": 576
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "同事张小明于11:28回复",
+          "correct": false,
+          "redraw": {
+            "ink": 1358,
+            "different": 563
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "申请人：李明 3分钟前",
+          "correct": false,
+          "redraw": {
+            "ink": 1282,
+            "different": 682
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "新消息 9 条，未读 2 条",
+          "correct": true,
+          "redraw": {
+            "ink": 1381,
+            "different": 822
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "更新完成 100% 共 25 个文件",
+          "correct": true,
+          "redraw": {
+            "ink": 1335,
+            "different": 301
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "客户支持：service@example.com",
+          "correct": true,
+          "redraw": {
+            "ink": 1432,
+            "different": 414
+          }
+        },
+        {
+          "row": 9,
+          "ocr": "项目 A 已完成，项目 B 进行中",
+          "correct": true,
+          "redraw": {
+            "ink": 1279,
+            "different": 319
+          }
+        },
+        {
+          "row": 10,
+          "ocr": "Anytext 最新版本 2.0.0",
+          "correct": true,
+          "redraw": {
+            "ink": 1265,
+            "different": 641
+          }
+        },
+        {
+          "row": 11,
+          "ocr": "点击查看 2025 年总结了解详情",
+          "correct": false,
+          "redraw": {
+            "ink": 1533,
+            "different": 1201
+          }
+        }
+      ]
+    },
+    {
+      "id": "1_4",
+      "detected": 11,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "可查看详情或选择自动保存",
+          "correct": true,
+          "redraw": {
+            "ink": 731,
+            "different": 0
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "采购计划2026年第1季度",
+          "correct": false,
+          "redraw": {
+            "ink": 1046,
+            "different": 723
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "请点击下载 Excel 后查看",
+          "correct": false,
+          "redraw": {
+            "ink": 701,
+            "different": 314
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "同事张小明于11:28回复",
+          "correct": false,
+          "redraw": {
+            "ink": 959,
+            "different": 593
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "申请人：李明 3 分钟前",
+          "correct": false,
+          "redraw": {
+            "ink": 601,
+            "different": 315
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "新消息 9 条，未读 2 条",
+          "correct": true,
+          "redraw": {
+            "ink": 890,
+            "different": 465
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "更新完成 100%共 25 个文件",
+          "correct": false,
+          "redraw": {
+            "ink": 924,
+            "different": 621
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "客户支持：service@example.com",
+          "correct": true,
+          "redraw": {
+            "ink": 1130,
+            "different": 907
+          }
+        },
+        {
+          "row": 9,
+          "ocr": "项目 A 已完成，项目 B 进行中",
+          "correct": true,
+          "redraw": {
+            "ink": 736,
+            "different": 724
+          }
+        },
+        {
+          "row": 10,
+          "ocr": "Anytext最新版本2.0.0",
+          "correct": false,
+          "redraw": {
+            "ink": 801,
+            "different": 484
+          }
+        },
+        {
+          "row": 11,
+          "ocr": "点击查看 2025 年总结了解详情",
+          "correct": false,
+          "redraw": {
+            "ink": 834,
+            "different": 355
+          }
+        }
+      ]
+    },
+    {
+      "id": "1_5",
+      "detected": 11,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "可查看详情或选择自动保存",
+          "correct": true,
+          "redraw": {
+            "ink": 1417,
+            "different": 1
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "采购计划2026年第1季度",
+          "correct": false,
+          "redraw": {
+            "ink": 1394,
+            "different": 1032
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "请点击下载 Excel 后查看",
+          "correct": false,
+          "redraw": {
+            "ink": 1113,
+            "different": 491
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "同事张小明于11:28回复",
+          "correct": false,
+          "redraw": {
+            "ink": 1254,
+            "different": 821
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "申请人：李明3分钟前",
+          "correct": false,
+          "redraw": {
+            "ink": 1164,
+            "different": 722
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "新消息 9 条，未读 2 条",
+          "correct": true,
+          "redraw": {
+            "ink": 1269,
+            "different": 901
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "更新完成 100%共 25 个文件",
+          "correct": false,
+          "redraw": {
+            "ink": 1300,
+            "different": 456
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "客户支持：service@example.com",
+          "correct": true,
+          "redraw": {
+            "ink": 1355,
+            "different": 1079
+          }
+        },
+        {
+          "row": 9,
+          "ocr": "项目 A 已完成，项目 B 进行中",
+          "correct": true,
+          "redraw": {
+            "ink": 1216,
+            "different": 461
+          }
+        },
+        {
+          "row": 10,
+          "ocr": "Anytext 最新版本 2.0.0",
+          "correct": true,
+          "redraw": {
+            "ink": 1122,
+            "different": 645
+          }
+        },
+        {
+          "row": 11,
+          "ocr": "点击查看2025年总结了解详情",
+          "correct": false,
+          "redraw": {
+            "ink": 1457,
+            "different": 655
+          }
+        }
+      ]
+    },
+    {
+      "id": "1_6",
+      "detected": 11,
+      "rows": [
+        {
+          "row": 1,
+          "ocr": "可查看详情或选择自动保存",
+          "correct": true,
+          "redraw": {
+            "ink": 1498,
+            "different": 0
+          }
+        },
+        {
+          "row": 2,
+          "ocr": "采购计划 2026 年第 1 季度",
+          "correct": true,
+          "redraw": {
+            "ink": 1506,
+            "different": 945
+          }
+        },
+        {
+          "row": 3,
+          "ocr": "请点击 下载 Excel 后查看",
+          "correct": true,
+          "redraw": {
+            "ink": 1178,
+            "different": 490
+          }
+        },
+        {
+          "row": 4,
+          "ocr": "同事张小明于11:28回复",
+          "correct": false,
+          "redraw": {
+            "ink": 1345,
+            "different": 845
+          }
+        },
+        {
+          "row": 5,
+          "ocr": "申请人：李明 3分钟前",
+          "correct": false,
+          "redraw": {
+            "ink": 1261,
+            "different": 695
+          }
+        },
+        {
+          "row": 6,
+          "ocr": "新消息 9 条，未读 2 条",
+          "correct": true,
+          "redraw": {
+            "ink": 1415,
+            "different": 849
+          }
+        },
+        {
+          "row": 7,
+          "ocr": "更新完成 100% 共 25 个文件",
+          "correct": true,
+          "redraw": {
+            "ink": 1345,
+            "different": 309
+          }
+        },
+        {
+          "row": 8,
+          "ocr": "客户支持：service@example.com",
+          "correct": true,
+          "redraw": {
+            "ink": 1458,
+            "different": 430
+          }
+        },
+        {
+          "row": 9,
+          "ocr": "项目 A 已完成，项目 B 进行中",
+          "correct": true,
+          "redraw": {
+            "ink": 1287,
+            "different": 326
+          }
+        },
+        {
+          "row": 10,
+          "ocr": "Anytext 最新版本 2.0.0",
+          "correct": true,
+          "redraw": {
+            "ink": 1248,
+            "different": 415
+          }
+        },
+        {
+          "row": 11,
+          "ocr": "点击查看 2025 年总结了解详情",
+          "correct": false,
+          "redraw": {
+            "ink": 1534,
+            "different": 1162
+          }
+        }
+      ]
+    }
+  ]
+}

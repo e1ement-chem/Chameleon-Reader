@@ -1,0 +1,177 @@
+{
+  "edge": "159.0.4402.78",
+  "cases": [
+    {
+      "id": "tickets",
+      "zoom": 1,
+      "style": "font:700 15px Arial;color:#185FA4",
+      "base": "Microsoft YaHei",
+      "em": 16,
+      "opacity": 1,
+      "icon_x": 391,
+      "rows": [
+        {
+          "kind": "shorter_han",
+          "source": "待处理工单 Gateway 访问失败",
+          "source_right": 235.172,
+          "target": "夜色沿着石阶漫上来",
+          "target_right": 164
+        },
+        {
+          "kind": "longer_han",
+          "source": "已修订 Token 周期",
+          "source_right": 152.531,
+          "target": "她在月光里读完了那封没有署名的信",
+          "target_right": 276
+        },
+        {
+          "kind": "changed_suffix",
+          "source": "产品支持 GitLab 配置手册",
+          "source_right": 204.969,
+          "target": "日常巡检 GitLab 自动化构建环境",
+          "target_right": 252.969
+        },
+        {
+          "kind": "equal_slots",
+          "source": "软件仓库 Harbor 自动同步",
+          "source_right": 206.656,
+          "target": "配置清单 Docker 依赖检查",
+          "target_right": 208.328
+        }
+      ],
+      "checksums": {
+        "tickets.png": "dc725fa2836f709fea15839566341ae537e56e1844801ed50b6758d1be6e6667",
+        "tickets.target.png": "de511603dbdb5380491a9678183b6a3915d42846c6306436091562d63871e576"
+      }
+    },
+    {
+      "id": "mail",
+      "zoom": 1.0625,
+      "style": "font:400 17px Georgia;color:#9B452F",
+      "base": "Segoe UI,Microsoft YaHei",
+      "em": 15,
+      "opacity": 1,
+      "icon_x": 389,
+      "rows": [
+        {
+          "kind": "shorter_han",
+          "source": "团队邮箱 Outlook 活动提醒",
+          "source_right": 221.88,
+          "target": "长街尽头起了薄雾",
+          "target_right": 148.75
+        },
+        {
+          "kind": "longer_han",
+          "source": "收件人 Nora 在线",
+          "source_right": 149.779,
+          "target": "山顶新雪反射的晨光照亮了整座小城",
+          "target_right": 276.25
+        },
+        {
+          "kind": "changed_suffix",
+          "source": "项目计划 Winter 资料汇总",
+          "source_right": 213.446,
+          "target": "后勤事务 Winter 简报",
+          "target_right": 181.571
+        },
+        {
+          "kind": "equal_slots",
+          "source": "本周会议 Design 准备事项",
+          "source_right": 212.716,
+          "target": "年度预算 Studio 采购清单",
+          "target_right": 209.645
+        }
+      ],
+      "checksums": {
+        "mail.png": "18d5d31d87873de2da4225b1557b994b605d335bbc8085a3490ef65a6f5766ca",
+        "mail.target.png": "de418f0a4c80df843f2ac32205263fb2b63f0d7bee7b3722bd248c88cf7bad49"
+      }
+    },
+    {
+      "id": "station",
+      "zoom": 1,
+      "style": "font:700 19px Calibri;color:#227453",
+      "base": "SimSun",
+      "em": 17,
+      "opacity": 1,
+      "icon_x": 382,
+      "rows": [
+        {
+          "kind": "shorter_han",
+          "source": "车票信息 Express 电子凭证",
+          "source_right": 233.469,
+          "target": "车站的钟刚刚敲响",
+          "target_right": 156
+        },
+        {
+          "kind": "longer_han",
+          "source": "到站 Metro 换乘",
+          "source_right": 155.375,
+          "target": "他看见一只燕子贴着河面飞过了桥洞",
+          "target_right": 292
+        },
+        {
+          "kind": "changed_suffix",
+          "source": "订票中心 Train 售票",
+          "source_right": 179.016,
+          "target": "服务窗口 Train 临时调整通知",
+          "target_right": 247.016
+        },
+        {
+          "kind": "equal_slots",
+          "source": "线路规划 Route 已确认",
+          "source_right": 203.703,
+          "target": "沿途景色 River 有更新",
+          "target_right": 197.5
+        }
+      ],
+      "checksums": {
+        "station.png": "7ab3d61e4ae06163494ff78c17a4cbad69857a6ee6be2400eb9c483200ff8781",
+        "station.target.png": "685cfe7dcd77911cf4498c07c2c326a2ae5a16ef32169edca38b0df54a6825a7"
+      }
+    },
+    {
+      "id": "studio",
+      "zoom": 1,
+      "style": "font:400 16px Consolas;color:#6F3596",
+      "base": "Microsoft YaHei",
+      "em": 18,
+      "opacity": 0.82,
+      "icon_x": 374,
+      "rows": [
+        {
+          "kind": "shorter_han",
+          "source": "资源管理 Assets 已完成打包",
+          "source_right": 245.438,
+          "target": "窗外传来阵阵笑声",
+          "target_right": 164
+        },
+        {
+          "kind": "longer_han",
+          "source": "通知栏 Panel 展开",
+          "source_right": 164.641,
+          "target": "雨声停了院子里还飘着淡淡的桂花香",
+          "target_right": 308
+        },
+        {
+          "kind": "changed_suffix",
+          "source": "预设模板 Canvas 样式已更新",
+          "source_right": 245.438,
+          "target": "画面比例 Canvas 锁定",
+          "target_right": 191.438
+        },
+        {
+          "kind": "equal_slots",
+          "source": "批量导入 Sketch 图层命名",
+          "source_right": 227.438,
+          "target": "本地备份 Layers 文件列表",
+          "target_right": 227.438
+        }
+      ],
+      "checksums": {
+        "studio.png": "9fec66f9dcf6b58e70f6160de3e425bc3a8d55b9492e9fdf3681b5636a3b7deb",
+        "studio.target.png": "b651a94b141f063a425f37faef189a63df90ceb45f945ceaf6a752242f0e0672"
+      }
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "texts": {
+    "font-sample": {
+      "source": [
+        "项目进度安排已经更新请各部门查收"
+      ],
+      "replacement": [
+        "暮色映照远山小船缓缓驶向河岸边缘"
+      ]
+    },
+    "novel": {
+      "source": [
+        "今天上午的例会将于九点开始，请准时参加。",
+        "本周的工作计划已经更新，请查收最新文件。",
+        "需要调整时间的同事请在今天下班前告知。",
+        "项目上线之前，还需要完成最后一轮测试。",
+        "如有其他建议，可以直接在评论中回复。"
+      ],
+      "replacement": [
+        "秋雨落在瓦片上，风从远处的松林吹进来。",
+        "小巷深处传来一声清脆的铃响，他抬起了头。",
+        "码头已经空了，只有一条旧船还系在岸边。",
+        "门外有人轻轻敲了两下，像是多年前的约定。",
+        "她打开信封，里面只装着一枚小小的铜钥匙。"
+      ]
+    },
+    "scale": {
+      "source": [
+        "项目相关的资料已更新至共享目录"
+      ],
+      "replacement": [
+        "云海尽头的太阳正慢慢滑入山谷"
+      ]
+    },
+    "chat": {
+      "source": [
+        "会议日程已同步到项目文档。",
+        "我把上午讨论的几个问题列在这里，大家有空看一下。",
+        "请注意附件中的关键数据",
+        "今天下午会安排第二轮评审",
+        "没问题，稍后发给你。"
+      ],
+      "replacement": [
+        "她听见楼下传来一声轻响。",
+        "潮水涌入小镇的旧巷，他沿着石阶走到了桥的另一边。",
+        "那年夏天总有南风吹来",
+        "旧屋的窗口透出微弱灯光",
+        "暮色里，远山看不清。"
+      ]
+    },
+    "gradient": {
+      "source": [
+        "项目相关的资料已更新至共享目录"
+      ],
+      "replacement": [
+        "云海尽头的太阳正慢慢滑入山谷"
+      ]
+    },
+    "paragraph": {
+      "source": [
+        "城市的早晨从一阵细雨中醒来，街角的咖啡店推开了两扇木门。",
+        "地铁口旁新栽的梧桐树长出了嫩叶，风一吹，叶尖上的雨珠就落了下来。",
+        "请在本周五之前确认报名信息，如需修改，可以在页面下方重新提交申请。",
+        "季度财务报告已经整理完成，请大家核对各自负责的数据并在表格里注明原因。",
+        "这是用于验证密集排版的一段文字，标点、间距和文字位置都需要保持一致。"
+      ],
+      "replacement": [
+        "列车在一座没有名字的小站停下，山间的雾还没有完全散去。",
+        "夜半的雨终于停了，屋檐上最后几滴水落在石阶旁的一只空碗里。",
+        "薄薄一层霜落在野草和旧篱笆上，钟楼里的灯在黎明到来之前悄悄熄灭。",
+        "他们穿过狭窄的小巷，朝着灯火渐稀的河边走去。岸上有一只搁浅的船。",
+        "屋后的杏树越过墙头，在邻居的院子里落下了几片白色的花瓣。"
+      ]
+    },
+    "long": {
+      "source": [
+        "本次培训将介绍常用的快捷键，包括如何查找、替换、排序和快速定位工作表中的内容，随后我们会安排一段时间进行问答。",
+        "那天清晨海上的雾很浓，我们沿着码头一路走到尽头，才发现远处那艘船还没有离开。",
+        "请将显示器的亮度调整到舒适的水平，打开桌面右下角的设置，选择合适的字号，在预览区内查看显示效果。",
+        "远处山脚下的那条河在地图上只有短短一段，到了春天，融化的积雪会让河水一直漫到古桥下面，沿岸洁白的花慢慢盛开。",
+        "共享文件夹里保留了所有变更的历史记录，团队成员都可以随时查看，如有疑问请在会议结束后联系负责人。"
+      ],
+      "replacement": [
+        "列车在一座没有名字的小站停下，山间的雾还没有完全散去。",
+        "夜半的雨终于停了，屋檐上最后几滴水落在石阶旁的一只空碗里。",
+        "薄薄一层霜落在野草和旧篱笆上，钟楼里的灯在黎明到来之前悄悄熄灭。",
+        "他们穿过狭窄的小巷，朝着灯火渐稀的河边走去。岸上有一只搁浅的船。",
+        "屋后的杏树越过墙头，在邻居的院子里落下了几片白色的花瓣。"
+      ]
+    },
+    "inline": {
+      "source": [
+        "请在共享文档里查看最新的项目进度并留下反馈意见",
+        "今天下午的产品评审会议改到二楼会议室准时开始",
+        "本周需要重点关注新用户的反馈以及系统运行状态",
+        "详细内容可以查看操作指南或者联系客户服务人员",
+        "请各小组提交进展清单并核对相关附件中的数据",
+        "系统将于周末进行维护升级请大家提前保存好文件",
+        "点击右侧菜单选择另存为即可把报告导出到桌面"
+      ],
+      "replacement": [
+        "云朵遮住了月光古老的山道渐渐隐入夜色之中",
+        "他穿过一片竹林在小溪旁的石头上停了下来",
+        "春天刚刚开始山坡上的小花就已经开满了树枝",
+        "远处的火车驶过高架桥留下一阵沉闷的回响",
+        "她把信纸对折两次塞进旧大衣的右侧口袋",
+        "我在河岸等了整整一个下午直到雨声终于停止",
+        "屋顶的积雪在午后慢慢融化流入门前的水沟"
+      ]
+    },
+    "mixed": {
+      "source": [
+        "项目计划 2026 年第 3 季度",
+        "预计完成时间 12:45",
+        "Project management report",
+        "Microsoft Excel 2026",
+        "This is a sample paragraph.",
+        "Data and documentation",
+        "¥ 13,567.89",
+        "2026-12-26 14:55",
+        "项目 A 的问题反馈（第 2 版）",
+        "任务分配、会议通知、测试报告。",
+        "确认收到，谢谢！",
+        "「测试」文本排版，含有标点。"
+      ],
+      "replacement": null
+    },
+    "extra": {
+      "source": [
+        "预算初稿将在周四下班前发到群里。",
+        "新来的同事可以从左侧导航栏进入知识库。",
+        "请在出发前仔细检查随身物品，妥善保管车票。",
+        "服务中心将在明天上午恢复正常营业。",
+        "本次讨论的结果仅供内部参考。",
+        "已完成第三轮数据核对，整体进度符合预期。",
+        "采购部正在整理过去半年各个仓库的出入库记录。",
+        "今天的会议纪要由办公室统一整理，请注意查收。"
+      ],
+      "replacement": [
+        "风从北面吹来，河面泛起层层涟漪。",
+        "城墙上的积雪被冬日的阳光照得发亮。",
+        "旅店的窗户微微开着，桌上摆着一只珐琅杯。",
+        "车站的喇叭忽然响了，旅客纷纷起身。",
+        "屋外很静，落叶在阶前打着旋。",
+        "女孩解开缠在手腕上的红绳，轻轻系在树枝上。",
+        "河对面的镇子还没醒来，码头的石板上已有人走过。",
+        "脚下石阶蜿蜒而上，通往山顶那座孤零零的灯塔。"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "name": "Edge 12 种样式",
+      "source": "tests/fixtures/browser/source.png",
+      "text": "font-sample",
+      "target": "tests/fixtures/browser/target.png",
+      "background": "tests/fixtures/browser/empty.png",
+      "repeat": 12
+    },
+    {
+      "name": "Edge 五行段落",
+      "source": "tests/fixtures/browser/para.png",
+      "text": "novel",
+      "target": "tests/fixtures/browser/novel.png"
+    },
+    {
+      "name": "Edge 桌面 106.25%",
+      "source": "tests/fixtures/desktop/source.png",
+      "text": "font-sample",
+      "target": "tests/fixtures/desktop/target.png",
+      "desktop_source": true,
+      "repeat": 6
+    },
+    {
+      "name": "Excel 桌面",
+      "source": "tests/fixtures/office/excel_source.png",
+      "text": "font-sample",
+      "target": "tests/fixtures/office/excel_target.png",
+      "background": "tests/fixtures/office/excel_empty.png",
+      "desktop_source": true,
+      "repeat": 10
+    },
+    {
+      "name": "Word 桌面",
+      "source": "tests/fixtures/office/word_source.png",
+      "text": "font-sample",
+      "target": "tests/fixtures/office/word_target.png",
+      "background": "tests/fixtures/office/word_empty.png",
+      "desktop_source": true,
+      "repeat": 10
+    },
+    {
+      "name": "Edge 100% 字体组",
+      "source": "tests/fixtures/scenarios/scale1_0.png",
+      "text": "scale",
+      "target": "tests/fixtures/scenarios/scale1_1.png",
+      "background": "tests/fixtures/scenarios/scale1_empty.png",
+      "repeat": 16
+    },
+    {
+      "name": "Edge 106.25% 字体组",
+      "source": "tests/fixtures/scenarios/scale1.0625_0.png",
+      "text": "scale",
+      "target": "tests/fixtures/scenarios/scale1.0625_1.png",
+      "background": "tests/fixtures/scenarios/scale1.0625_empty.png",
+      "repeat": 16
+    },
+    {
+      "name": "Edge 125% 字体组",
+      "source": "tests/fixtures/scenarios/scale1.25_0.png",
+      "text": "scale",
+      "target": "tests/fixtures/scenarios/scale1.25_1.png",
+      "background": "tests/fixtures/scenarios/scale1.25_empty.png",
+      "repeat": 16
+    },
+    {
+      "name": "Edge 150% 字体组",
+      "source": "tests/fixtures/scenarios/scale1.5_0.png",
+      "text": "scale",
+      "target": "tests/fixtures/scenarios/scale1.5_1.png",
+      "background": "tests/fixtures/scenarios/scale1.5_empty.png",
+      "repeat": 16
+    },
+    {
+      "name": "聊天气泡模拟",
+      "source": "tests/fixtures/scenarios/chat_0.png",
+      "text": "chat",
+      "target": "tests/fixtures/scenarios/chat_1.png",
+      "background": "tests/fixtures/scenarios/chat_empty.png"
+    },
+    {
+      "name": "三向渐变",
+      "source": "tests/fixtures/scenarios/gradient_0.png",
+      "text": "gradient",
+      "target": "tests/fixtures/scenarios/gradient_1.png",
+      "background": "tests/fixtures/scenarios/gradient_empty.png",
+      "repeat": 3
+    },
+    {
+      "name": "正文",
+      "source": "tests/fixtures/reading/article_0.png",
+      "text": "paragraph",
+      "target": "tests/fixtures/reading/article_1.png",
+      "background": [
+        254,
+        254,
+        254
+      ]
+    },
+    {
+      "name": "长行 125%",
+      "source": "tests/fixtures/reading/long_0.png",
+      "text": "long",
+      "target": "tests/fixtures/reading/long_1.png",
+      "background": [
+        254,
+        254,
+        254
+      ]
+    },
+    {
+      "name": "密排宋体",
+      "source": "tests/fixtures/reading/tight_0.png",
+      "text": "paragraph",
+      "target": "tests/fixtures/reading/tight_1.png",
+      "background": [
+        254,
+        254,
+        254
+      ]
+    },
+    {
+      "name": "密排雅黑 106.25%",
+      "source": "tests/fixtures/reading/dense_0.png",
+      "text": "paragraph",
+      "target": "tests/fixtures/reading/dense_1.png",
+      "background": [
+        254,
+        254,
+        254
+      ]
+    },
+    {
+      "name": "等线正文 125%",
+      "source": "tests/fixtures/reading/thin_0.png",
+      "text": "paragraph",
+      "target": "tests/fixtures/reading/thin_1.png",
+      "background": [
+        254,
+        254,
+        254
+      ]
+    },
+    {
+      "name": "行内混合样式 100%",
+      "source": "tests/fixtures/inline/styled1_source.png",
+      "text": "inline",
+      "target": "tests/fixtures/inline/styled1_target.png"
+    },
+    {
+      "name": "行内混合样式 106.25%",
+      "source": "tests/fixtures/inline/styled1.0625_source.png",
+      "text": "inline",
+      "target": "tests/fixtures/inline/styled1.0625_target.png"
+    },
+    {
+      "name": "行内混合样式 125%",
+      "source": "tests/fixtures/inline/styled1.25_source.png",
+      "text": "inline",
+      "target": "tests/fixtures/inline/styled1.25_target.png"
+    },
+    {
+      "name": "行内混合样式 150%",
+      "source": "tests/fixtures/inline/styled1.5_source.png",
+      "text": "inline",
+      "target": "tests/fixtures/inline/styled1.5_target.png"
+    },
+    {
+      "name": "混排原文",
+      "source": "tests/fixtures/scenarios/mixed.png",
+      "text": "mixed"
+    },
+    {
+      "name": "补充 Microsoft YaHei 14px 110%",
+      "source": "reports/independent/0_0.png",
+      "target": "reports/independent/0_1.png",
+      "background": [
+        247,
+        249,
+        252
+      ],
+      "text": "extra",
+      "independent_scale": 1.1
+    },
+    {
+      "name": "补充 Microsoft YaHei 15px 120%",
+      "source": "reports/independent/1_0.png",
+      "target": "reports/independent/1_1.png",
+      "background": [
+        36,
+        40,
+        48
+      ],
+      "text": "extra",
+      "independent_scale": 1.2
+    },
+    {
+      "name": "补充 SimSun 16px 100%",
+      "source": "reports/independent/2_0.png",
+      "target": "reports/independent/2_1.png",
+      "background": [
+        255,
+        255,
+        249
+      ],
+      "text": "extra",
+      "independent_scale": 1.0
+    },
+    {
+      "name": "补充 DengXian 17px 125%",
+      "source": "reports/independent/3_0.png",
+      "target": "reports/independent/3_1.png",
+      "background": [
+        238,
+        245,
+        255
+      ],
+      "text": "extra",
+      "independent_scale": 1.25
+    },
+    {
+      "name": "补充 Microsoft YaHei 16px 137.5%",
+      "source": "reports/independent/4_0.png",
+      "target": "reports/independent/4_1.png",
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "text": "extra",
+      "independent_scale": 1.375
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "key": "builtin-journey",
+    "name": "西游记",
+    "author": "吴承恩",
+    "chapters": 100,
+    "chars": 722055,
+    "file": "journey.txt",
+    "sha256": "59181bbad03892014c3c3b7e1bb34ea3ffd508387806ba114e58b8492277f29c",
+    "source": "https://www.gutenberg.org/ebooks/23962",
+    "source_sha256": "bd18088ccb70d3164e3a4bc9805a6ea72095d6cc3891e4f172ed0a3d281292bb"
+  }
+]

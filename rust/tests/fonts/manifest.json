@@ -1,0 +1,6071 @@
+[
+  {
+    "stem": "short-1",
+    "kind": "short",
+    "zoom": 1,
+    "rows": [
+      {
+        "y": 0,
+        "end": 44,
+        "style": "short Microsoft YaHei 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 44,
+        "end": 88,
+        "style": "short SimSun 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 88,
+        "end": 132,
+        "style": "short SimHei 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimHei"
+      },
+      {
+        "y": 132,
+        "end": 176,
+        "style": "short FangSong 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FangSong"
+      },
+      {
+        "y": 176,
+        "end": 220,
+        "style": "short KaiTi 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "KaiTi"
+      },
+      {
+        "y": 220,
+        "end": 264,
+        "style": "short DengXian 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 264,
+        "end": 308,
+        "style": "short STFangsong 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STFangsong"
+      },
+      {
+        "y": 308,
+        "end": 352,
+        "style": "short STSong 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STSong"
+      },
+      {
+        "y": 352,
+        "end": 396,
+        "style": "short STKaiti 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STKaiti"
+      },
+      {
+        "y": 396,
+        "end": 440,
+        "style": "short STXihei 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STXihei"
+      },
+      {
+        "y": 440,
+        "end": 484,
+        "style": "short STZhongsong 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STZhongsong"
+      },
+      {
+        "y": 484,
+        "end": 528,
+        "style": "short STXinwei 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STXinwei"
+      },
+      {
+        "y": 528,
+        "end": 572,
+        "style": "short STXingkai 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STXingkai"
+      },
+      {
+        "y": 572,
+        "end": 616,
+        "style": "short STHupo 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STHupo"
+      },
+      {
+        "y": 616,
+        "end": 660,
+        "style": "short LiSu 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "LiSu"
+      },
+      {
+        "y": 660,
+        "end": 704,
+        "style": "short YouYuan 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "YouYuan"
+      },
+      {
+        "y": 704,
+        "end": 748,
+        "style": "short FZYaoTi 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FZYaoTi"
+      },
+      {
+        "y": 748,
+        "end": 792,
+        "style": "short FZShuTi 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FZShuTi"
+      },
+      {
+        "y": 792,
+        "end": 836,
+        "style": "short MiSans 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "MiSans"
+      },
+      {
+        "y": 836,
+        "end": 880,
+        "style": "short Microsoft JhengHei 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft JhengHei"
+      },
+      {
+        "y": 880,
+        "end": 924,
+        "style": "short Microsoft YaHei UI 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 924,
+        "end": 968,
+        "style": "short MingLiU 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 968,
+        "end": 1012,
+        "style": "short STLiti 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STLiti"
+      },
+      {
+        "y": 1012,
+        "end": 1056,
+        "style": "short STCaiyun 13 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STCaiyun"
+      }
+    ]
+  },
+  {
+    "stem": "short-1.0625",
+    "kind": "short",
+    "zoom": 1.0625,
+    "rows": [
+      {
+        "y": 0,
+        "end": 47,
+        "style": "short Microsoft YaHei 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 47,
+        "end": 94,
+        "style": "short SimSun 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 94,
+        "end": 140,
+        "style": "short SimHei 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimHei"
+      },
+      {
+        "y": 140,
+        "end": 187,
+        "style": "short FangSong 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FangSong"
+      },
+      {
+        "y": 187,
+        "end": 234,
+        "style": "short KaiTi 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "KaiTi"
+      },
+      {
+        "y": 234,
+        "end": 280,
+        "style": "short DengXian 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 280,
+        "end": 327,
+        "style": "short STFangsong 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 0.7518,
+        "before_replacement": 0.5407,
+        "before_family": "STFangsong"
+      },
+      {
+        "y": 327,
+        "end": 374,
+        "style": "short STSong 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 0.7264,
+        "before_replacement": 0.7034,
+        "before_family": "STSong"
+      },
+      {
+        "y": 374,
+        "end": 421,
+        "style": "short STKaiti 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 0.7326,
+        "before_replacement": 0.7524,
+        "before_family": "STKaiti"
+      },
+      {
+        "y": 421,
+        "end": 468,
+        "style": "short STXihei 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 0.7635,
+        "before_replacement": 0.6961,
+        "before_family": "STXihei"
+      },
+      {
+        "y": 468,
+        "end": 514,
+        "style": "short STZhongsong 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 0.7964,
+        "before_replacement": 0.8316,
+        "before_family": "STZhongsong"
+      },
+      {
+        "y": 514,
+        "end": 561,
+        "style": "short STXinwei 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 0.7446,
+        "before_replacement": 0.8164,
+        "before_family": "STXinwei"
+      },
+      {
+        "y": 561,
+        "end": 608,
+        "style": "short STXingkai 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 0.7293,
+        "before_replacement": 0.7011,
+        "before_family": "STXingkai"
+      },
+      {
+        "y": 608,
+        "end": 654,
+        "style": "short STHupo 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 0.6464,
+        "before_replacement": 0.453,
+        "before_family": "STHupo"
+      },
+      {
+        "y": 654,
+        "end": 701,
+        "style": "short LiSu 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 0.8237,
+        "before_replacement": 0.7406,
+        "before_family": "LiSu"
+      },
+      {
+        "y": 701,
+        "end": 748,
+        "style": "short YouYuan 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 0.5984,
+        "before_replacement": 0.5495,
+        "before_family": "YouYuan"
+      },
+      {
+        "y": 748,
+        "end": 795,
+        "style": "short FZYaoTi 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FZYaoTi"
+      },
+      {
+        "y": 795,
+        "end": 842,
+        "style": "short FZShuTi 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FZShuTi"
+      },
+      {
+        "y": 842,
+        "end": 888,
+        "style": "short MiSans 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 0.6578,
+        "before_replacement": 0.3994,
+        "before_family": "MiSans"
+      },
+      {
+        "y": 888,
+        "end": 935,
+        "style": "short Microsoft JhengHei 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft JhengHei"
+      },
+      {
+        "y": 935,
+        "end": 982,
+        "style": "short Microsoft YaHei UI 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 982,
+        "end": 1028,
+        "style": "short MingLiU 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 1028,
+        "end": 1075,
+        "style": "short STLiti 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 0.7691,
+        "before_replacement": 0.8402,
+        "before_family": "STLiti"
+      },
+      {
+        "y": 1075,
+        "end": 1122,
+        "style": "short STCaiyun 13.8125 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 0.7963,
+        "before_replacement": 0.8012,
+        "before_family": "STCaiyun"
+      }
+    ]
+  },
+  {
+    "stem": "short-1.25",
+    "kind": "short",
+    "zoom": 1.25,
+    "rows": [
+      {
+        "y": 0,
+        "end": 55,
+        "style": "short Microsoft YaHei 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 55,
+        "end": 110,
+        "style": "short SimSun 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 110,
+        "end": 165,
+        "style": "short SimHei 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimHei"
+      },
+      {
+        "y": 165,
+        "end": 220,
+        "style": "short FangSong 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FangSong"
+      },
+      {
+        "y": 220,
+        "end": 275,
+        "style": "short KaiTi 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "KaiTi"
+      },
+      {
+        "y": 275,
+        "end": 330,
+        "style": "short DengXian 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 330,
+        "end": 385,
+        "style": "short STFangsong 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STFangsong"
+      },
+      {
+        "y": 385,
+        "end": 440,
+        "style": "short STSong 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STSong"
+      },
+      {
+        "y": 440,
+        "end": 495,
+        "style": "short STKaiti 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STKaiti"
+      },
+      {
+        "y": 495,
+        "end": 550,
+        "style": "short STXihei 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STXihei"
+      },
+      {
+        "y": 550,
+        "end": 605,
+        "style": "short STZhongsong 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STZhongsong"
+      },
+      {
+        "y": 605,
+        "end": 660,
+        "style": "short STXinwei 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STXinwei"
+      },
+      {
+        "y": 660,
+        "end": 715,
+        "style": "short STXingkai 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STXingkai"
+      },
+      {
+        "y": 715,
+        "end": 770,
+        "style": "short STHupo 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STHupo"
+      },
+      {
+        "y": 770,
+        "end": 825,
+        "style": "short LiSu 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 0.2559,
+        "before_replacement": 0.164,
+        "before_family": "LiSu"
+      },
+      {
+        "y": 825,
+        "end": 880,
+        "style": "short YouYuan 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "YouYuan"
+      },
+      {
+        "y": 880,
+        "end": 935,
+        "style": "short FZYaoTi 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FZYaoTi"
+      },
+      {
+        "y": 935,
+        "end": 990,
+        "style": "short FZShuTi 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FZShuTi"
+      },
+      {
+        "y": 990,
+        "end": 1045,
+        "style": "short MiSans 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "MiSans"
+      },
+      {
+        "y": 1045,
+        "end": 1100,
+        "style": "short Microsoft JhengHei 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft JhengHei"
+      },
+      {
+        "y": 1100,
+        "end": 1155,
+        "style": "short Microsoft YaHei UI 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 1155,
+        "end": 1210,
+        "style": "short MingLiU 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 1210,
+        "end": 1265,
+        "style": "short STLiti 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STLiti"
+      },
+      {
+        "y": 1265,
+        "end": 1320,
+        "style": "short STCaiyun 16.25 400",
+        "source": "费用报销申请",
+        "replacement": "转过村庄尽头",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STCaiyun"
+      }
+    ]
+  },
+  {
+    "stem": "cjk-1",
+    "kind": "cjk",
+    "zoom": 1,
+    "rows": [
+      {
+        "y": 0,
+        "end": 44,
+        "style": "cjk Microsoft YaHei 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 44,
+        "end": 88,
+        "style": "cjk SimSun 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 88,
+        "end": 132,
+        "style": "cjk SimHei 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimHei"
+      },
+      {
+        "y": 132,
+        "end": 176,
+        "style": "cjk FangSong 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FangSong"
+      },
+      {
+        "y": 176,
+        "end": 220,
+        "style": "cjk KaiTi 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "KaiTi"
+      },
+      {
+        "y": 220,
+        "end": 264,
+        "style": "cjk DengXian 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 264,
+        "end": 308,
+        "style": "cjk STFangsong 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STFangsong"
+      },
+      {
+        "y": 308,
+        "end": 352,
+        "style": "cjk STSong 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STSong"
+      },
+      {
+        "y": 352,
+        "end": 396,
+        "style": "cjk STKaiti 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STKaiti"
+      },
+      {
+        "y": 396,
+        "end": 440,
+        "style": "cjk STXihei 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STXihei"
+      },
+      {
+        "y": 440,
+        "end": 484,
+        "style": "cjk STZhongsong 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STZhongsong"
+      },
+      {
+        "y": 484,
+        "end": 528,
+        "style": "cjk STXinwei 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STXinwei"
+      },
+      {
+        "y": 528,
+        "end": 572,
+        "style": "cjk STXingkai 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STXingkai"
+      },
+      {
+        "y": 572,
+        "end": 616,
+        "style": "cjk STHupo 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STHupo"
+      },
+      {
+        "y": 616,
+        "end": 660,
+        "style": "cjk LiSu 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "LiSu"
+      },
+      {
+        "y": 660,
+        "end": 704,
+        "style": "cjk YouYuan 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "YouYuan"
+      },
+      {
+        "y": 704,
+        "end": 748,
+        "style": "cjk FZYaoTi 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FZYaoTi"
+      },
+      {
+        "y": 748,
+        "end": 792,
+        "style": "cjk FZShuTi 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FZShuTi"
+      },
+      {
+        "y": 792,
+        "end": 836,
+        "style": "cjk MiSans 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "MiSans"
+      },
+      {
+        "y": 836,
+        "end": 880,
+        "style": "cjk Microsoft JhengHei 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft JhengHei"
+      },
+      {
+        "y": 880,
+        "end": 924,
+        "style": "cjk Microsoft YaHei UI 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 924,
+        "end": 968,
+        "style": "cjk MingLiU 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 968,
+        "end": 1012,
+        "style": "cjk STLiti 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STLiti"
+      },
+      {
+        "y": 1012,
+        "end": 1056,
+        "style": "cjk STCaiyun 15 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STCaiyun"
+      }
+    ]
+  },
+  {
+    "stem": "cjk-1.0625",
+    "kind": "cjk",
+    "zoom": 1.0625,
+    "rows": [
+      {
+        "y": 0,
+        "end": 47,
+        "style": "cjk Microsoft YaHei 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 47,
+        "end": 94,
+        "style": "cjk SimSun 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 94,
+        "end": 140,
+        "style": "cjk SimHei 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimHei"
+      },
+      {
+        "y": 140,
+        "end": 187,
+        "style": "cjk FangSong 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FangSong"
+      },
+      {
+        "y": 187,
+        "end": 234,
+        "style": "cjk KaiTi 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "KaiTi"
+      },
+      {
+        "y": 234,
+        "end": 280,
+        "style": "cjk DengXian 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 280,
+        "end": 327,
+        "style": "cjk STFangsong 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.6931,
+        "before_replacement": 0.7074,
+        "before_family": "STFangsong"
+      },
+      {
+        "y": 327,
+        "end": 374,
+        "style": "cjk STSong 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.7704,
+        "before_replacement": 0.7757,
+        "before_family": "STSong"
+      },
+      {
+        "y": 374,
+        "end": 421,
+        "style": "cjk STKaiti 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.707,
+        "before_replacement": 0.7354,
+        "before_family": "STKaiti"
+      },
+      {
+        "y": 421,
+        "end": 468,
+        "style": "cjk STXihei 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.7365,
+        "before_replacement": 0.771,
+        "before_family": "STXihei"
+      },
+      {
+        "y": 468,
+        "end": 514,
+        "style": "cjk STZhongsong 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.7948,
+        "before_replacement": 0.7511,
+        "before_family": "STZhongsong"
+      },
+      {
+        "y": 514,
+        "end": 561,
+        "style": "cjk STXinwei 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.7215,
+        "before_replacement": 0.8023,
+        "before_family": "STXinwei"
+      },
+      {
+        "y": 561,
+        "end": 608,
+        "style": "cjk STXingkai 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.7981,
+        "before_replacement": 0.7801,
+        "before_family": "STXingkai"
+      },
+      {
+        "y": 608,
+        "end": 654,
+        "style": "cjk STHupo 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.8673,
+        "before_replacement": 0.8751,
+        "before_family": "STHupo"
+      },
+      {
+        "y": 654,
+        "end": 701,
+        "style": "cjk LiSu 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.7585,
+        "before_replacement": 0.7725,
+        "before_family": "LiSu"
+      },
+      {
+        "y": 701,
+        "end": 748,
+        "style": "cjk YouYuan 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.7178,
+        "before_replacement": 0.6947,
+        "before_family": "YouYuan"
+      },
+      {
+        "y": 748,
+        "end": 795,
+        "style": "cjk FZYaoTi 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FZYaoTi"
+      },
+      {
+        "y": 795,
+        "end": 842,
+        "style": "cjk FZShuTi 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FZShuTi"
+      },
+      {
+        "y": 842,
+        "end": 888,
+        "style": "cjk MiSans 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.6596,
+        "before_replacement": 0.5879,
+        "before_family": "MiSans"
+      },
+      {
+        "y": 888,
+        "end": 935,
+        "style": "cjk Microsoft JhengHei 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft JhengHei"
+      },
+      {
+        "y": 935,
+        "end": 982,
+        "style": "cjk Microsoft YaHei UI 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 982,
+        "end": 1028,
+        "style": "cjk MingLiU 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 1028,
+        "end": 1075,
+        "style": "cjk STLiti 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.7978,
+        "before_replacement": 0.8528,
+        "before_family": "STLiti"
+      },
+      {
+        "y": 1075,
+        "end": 1122,
+        "style": "cjk STCaiyun 15.9375 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.7547,
+        "before_replacement": 0.7266,
+        "before_family": "STCaiyun"
+      }
+    ]
+  },
+  {
+    "stem": "cjk-1.25",
+    "kind": "cjk",
+    "zoom": 1.25,
+    "rows": [
+      {
+        "y": 0,
+        "end": 55,
+        "style": "cjk Microsoft YaHei 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 55,
+        "end": 110,
+        "style": "cjk SimSun 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 110,
+        "end": 165,
+        "style": "cjk SimHei 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimHei"
+      },
+      {
+        "y": 165,
+        "end": 220,
+        "style": "cjk FangSong 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FangSong"
+      },
+      {
+        "y": 220,
+        "end": 275,
+        "style": "cjk KaiTi 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "KaiTi"
+      },
+      {
+        "y": 275,
+        "end": 330,
+        "style": "cjk DengXian 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 330,
+        "end": 385,
+        "style": "cjk STFangsong 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STFangsong"
+      },
+      {
+        "y": 385,
+        "end": 440,
+        "style": "cjk STSong 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STSong"
+      },
+      {
+        "y": 440,
+        "end": 495,
+        "style": "cjk STKaiti 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STKaiti"
+      },
+      {
+        "y": 495,
+        "end": 550,
+        "style": "cjk STXihei 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STXihei"
+      },
+      {
+        "y": 550,
+        "end": 605,
+        "style": "cjk STZhongsong 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STZhongsong"
+      },
+      {
+        "y": 605,
+        "end": 660,
+        "style": "cjk STXinwei 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STXinwei"
+      },
+      {
+        "y": 660,
+        "end": 715,
+        "style": "cjk STXingkai 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STXingkai"
+      },
+      {
+        "y": 715,
+        "end": 770,
+        "style": "cjk STHupo 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STHupo"
+      },
+      {
+        "y": 770,
+        "end": 825,
+        "style": "cjk LiSu 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "LiSu"
+      },
+      {
+        "y": 825,
+        "end": 880,
+        "style": "cjk YouYuan 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "YouYuan"
+      },
+      {
+        "y": 880,
+        "end": 935,
+        "style": "cjk FZYaoTi 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FZYaoTi"
+      },
+      {
+        "y": 935,
+        "end": 990,
+        "style": "cjk FZShuTi 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FZShuTi"
+      },
+      {
+        "y": 990,
+        "end": 1045,
+        "style": "cjk MiSans 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "MiSans"
+      },
+      {
+        "y": 1045,
+        "end": 1100,
+        "style": "cjk Microsoft JhengHei 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft JhengHei"
+      },
+      {
+        "y": 1100,
+        "end": 1155,
+        "style": "cjk Microsoft YaHei UI 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 1155,
+        "end": 1210,
+        "style": "cjk MingLiU 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 1210,
+        "end": 1265,
+        "style": "cjk STLiti 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STLiti"
+      },
+      {
+        "y": 1265,
+        "end": 1320,
+        "style": "cjk STCaiyun 18.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "STCaiyun"
+      }
+    ]
+  },
+  {
+    "stem": "labels-1",
+    "kind": "labels",
+    "zoom": 1,
+    "rows": [
+      {
+        "y": 0,
+        "end": 44,
+        "style": "labels Arial 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.9085,
+        "before_replacement": 0.5724,
+        "before_family": "Arial"
+      },
+      {
+        "y": 44,
+        "end": 88,
+        "style": "labels Calibri 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8815,
+        "before_replacement": 0.2643,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 88,
+        "end": 132,
+        "style": "labels Cambria 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Cambria"
+      },
+      {
+        "y": 132,
+        "end": 176,
+        "style": "labels Bahnschrift 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.6316,
+        "before_family": "Bahnschrift"
+      },
+      {
+        "y": 176,
+        "end": 220,
+        "style": "labels Times New Roman 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8,
+        "before_replacement": 0.617,
+        "before_family": "Times New Roman"
+      },
+      {
+        "y": 220,
+        "end": 264,
+        "style": "labels Consolas 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.603,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 264,
+        "end": 308,
+        "style": "labels Segoe UI 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8976,
+        "before_replacement": 0.7188,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 308,
+        "end": 352,
+        "style": "labels Segoe UI Variable Text 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.5296,
+        "before_replacement": 0.2076,
+        "before_family": "Segoe UI Variable Small"
+      },
+      {
+        "y": 352,
+        "end": 396,
+        "style": "labels Tahoma 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.8262,
+        "before_family": "Tahoma"
+      },
+      {
+        "y": 396,
+        "end": 440,
+        "style": "labels Trebuchet MS 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8842,
+        "before_replacement": 0.5069,
+        "before_family": "Trebuchet MS"
+      },
+      {
+        "y": 440,
+        "end": 484,
+        "style": "labels Verdana 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.7944,
+        "before_family": "Verdana"
+      },
+      {
+        "y": 484,
+        "end": 528,
+        "style": "labels Georgia 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.7282,
+        "before_family": "Georgia"
+      },
+      {
+        "y": 528,
+        "end": 572,
+        "style": "labels Courier New 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.7202,
+        "before_family": "Courier New"
+      },
+      {
+        "y": 572,
+        "end": 616,
+        "style": "labels Garamond 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.3343,
+        "before_family": "Garamond"
+      },
+      {
+        "y": 616,
+        "end": 660,
+        "style": "labels Candara 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8829,
+        "before_replacement": 0.7942,
+        "before_family": "Candara"
+      },
+      {
+        "y": 660,
+        "end": 704,
+        "style": "labels Aptos 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8901,
+        "before_replacement": 0.8283,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 704,
+        "end": 748,
+        "style": "labels Palatino Linotype 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.805,
+        "before_family": "Palatino Linotype"
+      },
+      {
+        "y": 748,
+        "end": 792,
+        "style": "labels Microsoft YaHei 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8901,
+        "before_replacement": 0.8283,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 792,
+        "end": 836,
+        "style": "labels Microsoft YaHei UI 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8901,
+        "before_replacement": 0.8283,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 836,
+        "end": 880,
+        "style": "labels Arial Narrow 13 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.3193,
+        "before_replacement": 0.0593,
+        "before_family": "Arial"
+      }
+    ]
+  },
+  {
+    "stem": "labels-1.0625",
+    "kind": "labels",
+    "zoom": 1.0625,
+    "rows": [
+      {
+        "y": 0,
+        "end": 47,
+        "style": "labels Arial 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.904,
+        "before_replacement": 0.5364,
+        "before_family": "Arial"
+      },
+      {
+        "y": 47,
+        "end": 94,
+        "style": "labels Calibri 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.9007,
+        "before_replacement": 0.5604,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 94,
+        "end": 140,
+        "style": "labels Cambria 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8936,
+        "before_replacement": 0.196,
+        "before_family": "Cambria"
+      },
+      {
+        "y": 140,
+        "end": 187,
+        "style": "labels Bahnschrift 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.6376,
+        "before_replacement": 0.2354,
+        "before_family": "Bahnschrift"
+      },
+      {
+        "y": 187,
+        "end": 234,
+        "style": "labels Times New Roman 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8899,
+        "before_replacement": 0.4139,
+        "before_family": "Times New Roman"
+      },
+      {
+        "y": 234,
+        "end": 280,
+        "style": "labels Consolas 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.3914,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 280,
+        "end": 327,
+        "style": "labels Segoe UI 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8544,
+        "before_replacement": 0.4409,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 327,
+        "end": 374,
+        "style": "labels Segoe UI Variable Text 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.4499,
+        "before_family": "Segoe UI Variable Text"
+      },
+      {
+        "y": 374,
+        "end": 421,
+        "style": "labels Tahoma 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8937,
+        "before_replacement": 0.5565,
+        "before_family": "Tahoma"
+      },
+      {
+        "y": 421,
+        "end": 468,
+        "style": "labels Trebuchet MS 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.7528,
+        "before_family": "Trebuchet MS"
+      },
+      {
+        "y": 468,
+        "end": 514,
+        "style": "labels Verdana 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.3321,
+        "before_family": "Verdana"
+      },
+      {
+        "y": 514,
+        "end": 561,
+        "style": "labels Georgia 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.3722,
+        "before_replacement": 0.0713,
+        "before_family": "Cambria"
+      },
+      {
+        "y": 561,
+        "end": 608,
+        "style": "labels Courier New 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.7473,
+        "before_family": "Courier New"
+      },
+      {
+        "y": 608,
+        "end": 654,
+        "style": "labels Garamond 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.2796,
+        "before_replacement": 0.0629,
+        "before_family": "Times New Roman"
+      },
+      {
+        "y": 654,
+        "end": 701,
+        "style": "labels Candara 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.895,
+        "before_replacement": 0.8355,
+        "before_family": "Candara"
+      },
+      {
+        "y": 701,
+        "end": 748,
+        "style": "labels Aptos 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.7206,
+        "before_replacement": 0.5932,
+        "before_family": "Ebrima"
+      },
+      {
+        "y": 748,
+        "end": 795,
+        "style": "labels Palatino Linotype 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8243,
+        "before_replacement": 0.5207,
+        "before_family": "Palatino Linotype"
+      },
+      {
+        "y": 795,
+        "end": 842,
+        "style": "labels Microsoft YaHei 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.7206,
+        "before_replacement": 0.5932,
+        "before_family": "Ebrima"
+      },
+      {
+        "y": 842,
+        "end": 888,
+        "style": "labels Microsoft YaHei UI 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.7206,
+        "before_replacement": 0.5932,
+        "before_family": "Ebrima"
+      },
+      {
+        "y": 888,
+        "end": 935,
+        "style": "labels Arial Narrow 13.8125 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.2709,
+        "before_replacement": 0.0572,
+        "before_family": "Arial"
+      }
+    ]
+  },
+  {
+    "stem": "labels-1.25",
+    "kind": "labels",
+    "zoom": 1.25,
+    "rows": [
+      {
+        "y": 0,
+        "end": 55,
+        "style": "labels Arial 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.9018,
+        "before_replacement": 0.7394,
+        "before_family": "Arial"
+      },
+      {
+        "y": 55,
+        "end": 110,
+        "style": "labels Calibri 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8849,
+        "before_replacement": 0.2535,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 110,
+        "end": 165,
+        "style": "labels Cambria 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.3101,
+        "before_family": "Cambria"
+      },
+      {
+        "y": 165,
+        "end": 220,
+        "style": "labels Bahnschrift 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.7006,
+        "before_family": "Bahnschrift"
+      },
+      {
+        "y": 220,
+        "end": 275,
+        "style": "labels Times New Roman 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.6139,
+        "before_family": "Times New Roman"
+      },
+      {
+        "y": 275,
+        "end": 330,
+        "style": "labels Consolas 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.4803,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 330,
+        "end": 385,
+        "style": "labels Segoe UI 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.6998,
+        "before_replacement": 0.4595,
+        "before_family": "Segoe UI Variable Text"
+      },
+      {
+        "y": 385,
+        "end": 440,
+        "style": "labels Segoe UI Variable Text 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.3143,
+        "before_family": "Segoe UI Variable Text"
+      },
+      {
+        "y": 440,
+        "end": 495,
+        "style": "labels Tahoma 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.3548,
+        "before_family": "Tahoma"
+      },
+      {
+        "y": 495,
+        "end": 550,
+        "style": "labels Trebuchet MS 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.2482,
+        "before_family": "Trebuchet MS"
+      },
+      {
+        "y": 550,
+        "end": 605,
+        "style": "labels Verdana 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.6387,
+        "before_family": "Verdana"
+      },
+      {
+        "y": 605,
+        "end": 660,
+        "style": "labels Georgia 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.548,
+        "before_family": "Georgia"
+      },
+      {
+        "y": 660,
+        "end": 715,
+        "style": "labels Courier New 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.1642,
+        "before_replacement": 0.0374,
+        "before_family": "Meiryo"
+      },
+      {
+        "y": 715,
+        "end": 770,
+        "style": "labels Garamond 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8983,
+        "before_replacement": 0.6834,
+        "before_family": "Garamond"
+      },
+      {
+        "y": 770,
+        "end": 825,
+        "style": "labels Candara 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.4127,
+        "before_replacement": 0.0569,
+        "before_family": "Segoe UI Variable Small"
+      },
+      {
+        "y": 825,
+        "end": 880,
+        "style": "labels Aptos 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8764,
+        "before_replacement": 0.7343,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 880,
+        "end": 935,
+        "style": "labels Palatino Linotype 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 1.0,
+        "before_replacement": 0.6858,
+        "before_family": "Palatino Linotype"
+      },
+      {
+        "y": 935,
+        "end": 990,
+        "style": "labels Microsoft YaHei 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8764,
+        "before_replacement": 0.7343,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 990,
+        "end": 1045,
+        "style": "labels Microsoft YaHei UI 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.8764,
+        "before_replacement": 0.7343,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 1045,
+        "end": 1100,
+        "style": "labels Arial Narrow 16.25 400",
+        "source": "Current status",
+        "replacement": "Horizon point",
+        "before_proof": 0.1506,
+        "before_replacement": 0.018,
+        "before_family": "BIZ UDGothic"
+      }
+    ]
+  },
+  {
+    "stem": "latin-1",
+    "kind": "latin",
+    "zoom": 1,
+    "rows": [
+      {
+        "y": 0,
+        "end": 44,
+        "style": "latin Arial 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9537,
+        "before_replacement": 0.1429,
+        "before_family": "Arial"
+      },
+      {
+        "y": 44,
+        "end": 88,
+        "style": "latin Calibri 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.2192,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 88,
+        "end": 132,
+        "style": "latin Cambria 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.984,
+        "before_replacement": 0.5185,
+        "before_family": "Cambria"
+      },
+      {
+        "y": 132,
+        "end": 176,
+        "style": "latin Bahnschrift 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9412,
+        "before_replacement": 0.4277,
+        "before_family": "Bahnschrift"
+      },
+      {
+        "y": 176,
+        "end": 220,
+        "style": "latin Times New Roman 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.8323,
+        "before_replacement": 0.0843,
+        "before_family": "Times New Roman"
+      },
+      {
+        "y": 220,
+        "end": 264,
+        "style": "latin Consolas 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.7013,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 264,
+        "end": 308,
+        "style": "latin Segoe UI 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9557,
+        "before_replacement": 0.1301,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 308,
+        "end": 352,
+        "style": "latin Segoe UI Variable Text 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9483,
+        "before_replacement": 0.0818,
+        "before_family": "Segoe UI Variable Text"
+      },
+      {
+        "y": 352,
+        "end": 396,
+        "style": "latin Tahoma 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.949,
+        "before_replacement": 0.2414,
+        "before_family": "Tahoma"
+      },
+      {
+        "y": 396,
+        "end": 440,
+        "style": "latin Trebuchet MS 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9526,
+        "before_replacement": 0.1204,
+        "before_family": "Trebuchet MS"
+      },
+      {
+        "y": 440,
+        "end": 484,
+        "style": "latin Verdana 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9504,
+        "before_replacement": 0.1404,
+        "before_family": "Verdana"
+      },
+      {
+        "y": 484,
+        "end": 528,
+        "style": "latin Georgia 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.8551,
+        "before_replacement": 0.558,
+        "before_family": "Georgia"
+      },
+      {
+        "y": 528,
+        "end": 572,
+        "style": "latin Courier New 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Courier New"
+      },
+      {
+        "y": 572,
+        "end": 616,
+        "style": "latin Garamond 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9525,
+        "before_replacement": 0.098,
+        "before_family": "Garamond"
+      },
+      {
+        "y": 616,
+        "end": 660,
+        "style": "latin Candara 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.5475,
+        "before_family": "Candara"
+      },
+      {
+        "y": 660,
+        "end": 704,
+        "style": "latin Aptos 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.4149,
+        "before_replacement": 0.0871,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 704,
+        "end": 748,
+        "style": "latin Palatino Linotype 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.1165,
+        "before_family": "Palatino Linotype"
+      },
+      {
+        "y": 748,
+        "end": 792,
+        "style": "latin Microsoft YaHei 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.4149,
+        "before_replacement": 0.0871,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 792,
+        "end": 836,
+        "style": "latin Microsoft YaHei UI 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.4149,
+        "before_replacement": 0.0871,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 836,
+        "end": 880,
+        "style": "latin Arial Narrow 15 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.3779,
+        "before_replacement": 0.0923,
+        "before_family": "FZYaoTi"
+      }
+    ]
+  },
+  {
+    "stem": "latin-1.0625",
+    "kind": "latin",
+    "zoom": 1.0625,
+    "rows": [
+      {
+        "y": 0,
+        "end": 47,
+        "style": "latin Arial 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9567,
+        "before_replacement": 0.1361,
+        "before_family": "Arial"
+      },
+      {
+        "y": 47,
+        "end": 94,
+        "style": "latin Calibri 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.2673,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 94,
+        "end": 140,
+        "style": "latin Cambria 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9441,
+        "before_replacement": 0.3389,
+        "before_family": "Cambria"
+      },
+      {
+        "y": 140,
+        "end": 187,
+        "style": "latin Bahnschrift 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.6161,
+        "before_replacement": 0.2222,
+        "before_family": "Bahnschrift"
+      },
+      {
+        "y": 187,
+        "end": 234,
+        "style": "latin Times New Roman 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9445,
+        "before_replacement": 0.1091,
+        "before_family": "Times New Roman"
+      },
+      {
+        "y": 234,
+        "end": 280,
+        "style": "latin Consolas 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.77,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 280,
+        "end": 327,
+        "style": "latin Segoe UI 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9509,
+        "before_replacement": 0.1349,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 327,
+        "end": 374,
+        "style": "latin Segoe UI Variable Text 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9477,
+        "before_replacement": 0.08,
+        "before_family": "Segoe UI Variable Text"
+      },
+      {
+        "y": 374,
+        "end": 421,
+        "style": "latin Tahoma 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9524,
+        "before_replacement": 0.1552,
+        "before_family": "Tahoma"
+      },
+      {
+        "y": 421,
+        "end": 468,
+        "style": "latin Trebuchet MS 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9482,
+        "before_replacement": 0.1217,
+        "before_family": "Trebuchet MS"
+      },
+      {
+        "y": 468,
+        "end": 514,
+        "style": "latin Verdana 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9537,
+        "before_replacement": 0.1331,
+        "before_family": "Verdana"
+      },
+      {
+        "y": 514,
+        "end": 561,
+        "style": "latin Georgia 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.8634,
+        "before_replacement": 0.6402,
+        "before_family": "Georgia"
+      },
+      {
+        "y": 561,
+        "end": 608,
+        "style": "latin Courier New 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.6161,
+        "before_family": "Courier New"
+      },
+      {
+        "y": 608,
+        "end": 654,
+        "style": "latin Garamond 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9446,
+        "before_replacement": 0.082,
+        "before_family": "Garamond"
+      },
+      {
+        "y": 654,
+        "end": 701,
+        "style": "latin Candara 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9398,
+        "before_replacement": 0.4406,
+        "before_family": "Candara"
+      },
+      {
+        "y": 701,
+        "end": 748,
+        "style": "latin Aptos 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.5403,
+        "before_replacement": 0.0833,
+        "before_family": "Gadugi"
+      },
+      {
+        "y": 748,
+        "end": 795,
+        "style": "latin Palatino Linotype 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9414,
+        "before_replacement": 0.1366,
+        "before_family": "Palatino Linotype"
+      },
+      {
+        "y": 795,
+        "end": 842,
+        "style": "latin Microsoft YaHei 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.5403,
+        "before_replacement": 0.0833,
+        "before_family": "Gadugi"
+      },
+      {
+        "y": 842,
+        "end": 888,
+        "style": "latin Microsoft YaHei UI 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.5403,
+        "before_replacement": 0.0833,
+        "before_family": "Gadugi"
+      },
+      {
+        "y": 888,
+        "end": 935,
+        "style": "latin Arial Narrow 15.9375 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.2542,
+        "before_replacement": 0.0277,
+        "before_family": "Lucida Sans Unicode"
+      }
+    ]
+  },
+  {
+    "stem": "latin-1.25",
+    "kind": "latin",
+    "zoom": 1.25,
+    "rows": [
+      {
+        "y": 0,
+        "end": 55,
+        "style": "latin Arial 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9514,
+        "before_replacement": 0.088,
+        "before_family": "Arial"
+      },
+      {
+        "y": 55,
+        "end": 110,
+        "style": "latin Calibri 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.2596,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 110,
+        "end": 165,
+        "style": "latin Cambria 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.948,
+        "before_replacement": 0.1642,
+        "before_family": "Cambria"
+      },
+      {
+        "y": 165,
+        "end": 220,
+        "style": "latin Bahnschrift 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9444,
+        "before_replacement": 0.3738,
+        "before_family": "Bahnschrift"
+      },
+      {
+        "y": 220,
+        "end": 275,
+        "style": "latin Times New Roman 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9394,
+        "before_replacement": 0.0736,
+        "before_family": "Times New Roman"
+      },
+      {
+        "y": 275,
+        "end": 330,
+        "style": "latin Consolas 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.6972,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 330,
+        "end": 385,
+        "style": "latin Segoe UI 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9548,
+        "before_replacement": 0.1301,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 385,
+        "end": 440,
+        "style": "latin Segoe UI Variable Text 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9406,
+        "before_replacement": 0.086,
+        "before_family": "Segoe UI Variable Text"
+      },
+      {
+        "y": 440,
+        "end": 495,
+        "style": "latin Tahoma 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9467,
+        "before_replacement": 0.1052,
+        "before_family": "Tahoma"
+      },
+      {
+        "y": 495,
+        "end": 550,
+        "style": "latin Trebuchet MS 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9446,
+        "before_replacement": 0.148,
+        "before_family": "Trebuchet MS"
+      },
+      {
+        "y": 550,
+        "end": 605,
+        "style": "latin Verdana 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9548,
+        "before_replacement": 0.1498,
+        "before_family": "Verdana"
+      },
+      {
+        "y": 605,
+        "end": 660,
+        "style": "latin Georgia 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9486,
+        "before_replacement": 0.5689,
+        "before_family": "Georgia"
+      },
+      {
+        "y": 660,
+        "end": 715,
+        "style": "latin Courier New 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Courier New"
+      },
+      {
+        "y": 715,
+        "end": 770,
+        "style": "latin Garamond 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9199,
+        "before_replacement": 0.0839,
+        "before_family": "Garamond"
+      },
+      {
+        "y": 770,
+        "end": 825,
+        "style": "latin Candara 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.3117,
+        "before_family": "Candara"
+      },
+      {
+        "y": 825,
+        "end": 880,
+        "style": "latin Aptos 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.5635,
+        "before_replacement": 0.1745,
+        "before_family": "Malgun Gothic"
+      },
+      {
+        "y": 880,
+        "end": 935,
+        "style": "latin Palatino Linotype 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.1296,
+        "before_family": "Palatino Linotype"
+      },
+      {
+        "y": 935,
+        "end": 990,
+        "style": "latin Microsoft YaHei 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.5635,
+        "before_replacement": 0.1745,
+        "before_family": "Malgun Gothic"
+      },
+      {
+        "y": 990,
+        "end": 1045,
+        "style": "latin Microsoft YaHei UI 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.5635,
+        "before_replacement": 0.1745,
+        "before_family": "Malgun Gothic"
+      },
+      {
+        "y": 1045,
+        "end": 1100,
+        "style": "latin Arial Narrow 18.75 400",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.1798,
+        "before_replacement": 0.0688,
+        "before_family": "Bahnschrift"
+      }
+    ]
+  },
+  {
+    "stem": "size-1",
+    "kind": "size",
+    "zoom": 1,
+    "rows": [
+      {
+        "y": 0,
+        "end": 44,
+        "style": "size Microsoft YaHei 10 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 44,
+        "end": 88,
+        "style": "size Microsoft YaHei 11 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 88,
+        "end": 132,
+        "style": "size Microsoft YaHei 12 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 132,
+        "end": 176,
+        "style": "size Microsoft YaHei 13 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 176,
+        "end": 220,
+        "style": "size Microsoft YaHei 15 500",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 220,
+        "end": 264,
+        "style": "size Microsoft YaHei 16 600",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 264,
+        "end": 308,
+        "style": "size Microsoft YaHei 17 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 308,
+        "end": 352,
+        "style": "size Microsoft YaHei 20 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 352,
+        "end": 396,
+        "style": "size Microsoft YaHei 28 800",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 396,
+        "end": 440,
+        "style": "size Microsoft YaHei 32 300",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 440,
+        "end": 484,
+        "style": "size SimSun 10 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 484,
+        "end": 528,
+        "style": "size SimSun 11 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 528,
+        "end": 572,
+        "style": "size SimSun 12 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 572,
+        "end": 616,
+        "style": "size SimSun 13 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 616,
+        "end": 660,
+        "style": "size SimSun 15 500",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 660,
+        "end": 704,
+        "style": "size SimSun 16 600",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 704,
+        "end": 748,
+        "style": "size SimSun 17 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 748,
+        "end": 792,
+        "style": "size SimSun 20 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 792,
+        "end": 836,
+        "style": "size SimSun 28 800",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 836,
+        "end": 880,
+        "style": "size SimSun 32 300",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 880,
+        "end": 924,
+        "style": "size DengXian 10 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 0.9643,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 924,
+        "end": 968,
+        "style": "size DengXian 11 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 968,
+        "end": 1012,
+        "style": "size DengXian 12 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 0.9437,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1012,
+        "end": 1056,
+        "style": "size DengXian 13 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1056,
+        "end": 1100,
+        "style": "size DengXian 15 500",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1100,
+        "end": 1144,
+        "style": "size DengXian 16 600",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1144,
+        "end": 1188,
+        "style": "size DengXian 17 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1188,
+        "end": 1232,
+        "style": "size DengXian 20 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1232,
+        "end": 1276,
+        "style": "size DengXian 28 800",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1276,
+        "end": 1320,
+        "style": "size DengXian 32 300",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      }
+    ]
+  },
+  {
+    "stem": "size-1.0625",
+    "kind": "size",
+    "zoom": 1.0625,
+    "rows": [
+      {
+        "y": 0,
+        "end": 47,
+        "style": "size Microsoft YaHei 10.625 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 47,
+        "end": 94,
+        "style": "size Microsoft YaHei 11.6875 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 94,
+        "end": 140,
+        "style": "size Microsoft YaHei 12.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 140,
+        "end": 187,
+        "style": "size Microsoft YaHei 13.8125 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 187,
+        "end": 234,
+        "style": "size Microsoft YaHei 15.9375 500",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 234,
+        "end": 280,
+        "style": "size Microsoft YaHei 17.0 600",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 280,
+        "end": 327,
+        "style": "size Microsoft YaHei 18.0625 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 327,
+        "end": 374,
+        "style": "size Microsoft YaHei 21.25 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 374,
+        "end": 421,
+        "style": "size Microsoft YaHei 29.75 800",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 421,
+        "end": 468,
+        "style": "size Microsoft YaHei 34.0 300",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 468,
+        "end": 514,
+        "style": "size SimSun 10.625 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 514,
+        "end": 561,
+        "style": "size SimSun 11.6875 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 561,
+        "end": 608,
+        "style": "size SimSun 12.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 608,
+        "end": 654,
+        "style": "size SimSun 13.8125 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 654,
+        "end": 701,
+        "style": "size SimSun 15.9375 500",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 701,
+        "end": 748,
+        "style": "size SimSun 17.0 600",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 748,
+        "end": 795,
+        "style": "size SimSun 18.0625 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 795,
+        "end": 842,
+        "style": "size SimSun 21.25 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 842,
+        "end": 888,
+        "style": "size SimSun 29.75 800",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 888,
+        "end": 935,
+        "style": "size SimSun 34.0 300",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 935,
+        "end": 982,
+        "style": "size DengXian 10.625 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 982,
+        "end": 1028,
+        "style": "size DengXian 11.6875 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 0.9632,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1028,
+        "end": 1075,
+        "style": "size DengXian 12.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 0.9906,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1075,
+        "end": 1122,
+        "style": "size DengXian 13.8125 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1122,
+        "end": 1169,
+        "style": "size DengXian 15.9375 500",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1169,
+        "end": 1216,
+        "style": "size DengXian 17.0 600",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1216,
+        "end": 1262,
+        "style": "size DengXian 18.0625 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1262,
+        "end": 1309,
+        "style": "size DengXian 21.25 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1309,
+        "end": 1356,
+        "style": "size DengXian 29.75 800",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1356,
+        "end": 1402,
+        "style": "size DengXian 34.0 300",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      }
+    ]
+  },
+  {
+    "stem": "size-1.25",
+    "kind": "size",
+    "zoom": 1.25,
+    "rows": [
+      {
+        "y": 0,
+        "end": 55,
+        "style": "size Microsoft YaHei 12.5 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 55,
+        "end": 110,
+        "style": "size Microsoft YaHei 13.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 110,
+        "end": 165,
+        "style": "size Microsoft YaHei 15.0 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 165,
+        "end": 220,
+        "style": "size Microsoft YaHei 16.25 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 220,
+        "end": 275,
+        "style": "size Microsoft YaHei 18.75 500",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 275,
+        "end": 330,
+        "style": "size Microsoft YaHei 20.0 600",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 330,
+        "end": 385,
+        "style": "size Microsoft YaHei 21.25 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 385,
+        "end": 440,
+        "style": "size Microsoft YaHei 25.0 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 440,
+        "end": 495,
+        "style": "size Microsoft YaHei 35.0 800",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 495,
+        "end": 550,
+        "style": "size Microsoft YaHei 40.0 300",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 550,
+        "end": 605,
+        "style": "size SimSun 12.5 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 605,
+        "end": 660,
+        "style": "size SimSun 13.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 660,
+        "end": 715,
+        "style": "size SimSun 15.0 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 715,
+        "end": 770,
+        "style": "size SimSun 16.25 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 770,
+        "end": 825,
+        "style": "size SimSun 18.75 500",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 825,
+        "end": 880,
+        "style": "size SimSun 20.0 600",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 880,
+        "end": 935,
+        "style": "size SimSun 21.25 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 935,
+        "end": 990,
+        "style": "size SimSun 25.0 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 990,
+        "end": 1045,
+        "style": "size SimSun 35.0 800",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 1045,
+        "end": 1100,
+        "style": "size SimSun 40.0 300",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 1100,
+        "end": 1155,
+        "style": "size DengXian 12.5 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1155,
+        "end": 1210,
+        "style": "size DengXian 13.75 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1210,
+        "end": 1265,
+        "style": "size DengXian 15.0 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1265,
+        "end": 1320,
+        "style": "size DengXian 16.25 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1320,
+        "end": 1375,
+        "style": "size DengXian 18.75 500",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1375,
+        "end": 1430,
+        "style": "size DengXian 20.0 600",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1430,
+        "end": 1485,
+        "style": "size DengXian 21.25 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1485,
+        "end": 1540,
+        "style": "size DengXian 25.0 400",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1540,
+        "end": 1595,
+        "style": "size DengXian 35.0 800",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 1595,
+        "end": 1650,
+        "style": "size DengXian 40.0 300",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      }
+    ]
+  },
+  {
+    "stem": "orders-1",
+    "kind": "orders",
+    "zoom": 1,
+    "rows": [
+      {
+        "y": 0,
+        "end": 44,
+        "style": "orders Microsoft YaHei 14 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.4975,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 44,
+        "end": 88,
+        "style": "orders Microsoft YaHei 14 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.5494,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 88,
+        "end": 132,
+        "style": "orders Microsoft YaHei 14 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.5609,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 132,
+        "end": 176,
+        "style": "orders Microsoft YaHei 14 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.7008,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 176,
+        "end": 220,
+        "style": "orders DengXian 14 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.5013,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 220,
+        "end": 264,
+        "style": "orders DengXian 14 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.5013,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 264,
+        "end": 308,
+        "style": "orders DengXian 14 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.7793,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 308,
+        "end": 352,
+        "style": "orders DengXian 14 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.7793,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 352,
+        "end": 396,
+        "style": "orders Calibri 14 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.3128,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 396,
+        "end": 440,
+        "style": "orders Calibri 14 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.4386,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 440,
+        "end": 484,
+        "style": "orders Calibri 14 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.3666,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 484,
+        "end": 528,
+        "style": "orders Calibri 14 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.3757,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 528,
+        "end": 572,
+        "style": "orders Arial 14 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.4326,
+        "before_family": "Arial"
+      },
+      {
+        "y": 572,
+        "end": 616,
+        "style": "orders Arial 14 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.2771,
+        "before_family": "Arial"
+      },
+      {
+        "y": 616,
+        "end": 660,
+        "style": "orders Arial 14 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.4005,
+        "before_family": "Arial"
+      },
+      {
+        "y": 660,
+        "end": 704,
+        "style": "orders Arial 14 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.4005,
+        "before_family": "Arial"
+      },
+      {
+        "y": 704,
+        "end": 748,
+        "style": "orders Consolas 14 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.4886,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 748,
+        "end": 792,
+        "style": "orders Consolas 14 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.4886,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 792,
+        "end": 836,
+        "style": "orders Consolas 14 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.6438,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 836,
+        "end": 880,
+        "style": "orders Consolas 14 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.6438,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 880,
+        "end": 924,
+        "style": "orders Segoe UI 14 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 0.6934,
+        "before_replacement": 0.1465,
+        "before_family": "Segoe UI Variable Text"
+      },
+      {
+        "y": 924,
+        "end": 968,
+        "style": "orders Segoe UI 14 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.5087,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 968,
+        "end": 1012,
+        "style": "orders Segoe UI 14 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.652,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 1012,
+        "end": 1056,
+        "style": "orders Segoe UI 14 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.9115,
+        "before_family": "Segoe UI"
+      }
+    ]
+  },
+  {
+    "stem": "orders-1.0625",
+    "kind": "orders",
+    "zoom": 1.0625,
+    "rows": [
+      {
+        "y": 0,
+        "end": 47,
+        "style": "orders Microsoft YaHei 14.875 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.6618,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 47,
+        "end": 94,
+        "style": "orders Microsoft YaHei 14.875 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.6618,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 94,
+        "end": 140,
+        "style": "orders Microsoft YaHei 14.875 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.6618,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 140,
+        "end": 187,
+        "style": "orders Microsoft YaHei 14.875 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.6618,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 187,
+        "end": 234,
+        "style": "orders DengXian 14.875 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.6325,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 234,
+        "end": 280,
+        "style": "orders DengXian 14.875 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.6325,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 280,
+        "end": 327,
+        "style": "orders DengXian 14.875 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.6325,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 327,
+        "end": 374,
+        "style": "orders DengXian 14.875 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.6325,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 374,
+        "end": 421,
+        "style": "orders Calibri 14.875 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.4644,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 421,
+        "end": 468,
+        "style": "orders Calibri 14.875 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.4644,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 468,
+        "end": 514,
+        "style": "orders Calibri 14.875 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.4644,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 514,
+        "end": 561,
+        "style": "orders Calibri 14.875 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 0.8149,
+        "before_replacement": 0.3438,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 561,
+        "end": 608,
+        "style": "orders Arial 14.875 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.3649,
+        "before_family": "Arial"
+      },
+      {
+        "y": 608,
+        "end": 654,
+        "style": "orders Arial 14.875 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.3649,
+        "before_family": "Arial"
+      },
+      {
+        "y": 654,
+        "end": 701,
+        "style": "orders Arial 14.875 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.3649,
+        "before_family": "Arial"
+      },
+      {
+        "y": 701,
+        "end": 748,
+        "style": "orders Arial 14.875 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.3649,
+        "before_family": "Arial"
+      },
+      {
+        "y": 748,
+        "end": 795,
+        "style": "orders Consolas 14.875 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.383,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 795,
+        "end": 842,
+        "style": "orders Consolas 14.875 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.383,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 842,
+        "end": 888,
+        "style": "orders Consolas 14.875 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.383,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 888,
+        "end": 935,
+        "style": "orders Consolas 14.875 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.383,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 935,
+        "end": 982,
+        "style": "orders Segoe UI 14.875 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.4377,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 982,
+        "end": 1028,
+        "style": "orders Segoe UI 14.875 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.4377,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 1028,
+        "end": 1075,
+        "style": "orders Segoe UI 14.875 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.4377,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 1075,
+        "end": 1122,
+        "style": "orders Segoe UI 14.875 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 0.3553,
+        "before_replacement": 0.1343,
+        "before_family": "Gadugi"
+      }
+    ]
+  },
+  {
+    "stem": "orders-1.25",
+    "kind": "orders",
+    "zoom": 1.25,
+    "rows": [
+      {
+        "y": 0,
+        "end": 55,
+        "style": "orders Microsoft YaHei 17.5 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.3456,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 55,
+        "end": 110,
+        "style": "orders Microsoft YaHei 17.5 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.3456,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 110,
+        "end": 165,
+        "style": "orders Microsoft YaHei 17.5 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.3456,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 165,
+        "end": 220,
+        "style": "orders Microsoft YaHei 17.5 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.3574,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 220,
+        "end": 275,
+        "style": "orders DengXian 17.5 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.8343,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 275,
+        "end": 330,
+        "style": "orders DengXian 17.5 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.8343,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 330,
+        "end": 385,
+        "style": "orders DengXian 17.5 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.8343,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 385,
+        "end": 440,
+        "style": "orders DengXian 17.5 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.8343,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 440,
+        "end": 495,
+        "style": "orders Calibri 17.5 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 0.5074,
+        "before_replacement": 0.0429,
+        "before_family": "Dubai"
+      },
+      {
+        "y": 495,
+        "end": 550,
+        "style": "orders Calibri 17.5 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 0.4358,
+        "before_replacement": 0.0843,
+        "before_family": "Verdana"
+      },
+      {
+        "y": 550,
+        "end": 605,
+        "style": "orders Calibri 17.5 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 0.4633,
+        "before_replacement": 0.0116,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 605,
+        "end": 660,
+        "style": "orders Calibri 17.5 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.3494,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 660,
+        "end": 715,
+        "style": "orders Arial 17.5 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.235,
+        "before_family": "Arial"
+      },
+      {
+        "y": 715,
+        "end": 770,
+        "style": "orders Arial 17.5 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.235,
+        "before_family": "Arial"
+      },
+      {
+        "y": 770,
+        "end": 825,
+        "style": "orders Arial 17.5 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.235,
+        "before_family": "Arial"
+      },
+      {
+        "y": 825,
+        "end": 880,
+        "style": "orders Arial 17.5 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.235,
+        "before_family": "Arial"
+      },
+      {
+        "y": 880,
+        "end": 935,
+        "style": "orders Consolas 17.5 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.488,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 935,
+        "end": 990,
+        "style": "orders Consolas 17.5 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.488,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 990,
+        "end": 1045,
+        "style": "orders Consolas 17.5 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.488,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 1045,
+        "end": 1100,
+        "style": "orders Consolas 17.5 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 0.3367,
+        "before_replacement": 0.1116,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 1100,
+        "end": 1155,
+        "style": "orders Segoe UI 17.5 400",
+        "source": "A-1534",
+        "replacement": "MST-3901",
+        "before_proof": 0.5083,
+        "before_replacement": 0.0809,
+        "before_family": "Nirmala UI"
+      },
+      {
+        "y": 1155,
+        "end": 1210,
+        "style": "orders Segoe UI 17.5 400",
+        "source": "1542.90",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.4385,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 1210,
+        "end": 1265,
+        "style": "orders Segoe UI 17.5 400",
+        "source": "2026-12-28",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.4385,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 1265,
+        "end": 1320,
+        "style": "orders Segoe UI 17.5 400",
+        "source": "admin@localhost",
+        "replacement": "MST-3901",
+        "before_proof": 1.0,
+        "before_replacement": 0.4385,
+        "before_family": "Segoe UI"
+      }
+    ]
+  },
+  {
+    "stem": "latinbold-1",
+    "kind": "latinbold",
+    "zoom": 1,
+    "rows": [
+      {
+        "y": 0,
+        "end": 44,
+        "style": "latinbold Arial 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.961,
+        "before_replacement": 0.2795,
+        "before_family": "Arial"
+      },
+      {
+        "y": 44,
+        "end": 88,
+        "style": "latinbold Calibri 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9518,
+        "before_replacement": 0.2622,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 88,
+        "end": 132,
+        "style": "latinbold Cambria 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.6026,
+        "before_replacement": 0.2641,
+        "before_family": "Cambria"
+      },
+      {
+        "y": 132,
+        "end": 176,
+        "style": "latinbold Bahnschrift 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.3113,
+        "before_replacement": 0.2181,
+        "before_family": "Bahnschrift"
+      },
+      {
+        "y": 176,
+        "end": 220,
+        "style": "latinbold Times New Roman 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9501,
+        "before_replacement": 0.1603,
+        "before_family": "Times New Roman"
+      },
+      {
+        "y": 220,
+        "end": 264,
+        "style": "latinbold Consolas 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.7685,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 264,
+        "end": 308,
+        "style": "latinbold Segoe UI 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.3159,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 308,
+        "end": 352,
+        "style": "latinbold Segoe UI Variable Text 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.2777,
+        "before_replacement": 0.1017,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 352,
+        "end": 396,
+        "style": "latinbold Tahoma 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.3776,
+        "before_family": "Tahoma"
+      },
+      {
+        "y": 396,
+        "end": 440,
+        "style": "latinbold Trebuchet MS 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9508,
+        "before_replacement": 0.2007,
+        "before_family": "Trebuchet MS"
+      },
+      {
+        "y": 440,
+        "end": 484,
+        "style": "latinbold Verdana 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.865,
+        "before_family": "Verdana"
+      },
+      {
+        "y": 484,
+        "end": 528,
+        "style": "latinbold Georgia 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.4035,
+        "before_replacement": 0.1045,
+        "before_family": "Sitka Subheading"
+      },
+      {
+        "y": 528,
+        "end": 572,
+        "style": "latinbold Courier New 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Courier New"
+      },
+      {
+        "y": 572,
+        "end": 616,
+        "style": "latinbold Garamond 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9517,
+        "before_replacement": 0.1255,
+        "before_family": "Garamond"
+      },
+      {
+        "y": 616,
+        "end": 660,
+        "style": "latinbold Candara 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9206,
+        "before_replacement": 0.2897,
+        "before_family": "Candara"
+      },
+      {
+        "y": 660,
+        "end": 704,
+        "style": "latinbold Aptos 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.7303,
+        "before_replacement": 0.3147,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 704,
+        "end": 748,
+        "style": "latinbold Palatino Linotype 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9138,
+        "before_replacement": 0.1491,
+        "before_family": "Palatino Linotype"
+      },
+      {
+        "y": 748,
+        "end": 792,
+        "style": "latinbold Microsoft YaHei 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.7303,
+        "before_replacement": 0.3147,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 792,
+        "end": 836,
+        "style": "latinbold Microsoft YaHei UI 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.7303,
+        "before_replacement": 0.3147,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 836,
+        "end": 880,
+        "style": "latinbold Arial Narrow 16 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.4488,
+        "before_replacement": 0.1225,
+        "before_family": "Arial"
+      }
+    ]
+  },
+  {
+    "stem": "latinbold-1.0625",
+    "kind": "latinbold",
+    "zoom": 1.0625,
+    "rows": [
+      {
+        "y": 0,
+        "end": 47,
+        "style": "latinbold Arial 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9095,
+        "before_replacement": 0.2476,
+        "before_family": "Arial"
+      },
+      {
+        "y": 47,
+        "end": 94,
+        "style": "latinbold Calibri 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9402,
+        "before_replacement": 0.2749,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 94,
+        "end": 140,
+        "style": "latinbold Cambria 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.7585,
+        "before_replacement": 0.2706,
+        "before_family": "Cambria"
+      },
+      {
+        "y": 140,
+        "end": 187,
+        "style": "latinbold Bahnschrift 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9513,
+        "before_replacement": 0.367,
+        "before_family": "Bahnschrift"
+      },
+      {
+        "y": 187,
+        "end": 234,
+        "style": "latinbold Times New Roman 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9487,
+        "before_replacement": 0.1429,
+        "before_family": "Times New Roman"
+      },
+      {
+        "y": 234,
+        "end": 280,
+        "style": "latinbold Consolas 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.9137,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 280,
+        "end": 327,
+        "style": "latinbold Segoe UI 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.2919,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 327,
+        "end": 374,
+        "style": "latinbold Segoe UI Variable Text 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.561,
+        "before_replacement": 0.1174,
+        "before_family": "Segoe UI"
+      },
+      {
+        "y": 374,
+        "end": 421,
+        "style": "latinbold Tahoma 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.7674,
+        "before_family": "Tahoma"
+      },
+      {
+        "y": 421,
+        "end": 468,
+        "style": "latinbold Trebuchet MS 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9478,
+        "before_replacement": 0.186,
+        "before_family": "Trebuchet MS"
+      },
+      {
+        "y": 468,
+        "end": 514,
+        "style": "latinbold Verdana 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.7454,
+        "before_family": "Verdana"
+      },
+      {
+        "y": 514,
+        "end": 561,
+        "style": "latinbold Georgia 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.4188,
+        "before_replacement": 0.1184,
+        "before_family": "Sitka Subheading"
+      },
+      {
+        "y": 561,
+        "end": 608,
+        "style": "latinbold Courier New 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.2301,
+        "before_replacement": 0.0814,
+        "before_family": "Verdana"
+      },
+      {
+        "y": 608,
+        "end": 654,
+        "style": "latinbold Garamond 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.1302,
+        "before_family": "Garamond"
+      },
+      {
+        "y": 654,
+        "end": 701,
+        "style": "latinbold Candara 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.3379,
+        "before_replacement": 0.1808,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 701,
+        "end": 748,
+        "style": "latinbold Aptos 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.3557,
+        "before_replacement": 0.1462,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 748,
+        "end": 795,
+        "style": "latinbold Palatino Linotype 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.3571,
+        "before_replacement": 0.0565,
+        "before_family": "Book Antiqua"
+      },
+      {
+        "y": 795,
+        "end": 842,
+        "style": "latinbold Microsoft YaHei 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.3557,
+        "before_replacement": 0.1462,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 842,
+        "end": 888,
+        "style": "latinbold Microsoft YaHei UI 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.3557,
+        "before_replacement": 0.1462,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 888,
+        "end": 935,
+        "style": "latinbold Arial Narrow 17.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.3,
+        "before_replacement": 0.1264,
+        "before_family": "Arial"
+      }
+    ]
+  },
+  {
+    "stem": "latinbold-1.25",
+    "kind": "latinbold",
+    "zoom": 1.25,
+    "rows": [
+      {
+        "y": 0,
+        "end": 55,
+        "style": "latinbold Arial 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9552,
+        "before_replacement": 0.3037,
+        "before_family": "Arial"
+      },
+      {
+        "y": 55,
+        "end": 110,
+        "style": "latinbold Calibri 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9404,
+        "before_replacement": 0.2655,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 110,
+        "end": 165,
+        "style": "latinbold Cambria 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.327,
+        "before_replacement": 0.1948,
+        "before_family": "Sitka Text"
+      },
+      {
+        "y": 165,
+        "end": 220,
+        "style": "latinbold Bahnschrift 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.3803,
+        "before_replacement": 0.3177,
+        "before_family": "Bahnschrift"
+      },
+      {
+        "y": 220,
+        "end": 275,
+        "style": "latinbold Times New Roman 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9496,
+        "before_replacement": 0.173,
+        "before_family": "Times New Roman"
+      },
+      {
+        "y": 275,
+        "end": 330,
+        "style": "latinbold Consolas 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.7104,
+        "before_family": "Consolas"
+      },
+      {
+        "y": 330,
+        "end": 385,
+        "style": "latinbold Segoe UI 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.4136,
+        "before_replacement": 0.2245,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 385,
+        "end": 440,
+        "style": "latinbold Segoe UI Variable Text 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.3931,
+        "before_replacement": 0.2255,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 440,
+        "end": 495,
+        "style": "latinbold Tahoma 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.9546,
+        "before_replacement": 0.6319,
+        "before_family": "Tahoma"
+      },
+      {
+        "y": 495,
+        "end": 550,
+        "style": "latinbold Trebuchet MS 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.367,
+        "before_replacement": 0.2075,
+        "before_family": "Trebuchet MS"
+      },
+      {
+        "y": 550,
+        "end": 605,
+        "style": "latinbold Verdana 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 1.0,
+        "before_replacement": 0.7794,
+        "before_family": "Verdana"
+      },
+      {
+        "y": 605,
+        "end": 660,
+        "style": "latinbold Georgia 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.3766,
+        "before_replacement": 0.0989,
+        "before_family": "Sitka Subheading"
+      },
+      {
+        "y": 660,
+        "end": 715,
+        "style": "latinbold Courier New 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.3221,
+        "before_replacement": 0.1183,
+        "before_family": "Verdana"
+      },
+      {
+        "y": 715,
+        "end": 770,
+        "style": "latinbold Garamond 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.3749,
+        "before_replacement": 0.122,
+        "before_family": "Yu Mincho"
+      },
+      {
+        "y": 770,
+        "end": 825,
+        "style": "latinbold Candara 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.3202,
+        "before_replacement": 0.2558,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 825,
+        "end": 880,
+        "style": "latinbold Aptos 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.4005,
+        "before_replacement": 0.247,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 880,
+        "end": 935,
+        "style": "latinbold Palatino Linotype 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.3469,
+        "before_replacement": 0.0643,
+        "before_family": "Book Antiqua"
+      },
+      {
+        "y": 935,
+        "end": 990,
+        "style": "latinbold Microsoft YaHei 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.4005,
+        "before_replacement": 0.247,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 990,
+        "end": 1045,
+        "style": "latinbold Microsoft YaHei UI 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.4005,
+        "before_replacement": 0.247,
+        "before_family": "Calibri"
+      },
+      {
+        "y": 1045,
+        "end": 1100,
+        "style": "latinbold Arial Narrow 20.0 700",
+        "source": "Monthly budget forecast and staffing",
+        "replacement": "Watching the seagulls cross the bay",
+        "before_proof": 0.4529,
+        "before_replacement": 0.2077,
+        "before_family": "Bahnschrift"
+      }
+    ]
+  },
+  {
+    "stem": "bold-1",
+    "kind": "bold",
+    "zoom": 1,
+    "rows": [
+      {
+        "y": 0,
+        "end": 44,
+        "style": "bold Microsoft YaHei 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 44,
+        "end": 88,
+        "style": "bold SimSun 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 88,
+        "end": 132,
+        "style": "bold SimHei 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.2162,
+        "before_replacement": 0.2013,
+        "before_family": "SimHei"
+      },
+      {
+        "y": 132,
+        "end": 176,
+        "style": "bold FangSong 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.0437,
+        "before_replacement": 0.0312,
+        "before_family": "FangSong"
+      },
+      {
+        "y": 176,
+        "end": 220,
+        "style": "bold KaiTi 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.07,
+        "before_replacement": 0.0452,
+        "before_family": "KaiTi"
+      },
+      {
+        "y": 220,
+        "end": 264,
+        "style": "bold DengXian 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 264,
+        "end": 308,
+        "style": "bold STFangsong 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.0497,
+        "before_replacement": 0.0249,
+        "before_family": "STFangsong"
+      },
+      {
+        "y": 308,
+        "end": 352,
+        "style": "bold STSong 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.0757,
+        "before_replacement": 0.0498,
+        "before_family": "STSong"
+      },
+      {
+        "y": 352,
+        "end": 396,
+        "style": "bold STKaiti 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.0746,
+        "before_replacement": 0.0563,
+        "before_family": "STKaiti"
+      },
+      {
+        "y": 396,
+        "end": 440,
+        "style": "bold STXihei 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1439,
+        "before_replacement": 0.1305,
+        "before_family": "STXihei"
+      },
+      {
+        "y": 440,
+        "end": 484,
+        "style": "bold STZhongsong 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1575,
+        "before_replacement": 0.1181,
+        "before_family": "STZhongsong"
+      },
+      {
+        "y": 484,
+        "end": 528,
+        "style": "bold STXinwei 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1496,
+        "before_replacement": 0.1492,
+        "before_family": "STXinwei"
+      },
+      {
+        "y": 528,
+        "end": 572,
+        "style": "bold STXingkai 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.2313,
+        "before_replacement": 0.2042,
+        "before_family": "STXingkai"
+      },
+      {
+        "y": 572,
+        "end": 616,
+        "style": "bold STHupo 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.5705,
+        "before_replacement": 0.5735,
+        "before_family": "STHupo"
+      },
+      {
+        "y": 616,
+        "end": 660,
+        "style": "bold LiSu 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.2168,
+        "before_replacement": 0.2086,
+        "before_family": "LiSu"
+      },
+      {
+        "y": 660,
+        "end": 704,
+        "style": "bold YouYuan 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1319,
+        "before_replacement": 0.1503,
+        "before_family": "YouYuan"
+      },
+      {
+        "y": 704,
+        "end": 748,
+        "style": "bold FZYaoTi 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1412,
+        "before_replacement": 0.1117,
+        "before_family": "FZYaoTi"
+      },
+      {
+        "y": 748,
+        "end": 792,
+        "style": "bold FZShuTi 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1305,
+        "before_replacement": 0.103,
+        "before_family": "FZShuTi"
+      },
+      {
+        "y": 792,
+        "end": 836,
+        "style": "bold MiSans 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.2322,
+        "before_replacement": 0.2271,
+        "before_family": "MiSans"
+      },
+      {
+        "y": 836,
+        "end": 880,
+        "style": "bold Microsoft JhengHei 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft JhengHei"
+      },
+      {
+        "y": 880,
+        "end": 924,
+        "style": "bold Microsoft YaHei UI 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 924,
+        "end": 968,
+        "style": "bold MingLiU 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 968,
+        "end": 1012,
+        "style": "bold STLiti 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.27,
+        "before_replacement": 0.2128,
+        "before_family": "STLiti"
+      },
+      {
+        "y": 1012,
+        "end": 1056,
+        "style": "bold STCaiyun 16 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.0689,
+        "before_replacement": 0.0672,
+        "before_family": "STCaiyun"
+      }
+    ]
+  },
+  {
+    "stem": "bold-1.0625",
+    "kind": "bold",
+    "zoom": 1.0625,
+    "rows": [
+      {
+        "y": 0,
+        "end": 47,
+        "style": "bold Microsoft YaHei 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 47,
+        "end": 94,
+        "style": "bold SimSun 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 94,
+        "end": 140,
+        "style": "bold SimHei 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.2322,
+        "before_replacement": 0.2379,
+        "before_family": "SimHei"
+      },
+      {
+        "y": 140,
+        "end": 187,
+        "style": "bold FangSong 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.0494,
+        "before_replacement": 0.0414,
+        "before_family": "FangSong"
+      },
+      {
+        "y": 187,
+        "end": 234,
+        "style": "bold KaiTi 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.0913,
+        "before_replacement": 0.0718,
+        "before_family": "KaiTi"
+      },
+      {
+        "y": 234,
+        "end": 280,
+        "style": "bold DengXian 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 280,
+        "end": 327,
+        "style": "bold STFangsong 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.0445,
+        "before_replacement": 0.0255,
+        "before_family": "FangSong"
+      },
+      {
+        "y": 327,
+        "end": 374,
+        "style": "bold STSong 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.0652,
+        "before_replacement": 0.0462,
+        "before_family": "STSong"
+      },
+      {
+        "y": 374,
+        "end": 421,
+        "style": "bold STKaiti 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.0667,
+        "before_replacement": 0.0584,
+        "before_family": "STKaiti"
+      },
+      {
+        "y": 421,
+        "end": 468,
+        "style": "bold STXihei 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1064,
+        "before_replacement": 0.1211,
+        "before_family": "SimHei"
+      },
+      {
+        "y": 468,
+        "end": 514,
+        "style": "bold STZhongsong 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1419,
+        "before_replacement": 0.1228,
+        "before_family": "STZhongsong"
+      },
+      {
+        "y": 514,
+        "end": 561,
+        "style": "bold STXinwei 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1888,
+        "before_replacement": 0.1595,
+        "before_family": "STXinwei"
+      },
+      {
+        "y": 561,
+        "end": 608,
+        "style": "bold STXingkai 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.237,
+        "before_replacement": 0.2135,
+        "before_family": "STXingkai"
+      },
+      {
+        "y": 608,
+        "end": 654,
+        "style": "bold STHupo 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.5655,
+        "before_replacement": 0.5687,
+        "before_family": "STHupo"
+      },
+      {
+        "y": 654,
+        "end": 701,
+        "style": "bold LiSu 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.2311,
+        "before_replacement": 0.2136,
+        "before_family": "LiSu"
+      },
+      {
+        "y": 701,
+        "end": 748,
+        "style": "bold YouYuan 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1568,
+        "before_replacement": 0.177,
+        "before_family": "YouYuan"
+      },
+      {
+        "y": 748,
+        "end": 795,
+        "style": "bold FZYaoTi 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1619,
+        "before_replacement": 0.1572,
+        "before_family": "FZYaoTi"
+      },
+      {
+        "y": 795,
+        "end": 842,
+        "style": "bold FZShuTi 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1467,
+        "before_replacement": 0.1448,
+        "before_family": "FZShuTi"
+      },
+      {
+        "y": 842,
+        "end": 888,
+        "style": "bold MiSans 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.2453,
+        "before_replacement": 0.2415,
+        "before_family": "MiSans"
+      },
+      {
+        "y": 888,
+        "end": 935,
+        "style": "bold Microsoft JhengHei 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1736,
+        "before_replacement": 0.0979,
+        "before_family": "MiSans"
+      },
+      {
+        "y": 935,
+        "end": 982,
+        "style": "bold Microsoft YaHei UI 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 982,
+        "end": 1028,
+        "style": "bold MingLiU 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 1028,
+        "end": 1075,
+        "style": "bold STLiti 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.275,
+        "before_replacement": 0.239,
+        "before_family": "STLiti"
+      },
+      {
+        "y": 1075,
+        "end": 1122,
+        "style": "bold STCaiyun 17.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.0928,
+        "before_replacement": 0.0943,
+        "before_family": "STCaiyun"
+      }
+    ]
+  },
+  {
+    "stem": "bold-1.25",
+    "kind": "bold",
+    "zoom": 1.25,
+    "rows": [
+      {
+        "y": 0,
+        "end": 55,
+        "style": "bold Microsoft YaHei 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 55,
+        "end": 110,
+        "style": "bold SimSun 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 110,
+        "end": 165,
+        "style": "bold SimHei 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.2834,
+        "before_replacement": 0.2877,
+        "before_family": "SimHei"
+      },
+      {
+        "y": 165,
+        "end": 220,
+        "style": "bold FangSong 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.0921,
+        "before_replacement": 0.08,
+        "before_family": "FangSong"
+      },
+      {
+        "y": 220,
+        "end": 275,
+        "style": "bold KaiTi 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1433,
+        "before_replacement": 0.1332,
+        "before_family": "KaiTi"
+      },
+      {
+        "y": 275,
+        "end": 330,
+        "style": "bold DengXian 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 330,
+        "end": 385,
+        "style": "bold STFangsong 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.0791,
+        "before_replacement": 0.0694,
+        "before_family": "STFangsong"
+      },
+      {
+        "y": 385,
+        "end": 440,
+        "style": "bold STSong 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1196,
+        "before_replacement": 0.1092,
+        "before_family": "STSong"
+      },
+      {
+        "y": 440,
+        "end": 495,
+        "style": "bold STKaiti 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1269,
+        "before_replacement": 0.1236,
+        "before_family": "STKaiti"
+      },
+      {
+        "y": 495,
+        "end": 550,
+        "style": "bold STXihei 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.2049,
+        "before_replacement": 0.1936,
+        "before_family": "STXihei"
+      },
+      {
+        "y": 550,
+        "end": 605,
+        "style": "bold STZhongsong 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.2275,
+        "before_replacement": 0.2192,
+        "before_family": "STZhongsong"
+      },
+      {
+        "y": 605,
+        "end": 660,
+        "style": "bold STXinwei 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.2338,
+        "before_replacement": 0.2192,
+        "before_family": "STXinwei"
+      },
+      {
+        "y": 660,
+        "end": 715,
+        "style": "bold STXingkai 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.3117,
+        "before_replacement": 0.2939,
+        "before_family": "STXingkai"
+      },
+      {
+        "y": 715,
+        "end": 770,
+        "style": "bold STHupo 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.6186,
+        "before_replacement": 0.6142,
+        "before_family": "STHupo"
+      },
+      {
+        "y": 770,
+        "end": 825,
+        "style": "bold LiSu 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.2969,
+        "before_replacement": 0.2999,
+        "before_family": "LiSu"
+      },
+      {
+        "y": 825,
+        "end": 880,
+        "style": "bold YouYuan 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1875,
+        "before_replacement": 0.1628,
+        "before_family": "YouYuan"
+      },
+      {
+        "y": 880,
+        "end": 935,
+        "style": "bold FZYaoTi 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.2243,
+        "before_replacement": 0.2203,
+        "before_family": "FZYaoTi"
+      },
+      {
+        "y": 935,
+        "end": 990,
+        "style": "bold FZShuTi 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.2021,
+        "before_replacement": 0.1995,
+        "before_family": "FZShuTi"
+      },
+      {
+        "y": 990,
+        "end": 1045,
+        "style": "bold MiSans 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.2899,
+        "before_replacement": 0.3029,
+        "before_family": "MiSans"
+      },
+      {
+        "y": 1045,
+        "end": 1100,
+        "style": "bold Microsoft JhengHei 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft JhengHei"
+      },
+      {
+        "y": 1100,
+        "end": 1155,
+        "style": "bold Microsoft YaHei UI 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 1155,
+        "end": 1210,
+        "style": "bold MingLiU 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 1210,
+        "end": 1265,
+        "style": "bold STLiti 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.321,
+        "before_replacement": 0.2968,
+        "before_family": "STLiti"
+      },
+      {
+        "y": 1265,
+        "end": 1320,
+        "style": "bold STCaiyun 20.0 700",
+        "source": "明天安排部门内部交流会，请及时参加。",
+        "replacement": "子夜河灯照着对岸城墙，窗台落满桂花。",
+        "before_proof": 0.1141,
+        "before_replacement": 0.1249,
+        "before_family": "STCaiyun"
+      }
+    ]
+  },
+  {
+    "stem": "mixed-1",
+    "kind": "mixed",
+    "zoom": 1,
+    "rows": [
+      {
+        "y": 0,
+        "end": 44,
+        "style": "mixed Microsoft YaHei 15 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.2901,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 44,
+        "end": 88,
+        "style": "mixed SimSun 15 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.7102,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 88,
+        "end": 132,
+        "style": "mixed SimHei 15 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "SimHei"
+      },
+      {
+        "y": 132,
+        "end": 176,
+        "style": "mixed FangSong 15 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 1.0,
+        "before_family": "FangSong"
+      },
+      {
+        "y": 176,
+        "end": 220,
+        "style": "mixed DengXian 15 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.9145,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 220,
+        "end": 264,
+        "style": "mixed MiSans 15 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.4273,
+        "before_family": "MiSans"
+      },
+      {
+        "y": 264,
+        "end": 308,
+        "style": "mixed Segoe UI 15 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 0.7605,
+        "before_replacement": 0.2648,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 308,
+        "end": 352,
+        "style": "mixed Calibri 15 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 0.644,
+        "before_replacement": 0.079,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 352,
+        "end": 396,
+        "style": "mixed Arial 15 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 0.7696,
+        "before_replacement": 0.2065,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 396,
+        "end": 440,
+        "style": "mixed system-ui 15 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.2901,
+        "before_family": "Microsoft YaHei"
+      }
+    ]
+  },
+  {
+    "stem": "mixed-1.0625",
+    "kind": "mixed",
+    "zoom": 1.0625,
+    "rows": [
+      {
+        "y": 0,
+        "end": 47,
+        "style": "mixed Microsoft YaHei 15.9375 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.6258,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 47,
+        "end": 94,
+        "style": "mixed SimSun 15.9375 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.553,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 94,
+        "end": 140,
+        "style": "mixed SimHei 15.9375 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.5906,
+        "before_family": "SimHei"
+      },
+      {
+        "y": 140,
+        "end": 187,
+        "style": "mixed FangSong 15.9375 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.577,
+        "before_family": "FangSong"
+      },
+      {
+        "y": 187,
+        "end": 234,
+        "style": "mixed DengXian 15.9375 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.8314,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 234,
+        "end": 280,
+        "style": "mixed MiSans 15.9375 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 0.6059,
+        "before_replacement": 0.2512,
+        "before_family": "MiSans"
+      },
+      {
+        "y": 280,
+        "end": 327,
+        "style": "mixed Segoe UI 15.9375 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 0.6847,
+        "before_replacement": 0.1378,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 327,
+        "end": 374,
+        "style": "mixed Calibri 15.9375 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 0.6367,
+        "before_replacement": 0.0645,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 374,
+        "end": 421,
+        "style": "mixed Arial 15.9375 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 0.7242,
+        "before_replacement": 0.1667,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 421,
+        "end": 468,
+        "style": "mixed system-ui 15.9375 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.6268,
+        "before_family": "Microsoft YaHei UI"
+      }
+    ]
+  },
+  {
+    "stem": "mixed-1.25",
+    "kind": "mixed",
+    "zoom": 1.25,
+    "rows": [
+      {
+        "y": 0,
+        "end": 55,
+        "style": "mixed Microsoft YaHei 18.75 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.379,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 55,
+        "end": 110,
+        "style": "mixed SimSun 18.75 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.127,
+        "before_family": "SimSun"
+      },
+      {
+        "y": 110,
+        "end": 165,
+        "style": "mixed SimHei 18.75 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.4713,
+        "before_family": "SimHei"
+      },
+      {
+        "y": 165,
+        "end": 220,
+        "style": "mixed FangSong 18.75 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.3839,
+        "before_family": "FangSong"
+      },
+      {
+        "y": 220,
+        "end": 275,
+        "style": "mixed DengXian 18.75 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.3627,
+        "before_family": "DengXian"
+      },
+      {
+        "y": 275,
+        "end": 330,
+        "style": "mixed MiSans 18.75 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.403,
+        "before_family": "MiSans"
+      },
+      {
+        "y": 330,
+        "end": 385,
+        "style": "mixed Segoe UI 18.75 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 0.6956,
+        "before_replacement": 0.2426,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 385,
+        "end": 440,
+        "style": "mixed Calibri 18.75 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 0.6284,
+        "before_replacement": 0.0688,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 440,
+        "end": 495,
+        "style": "mixed Arial 18.75 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 0.6556,
+        "before_replacement": 0.1311,
+        "before_family": "Microsoft YaHei"
+      },
+      {
+        "y": 495,
+        "end": 550,
+        "style": "mixed system-ui 18.75 400",
+        "source": "03. 今日活动计划 2026",
+        "replacement": "02. 现场花絮照片 2025",
+        "before_proof": 1.0,
+        "before_replacement": 0.3797,
+        "before_family": "Microsoft YaHei UI"
+      }
+    ]
+  }
+]

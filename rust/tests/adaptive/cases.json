@@ -1,0 +1,908 @@
+[
+  {
+    "id": "desk-100",
+    "scale": 1,
+    "paper": "#ffffff",
+    "rows": [
+      {
+        "source": "产品手册 Release notes",
+        "role": "title",
+        "font": "Microsoft YaHei",
+        "size": 22,
+        "weight": 700,
+        "ink": "#263344",
+        "top": 16,
+        "icon": null,
+        "target": "第一章 渡口"
+      },
+      {
+        "source": "我们会在周三举行本月例会，请提前准备相关资料。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 56,
+        "icon": null,
+        "target": "渡船离岸，雨还在下。"
+      },
+      {
+        "source": "Please update your status before Friday afternoon.",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 96,
+        "icon": null,
+        "target": "他把旧伞靠在船舷，转身去看远山。"
+      },
+      {
+        "source": "本次 Project 计划已提交，安排见会议记录。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 136,
+        "icon": null,
+        "target": "河对岸有人点亮了灯。"
+      },
+      {
+        "source": "导入 CSV 文件后，可通过 API 检查更新。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 176,
+        "icon": null,
+        "target": "他说：“再等一会儿。”"
+      },
+      {
+        "source": "各团队请在今天下午三点之前更新共享文档。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 216,
+        "icon": null,
+        "target": "她回头，笑了笑。"
+      },
+      {
+        "source": "Version 3.2 已发布，支持 Windows。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 256,
+        "icon": null,
+        "target": "檐下挂着几串风铃。"
+      },
+      {
+        "source": "提交记录显示所有 PDF 文件已归档。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 296,
+        "icon": [
+          96,
+          309,
+          16,
+          16
+        ],
+        "target": "隔着水面传来一阵笑声。"
+      },
+      {
+        "source": "打印时间 08:30，详情请查看底部附录。",
+        "role": "note",
+        "font": "Microsoft YaHei",
+        "size": 13,
+        "weight": 400,
+        "ink": "#586979",
+        "top": 336,
+        "icon": null,
+        "target": "那是很久以前的事了。"
+      }
+    ]
+  },
+  {
+    "id": "desk-125",
+    "scale": 1.25,
+    "paper": "#ffffff",
+    "rows": [
+      {
+        "source": "产品手册 Release notes",
+        "role": "title",
+        "font": "Microsoft YaHei",
+        "size": 22,
+        "weight": 700,
+        "ink": "#263344",
+        "top": 16,
+        "icon": null,
+        "target": "第一章 渡口"
+      },
+      {
+        "source": "我们会在周三举行本月例会，请提前准备相关资料。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 56,
+        "icon": null,
+        "target": "渡船离岸，雨还在下。"
+      },
+      {
+        "source": "Please update your status before Friday afternoon.",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 96,
+        "icon": null,
+        "target": "他把旧伞靠在船舷，转身去看远山。"
+      },
+      {
+        "source": "本次 Project 计划已提交，安排见会议记录。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 136,
+        "icon": null,
+        "target": "河对岸有人点亮了灯。"
+      },
+      {
+        "source": "导入 CSV 文件后，可通过 API 检查更新。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 176,
+        "icon": null,
+        "target": "他说：“再等一会儿。”"
+      },
+      {
+        "source": "各团队请在今天下午三点之前更新共享文档。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 216,
+        "icon": null,
+        "target": "她回头，笑了笑。"
+      },
+      {
+        "source": "Version 3.2 已发布，支持 Windows。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 256,
+        "icon": null,
+        "target": "檐下挂着几串风铃。"
+      },
+      {
+        "source": "提交记录显示所有 PDF 文件已归档。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 296,
+        "icon": [
+          96,
+          309,
+          16,
+          16
+        ],
+        "target": "隔着水面传来一阵笑声。"
+      },
+      {
+        "source": "打印时间 08:30，详情请查看底部附录。",
+        "role": "note",
+        "font": "Microsoft YaHei",
+        "size": 13,
+        "weight": 400,
+        "ink": "#586979",
+        "top": 336,
+        "icon": null,
+        "target": "那是很久以前的事了。"
+      }
+    ]
+  },
+  {
+    "id": "latin-100",
+    "scale": 1,
+    "paper": "#ffffff",
+    "rows": [
+      {
+        "source": "Document history",
+        "role": "title",
+        "font": "Microsoft YaHei",
+        "size": 22,
+        "weight": 700,
+        "ink": "#263344",
+        "top": 16,
+        "icon": null,
+        "target": "白云深处"
+      },
+      {
+        "source": "Please confirm the next meeting time.",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 56,
+        "icon": null,
+        "target": "他看着《山海经》，没有说话。"
+      },
+      {
+        "source": "Local document index and cache cleanup",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 96,
+        "icon": null,
+        "target": "“你去哪里？”她问。"
+      },
+      {
+        "source": "Read all notes before sending a reply.",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 136,
+        "icon": null,
+        "target": "远处的钟声——又响了一次。"
+      },
+      {
+        "source": "Account permissions and access history",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 176,
+        "icon": null,
+        "target": "他写道：「今天（周三）到达。」"
+      },
+      {
+        "source": "All documents are available offline.",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 216,
+        "icon": null,
+        "target": "她轻声说：“走吧……”"
+      },
+      {
+        "source": "Last updated yesterday at noon.",
+        "role": "note",
+        "font": "Microsoft YaHei",
+        "size": 13,
+        "weight": 400,
+        "ink": "#586979",
+        "top": 256,
+        "icon": null,
+        "target": "南方依然温暖。"
+      }
+    ]
+  },
+  {
+    "id": "latin-125",
+    "scale": 1.25,
+    "paper": "#ffffff",
+    "rows": [
+      {
+        "source": "Document history",
+        "role": "title",
+        "font": "Microsoft YaHei",
+        "size": 22,
+        "weight": 700,
+        "ink": "#263344",
+        "top": 16,
+        "icon": null,
+        "target": "白云深处"
+      },
+      {
+        "source": "Please confirm the next meeting time.",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 56,
+        "icon": null,
+        "target": "他看着《山海经》，没有说话。"
+      },
+      {
+        "source": "Local document index and cache cleanup",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 96,
+        "icon": null,
+        "target": "“你去哪里？”她问。"
+      },
+      {
+        "source": "Read all notes before sending a reply.",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 136,
+        "icon": null,
+        "target": "远处的钟声——又响了一次。"
+      },
+      {
+        "source": "Account permissions and access history",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 176,
+        "icon": null,
+        "target": "他写道：「今天（周三）到达。」"
+      },
+      {
+        "source": "All documents are available offline.",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 216,
+        "icon": null,
+        "target": "她轻声说：“走吧……”"
+      },
+      {
+        "source": "Last updated yesterday at noon.",
+        "role": "note",
+        "font": "Microsoft YaHei",
+        "size": 13,
+        "weight": 400,
+        "ink": "#586979",
+        "top": 256,
+        "icon": null,
+        "target": "南方依然温暖。"
+      }
+    ]
+  },
+  {
+    "id": "dividers-100",
+    "scale": 1,
+    "paper": "#ffffff",
+    "rows": [
+      {
+        "source": "用户 ｜ 状态以及后续工作安排",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 16,
+        "icon": null,
+        "target": "风吹 ｜ 落叶飘向远方",
+        "delimiter": "｜",
+        "book": "风吹落叶飘向远方",
+        "symbol": {
+          "prefix": 32,
+          "x": 60.734375,
+          "y": 25,
+          "width": 16,
+          "height": 21
+        }
+      },
+      {
+        "source": "A / B 两种方案均在评审阶段",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 56,
+        "icon": null,
+        "target": "山 / 河交汇处",
+        "delimiter": "/",
+        "book": "山河交汇处",
+        "symbol": {
+          "prefix": 11.265625,
+          "x": 39.984375,
+          "y": 65,
+          "width": 6.84375,
+          "height": 21
+        }
+      },
+      {
+        "source": "项目 · 内容已经更新至最新版本",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 96,
+        "icon": null,
+        "target": "春天 · 是她最爱的季节",
+        "delimiter": "·",
+        "book": "春天是她最爱的季节",
+        "symbol": {
+          "prefix": 32,
+          "x": 60.734375,
+          "y": 105,
+          "width": 3.859375,
+          "height": 21
+        }
+      },
+      {
+        "source": "正文 → 链接已同步到共享资料",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 136,
+        "icon": null,
+        "target": "长路 → 没有尽头",
+        "delimiter": "→",
+        "book": "长路没有尽头",
+        "symbol": {
+          "prefix": 32,
+          "x": 60.734375,
+          "y": 145,
+          "width": 16,
+          "height": 21
+        }
+      },
+      {
+        "source": "日期 2026 / 12 / 28 为截止时间",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 176,
+        "icon": null,
+        "target": "水和星光一同流淌。",
+        "delimiter": null,
+        "book": "水和星光一同流淌。"
+      },
+      {
+        "source": "平均耗时 3.14 秒，结果正常。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 216,
+        "icon": null,
+        "target": "渡口已经空了。",
+        "delimiter": null,
+        "book": "渡口已经空了。"
+      },
+      {
+        "source": "连接词 and / or 的含义不同。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 256,
+        "icon": null,
+        "target": "微风吹过树梢。",
+        "delimiter": null,
+        "book": "微风吹过树梢。"
+      },
+      {
+        "source": "姓名爱丽丝·布朗已经登记。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 296,
+        "icon": null,
+        "target": "他把书放在窗前。",
+        "delimiter": null,
+        "book": "他把书放在窗前。"
+      },
+      {
+        "source": "通知，提醒：次日请准时到场。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 336,
+        "icon": null,
+        "target": "又一个安静的夜晚。",
+        "delimiter": null,
+        "book": "又一个安静的夜晚。"
+      }
+    ]
+  },
+  {
+    "id": "dividers-125",
+    "scale": 1.25,
+    "paper": "#ffffff",
+    "rows": [
+      {
+        "source": "用户 ｜ 状态以及后续工作安排",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 16,
+        "icon": null,
+        "target": "风吹 ｜ 落叶飘向远方",
+        "delimiter": "｜",
+        "book": "风吹落叶飘向远方",
+        "symbol": {
+          "prefix": 32,
+          "x": 60.734375,
+          "y": 25,
+          "width": 16,
+          "height": 21
+        }
+      },
+      {
+        "source": "A / B 两种方案均在评审阶段",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 56,
+        "icon": null,
+        "target": "山 / 河交汇处",
+        "delimiter": "/",
+        "book": "山河交汇处",
+        "symbol": {
+          "prefix": 11.265625,
+          "x": 39.984375,
+          "y": 65,
+          "width": 6.84375,
+          "height": 21
+        }
+      },
+      {
+        "source": "项目 · 内容已经更新至最新版本",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 96,
+        "icon": null,
+        "target": "春天 · 是她最爱的季节",
+        "delimiter": "·",
+        "book": "春天是她最爱的季节",
+        "symbol": {
+          "prefix": 32,
+          "x": 60.734375,
+          "y": 105,
+          "width": 3.859375,
+          "height": 21
+        }
+      },
+      {
+        "source": "正文 → 链接已同步到共享资料",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 136,
+        "icon": null,
+        "target": "长路 → 没有尽头",
+        "delimiter": "→",
+        "book": "长路没有尽头",
+        "symbol": {
+          "prefix": 32,
+          "x": 60.734375,
+          "y": 145,
+          "width": 16,
+          "height": 21
+        }
+      },
+      {
+        "source": "日期 2026 / 12 / 28 为截止时间",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 176,
+        "icon": null,
+        "target": "水和星光一同流淌。",
+        "delimiter": null,
+        "book": "水和星光一同流淌。"
+      },
+      {
+        "source": "平均耗时 3.14 秒，结果正常。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 216,
+        "icon": null,
+        "target": "渡口已经空了。",
+        "delimiter": null,
+        "book": "渡口已经空了。"
+      },
+      {
+        "source": "连接词 and / or 的含义不同。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 256,
+        "icon": null,
+        "target": "微风吹过树梢。",
+        "delimiter": null,
+        "book": "微风吹过树梢。"
+      },
+      {
+        "source": "姓名爱丽丝·布朗已经登记。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 296,
+        "icon": null,
+        "target": "他把书放在窗前。",
+        "delimiter": null,
+        "book": "他把书放在窗前。"
+      },
+      {
+        "source": "通知，提醒：次日请准时到场。",
+        "role": "body",
+        "font": "Microsoft YaHei",
+        "size": 16,
+        "weight": 400,
+        "ink": "#263344",
+        "top": 336,
+        "icon": null,
+        "target": "又一个安静的夜晚。",
+        "delimiter": null,
+        "book": "又一个安静的夜晚。"
+      }
+    ]
+  },
+  {
+    "id": "night-100",
+    "scale": 1,
+    "paper": "#25313c",
+    "rows": [
+      {
+        "source": "进度安排 Overview",
+        "role": "title",
+        "font": "Microsoft YaHei UI",
+        "size": 22,
+        "weight": 700,
+        "ink": "#dae5e9",
+        "top": 16,
+        "icon": null,
+        "target": "第二章 落日"
+      },
+      {
+        "source": "数据已同步至项目管理平台，更新后即可查看。",
+        "role": "body",
+        "font": "Microsoft YaHei UI",
+        "size": 17,
+        "weight": 400,
+        "ink": "#dae5e9",
+        "top": 56,
+        "icon": null,
+        "target": "青灰色的天空下，有人在唱歌。"
+      },
+      {
+        "source": "打开 Settings 页面，选择 Auto 模式。",
+        "role": "body",
+        "font": "Microsoft YaHei UI",
+        "size": 17,
+        "weight": 400,
+        "ink": "#dae5e9",
+        "top": 96,
+        "icon": null,
+        "target": "石阶还湿着，月光落在水上。"
+      },
+      {
+        "source": "Current task list and delivery schedule",
+        "role": "body",
+        "font": "Microsoft YaHei UI",
+        "size": 17,
+        "weight": 400,
+        "ink": "#dae5e9",
+        "top": 136,
+        "icon": null,
+        "target": "他把手里的信折了起来。"
+      },
+      {
+        "source": "操作步骤中 OK 表示配置已经生效。",
+        "role": "body",
+        "font": "Microsoft YaHei UI",
+        "size": 17,
+        "weight": 400,
+        "ink": "#dae5e9",
+        "top": 176,
+        "icon": null,
+        "target": "“别急，”她说，“还早。”"
+      },
+      {
+        "source": "如需调整权限，请先联系所在部门负责人。",
+        "role": "body",
+        "font": "Microsoft YaHei UI",
+        "size": 17,
+        "weight": 400,
+        "ink": "#dae5e9",
+        "top": 216,
+        "icon": null,
+        "target": "那条路绕过黑色的山。"
+      },
+      {
+        "source": "Review 已完成，Build 42 等待确认。",
+        "role": "body",
+        "font": "Microsoft YaHei UI",
+        "size": 17,
+        "weight": 400,
+        "ink": "#dae5e9",
+        "top": 256,
+        "icon": null,
+        "target": "远处的木桥吱呀一声。"
+      },
+      {
+        "source": "模板编号 AB 与项目代号 RX 已更新。",
+        "role": "body",
+        "font": "Microsoft YaHei UI",
+        "size": 17,
+        "weight": 400,
+        "ink": "#dae5e9",
+        "top": 296,
+        "icon": null,
+        "target": "她等了三天……也许更久。"
+      },
+      {
+        "source": "更多信息可查看 README 中的说明。",
+        "role": "note",
+        "font": "Microsoft YaHei UI",
+        "size": 13,
+        "weight": 400,
+        "ink": "#afbfcc",
+        "top": 336,
+        "icon": null,
+        "target": "潮水漫过旧日的脚印。"
+      }
+    ]
+  },
+  {
+    "id": "night-125",
+    "scale": 1.25,
+    "paper": "#25313c",
+    "rows": [
+      {
+        "source": "进度安排 Overview",
+        "role": "title",
+        "font": "Microsoft YaHei UI",
+        "size": 22,
+        "weight": 700,
+        "ink": "#dae5e9",
+        "top": 16,
+        "icon": null,
+        "target": "第二章 落日"
+      },
+      {
+        "source": "数据已同步至项目管理平台，更新后即可查看。",
+        "role": "body",
+        "font": "Microsoft YaHei UI",
+        "size": 17,
+        "weight": 400,
+        "ink": "#dae5e9",
+        "top": 56,
+        "icon": null,
+        "target": "青灰色的天空下，有人在唱歌。"
+      },
+      {
+        "source": "打开 Settings 页面，选择 Auto 模式。",
+        "role": "body",
+        "font": "Microsoft YaHei UI",
+        "size": 17,
+        "weight": 400,
+        "ink": "#dae5e9",
+        "top": 96,
+        "icon": null,
+        "target": "石阶还湿着，月光落在水上。"
+      },
+      {
+        "source": "Current task list and delivery schedule",
+        "role": "body",
+        "font": "Microsoft YaHei UI",
+        "size": 17,
+        "weight": 400,
+        "ink": "#dae5e9",
+        "top": 136,
+        "icon": null,
+        "target": "他把手里的信折了起来。"
+      },
+      {
+        "source": "操作步骤中 OK 表示配置已经生效。",
+        "role": "body",
+        "font": "Microsoft YaHei UI",
+        "size": 17,
+        "weight": 400,
+        "ink": "#dae5e9",
+        "top": 176,
+        "icon": null,
+        "target": "“别急，”她说，“还早。”"
+      },
+      {
+        "source": "如需调整权限，请先联系所在部门负责人。",
+        "role": "body",
+        "font": "Microsoft YaHei UI",
+        "size": 17,
+        "weight": 400,
+        "ink": "#dae5e9",
+        "top": 216,
+        "icon": null,
+        "target": "那条路绕过黑色的山。"
+      },
+      {
+        "source": "Review 已完成，Build 42 等待确认。",
+        "role": "body",
+        "font": "Microsoft YaHei UI",
+        "size": 17,
+        "weight": 400,
+        "ink": "#dae5e9",
+        "top": 256,
+        "icon": null,
+        "target": "远处的木桥吱呀一声。"
+      },
+      {
+        "source": "模板编号 AB 与项目代号 RX 已更新。",
+        "role": "body",
+        "font": "Microsoft YaHei UI",
+        "size": 17,
+        "weight": 400,
+        "ink": "#dae5e9",
+        "top": 296,
+        "icon": null,
+        "target": "她等了三天……也许更久。"
+      },
+      {
+        "source": "更多信息可查看 README 中的说明。",
+        "role": "note",
+        "font": "Microsoft YaHei UI",
+        "size": 13,
+        "weight": 400,
+        "ink": "#afbfcc",
+        "top": 336,
+        "icon": null,
+        "target": "潮水漫过旧日的脚印。"
+      }
+    ]
+  }
+]

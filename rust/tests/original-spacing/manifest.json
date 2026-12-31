@@ -1,0 +1,285 @@
+{
+  "browser": "159.0.4402.78",
+  "frames": [
+    {
+      "stem": "line-1",
+      "scale": 1,
+      "rows": [
+        {
+          "source": "早晨的第一班列车已经到站，乘客正在有序下车。",
+          "css_em": 16,
+          "css_spacing": 0.3,
+          "family": "Microsoft YaHei",
+          "top": 0,
+          "end": 48
+        },
+        {
+          "source": "下午四点以后，值班人员将逐一检查各个房间。",
+          "css_em": 20,
+          "css_spacing": -0.25,
+          "family": "Microsoft YaHei",
+          "top": 48,
+          "end": 96
+        },
+        {
+          "source": "第27条  需要复核的项目将在周四发往南区。",
+          "css_em": 17,
+          "css_spacing": 0.6,
+          "family": "Microsoft YaHei UI",
+          "top": 96,
+          "end": 144
+        },
+        {
+          "source": "09:35　通知：会议室临时改为三楼的多功能厅",
+          "css_em": 18,
+          "css_spacing": -0.4,
+          "family": "DengXian",
+          "top": 144,
+          "end": 192
+        },
+        {
+          "source": "小山村口，一排排白杨树在傍晚的风中轻轻摇动",
+          "css_em": 15,
+          "css_spacing": 1.25,
+          "family": "Microsoft YaHei",
+          "top": 192,
+          "end": 240
+        },
+        {
+          "source": "「春天的故事」将于2027年四月送到城市图书馆",
+          "css_em": 16,
+          "css_spacing": 0.32,
+          "family": "Microsoft YaHei",
+          "top": 240,
+          "end": 288
+        },
+        {
+          "source": "山下一片一片的稻田已经变成了金黄色。",
+          "css_em": 18,
+          "css_spacing": 0.5,
+          "family": "SimSun",
+          "top": 288,
+          "end": 336
+        },
+        {
+          "source": "高高低低的屋檐下，几只小燕子正在低声呢喃。",
+          "css_em": 19,
+          "css_spacing": -0.6,
+          "family": "Microsoft YaHei",
+          "top": 336,
+          "end": 384
+        }
+      ]
+    },
+    {
+      "stem": "line-1.0625",
+      "scale": 1.0625,
+      "rows": [
+        {
+          "source": "早晨的第一班列车已经到站，乘客正在有序下车。",
+          "css_em": 16,
+          "css_spacing": 0.3,
+          "family": "Microsoft YaHei",
+          "top": 0,
+          "end": 51
+        },
+        {
+          "source": "下午四点以后，值班人员将逐一检查各个房间。",
+          "css_em": 20,
+          "css_spacing": -0.25,
+          "family": "Microsoft YaHei",
+          "top": 51,
+          "end": 102
+        },
+        {
+          "source": "第27条  需要复核的项目将在周四发往南区。",
+          "css_em": 17,
+          "css_spacing": 0.6,
+          "family": "Microsoft YaHei UI",
+          "top": 102,
+          "end": 153
+        },
+        {
+          "source": "09:35　通知：会议室临时改为三楼的多功能厅",
+          "css_em": 18,
+          "css_spacing": -0.4,
+          "family": "DengXian",
+          "top": 153,
+          "end": 204
+        },
+        {
+          "source": "小山村口，一排排白杨树在傍晚的风中轻轻摇动",
+          "css_em": 15,
+          "css_spacing": 1.25,
+          "family": "Microsoft YaHei",
+          "top": 204,
+          "end": 255
+        },
+        {
+          "source": "「春天的故事」将于2027年四月送到城市图书馆",
+          "css_em": 16,
+          "css_spacing": 0.32,
+          "family": "Microsoft YaHei",
+          "top": 255,
+          "end": 306
+        },
+        {
+          "source": "山下一片一片的稻田已经变成了金黄色。",
+          "css_em": 18,
+          "css_spacing": 0.5,
+          "family": "SimSun",
+          "top": 306,
+          "end": 357
+        },
+        {
+          "source": "高高低低的屋檐下，几只小燕子正在低声呢喃。",
+          "css_em": 19,
+          "css_spacing": -0.6,
+          "family": "Microsoft YaHei",
+          "top": 357,
+          "end": 408
+        }
+      ]
+    },
+    {
+      "stem": "line-1.25",
+      "scale": 1.25,
+      "rows": [
+        {
+          "source": "早晨的第一班列车已经到站，乘客正在有序下车。",
+          "css_em": 16,
+          "css_spacing": 0.3,
+          "family": "Microsoft YaHei",
+          "top": 0,
+          "end": 60
+        },
+        {
+          "source": "下午四点以后，值班人员将逐一检查各个房间。",
+          "css_em": 20,
+          "css_spacing": -0.25,
+          "family": "Microsoft YaHei",
+          "top": 60,
+          "end": 120
+        },
+        {
+          "source": "第27条  需要复核的项目将在周四发往南区。",
+          "css_em": 17,
+          "css_spacing": 0.6,
+          "family": "Microsoft YaHei UI",
+          "top": 120,
+          "end": 180
+        },
+        {
+          "source": "09:35　通知：会议室临时改为三楼的多功能厅",
+          "css_em": 18,
+          "css_spacing": -0.4,
+          "family": "DengXian",
+          "top": 180,
+          "end": 240
+        },
+        {
+          "source": "小山村口，一排排白杨树在傍晚的风中轻轻摇动",
+          "css_em": 15,
+          "css_spacing": 1.25,
+          "family": "Microsoft YaHei",
+          "top": 240,
+          "end": 300
+        },
+        {
+          "source": "「春天的故事」将于2027年四月送到城市图书馆",
+          "css_em": 16,
+          "css_spacing": 0.32,
+          "family": "Microsoft YaHei",
+          "top": 300,
+          "end": 360
+        },
+        {
+          "source": "山下一片一片的稻田已经变成了金黄色。",
+          "css_em": 18,
+          "css_spacing": 0.5,
+          "family": "SimSun",
+          "top": 360,
+          "end": 420
+        },
+        {
+          "source": "高高低低的屋檐下，几只小燕子正在低声呢喃。",
+          "css_em": 19,
+          "css_spacing": -0.6,
+          "family": "Microsoft YaHei",
+          "top": 420,
+          "end": 480
+        }
+      ]
+    },
+    {
+      "stem": "line-1.5",
+      "scale": 1.5,
+      "rows": [
+        {
+          "source": "早晨的第一班列车已经到站，乘客正在有序下车。",
+          "css_em": 16,
+          "css_spacing": 0.3,
+          "family": "Microsoft YaHei",
+          "top": 0,
+          "end": 72
+        },
+        {
+          "source": "下午四点以后，值班人员将逐一检查各个房间。",
+          "css_em": 20,
+          "css_spacing": -0.25,
+          "family": "Microsoft YaHei",
+          "top": 72,
+          "end": 144
+        },
+        {
+          "source": "第27条  需要复核的项目将在周四发往南区。",
+          "css_em": 17,
+          "css_spacing": 0.6,
+          "family": "Microsoft YaHei UI",
+          "top": 144,
+          "end": 216
+        },
+        {
+          "source": "09:35　通知：会议室临时改为三楼的多功能厅",
+          "css_em": 18,
+          "css_spacing": -0.4,
+          "family": "DengXian",
+          "top": 216,
+          "end": 288
+        },
+        {
+          "source": "小山村口，一排排白杨树在傍晚的风中轻轻摇动",
+          "css_em": 15,
+          "css_spacing": 1.25,
+          "family": "Microsoft YaHei",
+          "top": 288,
+          "end": 360
+        },
+        {
+          "source": "「春天的故事」将于2027年四月送到城市图书馆",
+          "css_em": 16,
+          "css_spacing": 0.32,
+          "family": "Microsoft YaHei",
+          "top": 360,
+          "end": 432
+        },
+        {
+          "source": "山下一片一片的稻田已经变成了金黄色。",
+          "css_em": 18,
+          "css_spacing": 0.5,
+          "family": "SimSun",
+          "top": 432,
+          "end": 504
+        },
+        {
+          "source": "高高低低的屋檐下，几只小燕子正在低声呢喃。",
+          "css_em": 19,
+          "css_spacing": -0.6,
+          "family": "Microsoft YaHei",
+          "top": 504,
+          "end": 576
+        }
+      ]
+    }
+  ]
+}

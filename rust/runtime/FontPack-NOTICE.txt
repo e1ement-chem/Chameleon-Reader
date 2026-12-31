@@ -1,0 +1,866 @@
+变色龙随包字体 / Bundled fonts
+
+本软件使用 HarmonyOS Sans 和 HarmonyOS Sans SC 字体。
+版权所有 © 2021–2024 Huawei Device Co., Ltd.，遵循 HarmonyOS Sans Fonts License Agreement。
+本软件使用 MiSans 字体，随软件分发小米原始文件，协议见 fonts/misans/LICENSE.pdf。
+所有随包字体保留上游原始文件，未裁剪字形或排版特性。
+Caladea 1.002 使用 Apache License 2.0。Ubuntu Mono 与 Ubuntu Sans Mono 使用 Ubuntu Font Licence 1.0。
+Hack 的原始许可包含 MIT 与 Bitstream Vera 条款。其余字体遵循 SIL Open Font License 1.1。
+每个字体家族的原始授权、版权和保留名称以所列许可文件与字体内嵌声明为准。
+OFL 字体不得单独出售。重新分发时请保留相应版权声明和授权文本。
+本清单仅涉及随包文件，用户自行添加和系统安装的字体由其各自许可约束。
+
+This software uses HarmonyOS Sans and HarmonyOS Sans SC Fonts.
+Copyright 2021-2024 Huawei Device Co., Ltd. All Rights Reserved.
+The original files are bundled under the HarmonyOS Sans Fonts License Agreement.
+See fonts/harmonyossans/LICENSE.txt. Do not modify or distribute those fonts standalone.
+Caladea 1.002 is distributed unmodified under the Apache License 2.0.
+Ubuntu Mono and Ubuntu Sans Mono retain the Ubuntu Font Licence 1.0.
+Hack retains the MIT and Bitstream Vera terms and the original DejaVu notice.
+This software uses MiSans fonts. See fonts/misans/LICENSE.pdf for the original agreement.
+All remaining fonts are distributed under the SIL Open Font License 1.1.
+This release uses complete upstream font files, including their shaping tables.
+Keep the original licences, copyright statements and any reserved names with the fonts.
+Consult fonts/manifest.json for per-file SHA-256 digests and pinned download sources.
+https://openfontlicense.org/open-font-license-official-text/
+https://www.apache.org/licenses/LICENSE-2.0
+https://ubuntu.com/legal/font-licence
+https://github.com/source-foundry/Hack/blob/b47d21f808fbf4784565feccde2213ef2af924b3/LICENSE.md
+https://gitee.com/openharmony/global_system_resources/blob/6b8decf6f1096706940242fd6784248b9c503c99/LICENSE_Fonts
+https://hyperos.mi.com/font/zh/download/
+
+Noto Sans SC
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/notosanssc
+notices/NotoSansSC-LICENSE.txt
+(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+fonts/NotoSansSC.ttf
+
+Noto Serif SC
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/notoserifsc
+fonts/notoserifsc/OFL.txt
+(c) 2017-2024 Adobe (http://www.adobe.com/).
+fonts/notoserifsc/NotoSerifSC[wght].ttf
+
+Noto Sans TC
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/notosanstc
+fonts/notosanstc/OFL.txt
+(c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+fonts/notosanstc/NotoSansTC[wght].ttf
+
+LXGW WenKai
+OFL-1.1
+https://github.com/lxgw/LxgwWenKai/releases/tag/v1.530
+fonts/lxgwwenkai/OFL.txt
+Copyright 2021-2026 LXGW (https://github.com/lxgw/LxgwWenKai), with Reserved Font Name '霞鹜', '霞鶩', '落霞孤鹜', '落霞孤鶩' and 'LXGW'.
+Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)
+fonts/lxgwwenkai/LXGWWenKai-Regular.ttf
+
+Smiley Sans
+OFL-1.1
+https://github.com/atelier-anchor/smiley-sans/releases/tag/v2.0.1
+fonts/smileysans/OFL.txt
+Copyright © 2022–2024 atelierAnchor. All rights reserved.
+fonts/smileysans/SmileySans-Oblique.ttf
+
+Carlito
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/carlito
+fonts/carlito/OFL.txt
+Copyright 2013 The Carlito Project Authors (https://github.com/googlefonts/carlito)
+fonts/carlito/Carlito-Bold.ttf
+fonts/carlito/Carlito-BoldItalic.ttf
+fonts/carlito/Carlito-Italic.ttf
+fonts/carlito/Carlito-Regular.ttf
+
+Caladea
+Apache-2.0
+https://commondatastorage.googleapis.com/chromeos-localmirror/distfiles/crosextrafonts-20130214.tar.gz
+fonts/caladea/LICENSE-2.0.txt
+Copyright (c) 2012 Huerta Tipografia
+fonts/caladea/Caladea-Bold.ttf
+fonts/caladea/Caladea-BoldItalic.ttf
+fonts/caladea/Caladea-Italic.ttf
+fonts/caladea/Caladea-Regular.ttf
+
+Liberation Sans
+OFL-1.1
+https://github.com/liberationfonts/liberation-fonts/releases/tag/2.1.5
+fonts/liberationsans/OFL.txt
+Digitized data copyright (c) 2010 Google Corporation.
+Copyright (c) 2012 Red Hat, Inc.
+Digitized data copyright (c) 2010 Google Corporation. 
+Copyright (c) 2012 Red Hat, Inc.
+fonts/liberationsans/LiberationSans-Bold.ttf
+fonts/liberationsans/LiberationSans-BoldItalic.ttf
+fonts/liberationsans/LiberationSans-Italic.ttf
+fonts/liberationsans/LiberationSans-Regular.ttf
+
+Liberation Serif
+OFL-1.1
+https://github.com/liberationfonts/liberation-fonts/releases/tag/2.1.5
+fonts/liberationserif/OFL.txt
+Digitized data copyright (c) 2010 Google Corporation.
+Copyright (c) 2012 Red Hat, Inc.
+fonts/liberationserif/LiberationSerif-Bold.ttf
+fonts/liberationserif/LiberationSerif-BoldItalic.ttf
+fonts/liberationserif/LiberationSerif-Italic.ttf
+fonts/liberationserif/LiberationSerif-Regular.ttf
+
+Liberation Mono
+OFL-1.1
+https://github.com/liberationfonts/liberation-fonts/releases/tag/2.1.5
+fonts/liberationmono/OFL.txt
+Digitized data copyright (c) 2010 Google Corporation.
+Copyright (c) 2012 Red Hat, Inc.
+fonts/liberationmono/LiberationMono-Bold.ttf
+fonts/liberationmono/LiberationMono-BoldItalic.ttf
+fonts/liberationmono/LiberationMono-Italic.ttf
+fonts/liberationmono/LiberationMono-Regular.ttf
+
+Inter
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/inter
+fonts/inter/OFL.txt
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+fonts/inter/Inter-Italic[opsz,wght].ttf
+fonts/inter/Inter[opsz,wght].ttf
+
+Roboto
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/roboto
+fonts/roboto/OFL.txt
+Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)
+fonts/roboto/Roboto-Italic[wdth,wght].ttf
+fonts/roboto/Roboto[wdth,wght].ttf
+
+Open Sans
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/opensans
+fonts/opensans/OFL.txt
+Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)
+fonts/opensans/OpenSans-Italic[wdth,wght].ttf
+fonts/opensans/OpenSans[wdth,wght].ttf
+
+Source Sans 3
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/sourcesans3
+fonts/sourcesans3/OFL.txt
+© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’
+fonts/sourcesans3/SourceSans3-Italic[wght].ttf
+fonts/sourcesans3/SourceSans3[wght].ttf
+
+Source Serif 4
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/sourceserif4
+fonts/sourceserif4/OFL.txt
+© 2014 - 2021 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name ‘Source’.
+fonts/sourceserif4/SourceSerif4-Italic[opsz,wght].ttf
+fonts/sourceserif4/SourceSerif4[opsz,wght].ttf
+
+Lato
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/lato
+fonts/lato/OFL.txt
+Copyright (c) 2011-2015 by tyPoland Lukasz Dziedzic (http://www.typoland.com/) with Reserved Font Name "Lato". Licensed under the SIL Open Font License, Version 1.1 (http://scripts.sil.org/OFL). 
+fonts/lato/Lato-Bold.ttf
+fonts/lato/Lato-BoldItalic.ttf
+fonts/lato/Lato-Italic.ttf
+fonts/lato/Lato-Regular.ttf
+
+Montserrat
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/montserrat
+fonts/montserrat/OFL.txt
+Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
+fonts/montserrat/Montserrat-Italic[wght].ttf
+fonts/montserrat/Montserrat[wght].ttf
+
+Nunito
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/nunito
+fonts/nunito/OFL.txt
+Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+fonts/nunito/Nunito-Italic[wght].ttf
+fonts/nunito/Nunito[wght].ttf
+
+JetBrains Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/jetbrainsmono
+fonts/jetbrainsmono/OFL.txt
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+fonts/jetbrainsmono/JetBrainsMono-Italic[wght].ttf
+fonts/jetbrainsmono/JetBrainsMono[wght].ttf
+
+Fira Code
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/firacode
+fonts/firacode/OFL.txt
+Copyright 2014-2020 The Fira Code Project Authors (https://github.com/tonsky/FiraCode)
+fonts/firacode/FiraCode[wght].ttf
+
+Source Code Pro
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/sourcecodepro
+fonts/sourcecodepro/OFL.txt
+© 2023 Adobe (http://www.adobe.com/), with Reserved Font Name ‘Source’
+fonts/sourcecodepro/SourceCodePro-Italic[wght].ttf
+fonts/sourcecodepro/SourceCodePro[wght].ttf
+
+Roboto Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/robotomono
+fonts/robotomono/OFL.txt
+Copyright 2015 The Roboto Mono Project Authors (https://github.com/googlefonts/robotomono)
+fonts/robotomono/RobotoMono-Italic[wght].ttf
+fonts/robotomono/RobotoMono[wght].ttf
+
+IBM Plex Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/ibmplexmono
+fonts/ibmplexmono/OFL.txt
+Copyright 2017 IBM Corp. All rights reserved.
+fonts/ibmplexmono/IBMPlexMono-Bold.ttf
+fonts/ibmplexmono/IBMPlexMono-BoldItalic.ttf
+fonts/ibmplexmono/IBMPlexMono-Italic.ttf
+fonts/ibmplexmono/IBMPlexMono-Regular.ttf
+
+IBM Plex Sans SC
+OFL-1.1
+https://github.com/IBM/plex/tree/2e90fe366fdc27c12682db13e5aa20ded3d90908/
+fonts/ibmplexsanssc/OFL.txt
+Copyright 2018 IBM Corp. All rights reserved.
+fonts/ibmplexsanssc/IBMPlexSansSC-Bold.ttf
+fonts/ibmplexsanssc/IBMPlexSansSC-Regular.ttf
+
+Noto Serif TC
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/notoseriftc
+fonts/notoseriftc/OFL.txt
+(c) 2017-2024 Adobe (http://www.adobe.com/).
+fonts/notoseriftc/NotoSerifTC[wght].ttf
+
+Maple Mono CN
+OFL-1.1
+https://github.com/subframe7536/maple-font/releases/tag/v7.9
+fonts/maplemonocn/OFL.txt
+Copyright 2022 The Maple Mono Project Authors (https://github.com/subframe7536/maple-font)
+fonts/maplemonocn/MapleMono-CN-Regular.ttf
+
+站酷小薇体
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/zcoolxiaowei
+fonts/zcoolxiaowei/OFL.txt
+Copyright 2018 The ZCOOL XiaoWei Project Authors (https://www.github.com/googlefonts/xiaowei)
+fonts/zcoolxiaowei/ZCOOLXiaoWei-Regular.ttf
+
+ZCOOL QingKe HuangYou
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/zcoolqingkehuangyou
+fonts/zcoolqingkehuangyou/OFL.txt
+Copyright 2018 The ZCOOL QingKe HuangYou Project Authors (https://www.github.com/googlefonts/zcool-qingke-huangyou)
+fonts/zcoolqingkehuangyou/ZCOOLQingKeHuangYou-Regular.ttf
+
+Cascadia Code
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/cascadiacode
+fonts/cascadiacode/OFL.txt
+© 2021 Microsoft Corporation. All Rights Reserved.
+fonts/cascadiacode/CascadiaCode-Italic[wght].ttf
+fonts/cascadiacode/CascadiaCode[wght].ttf
+
+Cascadia Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/cascadiamono
+fonts/cascadiamono/OFL.txt
+© 2021 Microsoft Corporation. All Rights Reserved.
+fonts/cascadiamono/CascadiaMono-Italic[wght].ttf
+fonts/cascadiamono/CascadiaMono[wght].ttf
+
+Fira Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/firamono
+fonts/firamono/OFL.txt
+Digitized data copyright © 2012-2015, The Mozilla Foundation and Telefonica S.A.
+fonts/firamono/FiraMono-Regular.ttf
+
+Google Sans Code
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/googlesanscode
+fonts/googlesanscode/OFL.txt
+Copyright 2025 The Google Sans Code Project Authors (github.com/googlefonts/googlesans-code)
+fonts/googlesanscode/GoogleSansCode-Italic[wght].ttf
+fonts/googlesanscode/GoogleSansCode[wght].ttf
+
+Inconsolata
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/inconsolata
+fonts/inconsolata/OFL.txt
+Copyright 2006 The Inconsolata Project Authors (https://github.com/cyrealtype/Inconsolata)
+fonts/inconsolata/Inconsolata[wdth,wght].ttf
+
+Victor Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/victormono
+fonts/victormono/OFL.txt
+Copyright 2023 The Victor Mono Project Authors (https://github.com/rubjo/victor-mono-font)
+fonts/victormono/VictorMono[wght].ttf
+
+Intel One Mono
+OFL-1.1
+https://github.com/intel/intel-one-mono/tree/40cd758a4a4f0178ef22d1f98837734325c4ab07/
+fonts/intelonemono/OFL.txt
+Copyright 2023-2026 The Intel One Mono Project Authors (https://github.com/intel/intel-one-mono)
+fonts/intelonemono/IntelOneMono-Italic.ttf
+fonts/intelonemono/IntelOneMono-Regular.ttf
+
+Noto Sans Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/notosansmono
+fonts/notosansmono/OFL.txt
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
+fonts/notosansmono/NotoSansMono[wdth,wght].ttf
+
+Hack
+MIT AND Bitstream-Vera
+https://github.com/source-foundry/Hack/tree/b47d21f808fbf4784565feccde2213ef2af924b3/
+fonts/hack/LICENSE.txt
+Copyright (c) 2018 Source Foundry Authors / Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.
+fonts/hack/Hack-Bold.ttf
+fonts/hack/Hack-BoldItalic.ttf
+fonts/hack/Hack-Italic.ttf
+fonts/hack/Hack-Regular.ttf
+
+Maple Mono
+OFL-1.1
+https://github.com/subframe7536/maple-font/releases/tag/v7.9
+fonts/maplemono/OFL.txt
+Copyright 2022 The Maple Mono Project Authors (https://github.com/subframe7536/maple-font)
+fonts/maplemono/MapleMono[wght].ttf
+
+Iosevka
+OFL-1.1
+https://github.com/be5invis/Iosevka/releases/tag/v34.9.2
+fonts/iosevka/OFL.txt
+Copyright 2015-2026, Renzhi Li (aka. Belleve Invis, belleve@typeof.net).
+fonts/iosevka/Iosevka-Bold.ttf
+fonts/iosevka/Iosevka-Regular.ttf
+
+Ubuntu Mono
+UFL-1.0
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ufl/ubuntumono
+fonts/ubuntumono/LICENCE.txt
+Copyright 2011 Canonical Ltd.  Licensed under the Ubuntu Font Licence 1.0
+fonts/ubuntumono/COPYRIGHT.txt
+fonts/ubuntumono/TRADEMARKS.txt
+fonts/ubuntumono/UbuntuMono-Bold.ttf
+fonts/ubuntumono/UbuntuMono-BoldItalic.ttf
+fonts/ubuntumono/UbuntuMono-Italic.ttf
+fonts/ubuntumono/UbuntuMono-Regular.ttf
+
+Ubuntu Sans Mono
+UFL-1.0
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ufl/ubuntusansmono
+fonts/ubuntusansmono/LICENCE.txt
+Copyright 2011, 2022, 2023 Canonical Ltd.  Licensed under the Ubuntu Font Licence 1.0
+fonts/ubuntusansmono/UbuntuSansMono-Italic[wght].ttf
+fonts/ubuntusansmono/UbuntuSansMono[wght].ttf
+
+Geist Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/geistmono
+fonts/geistmono/OFL.txt
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)
+fonts/geistmono/GeistMono-Italic[wght].ttf
+fonts/geistmono/GeistMono[wght].ttf
+
+Red Hat Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/redhatmono
+fonts/redhatmono/OFL.txt
+Copyright 2024 The Red Hat Project Authors (https://github.com/RedHatOfficial/RedHatFont)
+fonts/redhatmono/RedHatMono-Italic[wght].ttf
+fonts/redhatmono/RedHatMono[wght].ttf
+
+Atkinson Hyperlegible Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/atkinsonhyperlegiblemono
+fonts/atkinsonhyperlegiblemono/OFL.txt
+Copyright 2020-2024 The Atkinson Hyperlegible Mono Project Authors (https://github.com/googlefonts/atkinson-hyperlegible-next-mono)
+fonts/atkinsonhyperlegiblemono/AtkinsonHyperlegibleMono-Italic[wght].ttf
+fonts/atkinsonhyperlegiblemono/AtkinsonHyperlegibleMono[wght].ttf
+
+Space Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/spacemono
+fonts/spacemono/OFL.txt
+Copyright 2016 The Space Mono Project Authors (https://github.com/googlefonts/spacemono)
+fonts/spacemono/SpaceMono-Bold.ttf
+fonts/spacemono/SpaceMono-BoldItalic.ttf
+fonts/spacemono/SpaceMono-Italic.ttf
+fonts/spacemono/SpaceMono-Regular.ttf
+
+Cousine
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/cousine
+fonts/cousine/OFL.txt
+Copyright 2026 The Cousine Project Authors (https://github.com/googlefonts/cousine)
+fonts/cousine/Cousine-Bold.ttf
+fonts/cousine/Cousine-BoldItalic.ttf
+fonts/cousine/Cousine-Italic.ttf
+fonts/cousine/Cousine-Regular.ttf
+
+DM Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/dmmono
+fonts/dmmono/OFL.txt
+Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)
+fonts/dmmono/DMMono-Italic.ttf
+fonts/dmmono/DMMono-Regular.ttf
+
+B612 Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/b612mono
+fonts/b612mono/OFL.txt
+Copyright 2012 The B612 Project Authors (https://github.com/polarsys/b612)
+fonts/b612mono/B612Mono-Bold.ttf
+fonts/b612mono/B612Mono-BoldItalic.ttf
+fonts/b612mono/B612Mono-Italic.ttf
+fonts/b612mono/B612Mono-Regular.ttf
+
+PT Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/ptmono
+fonts/ptmono/OFL.txt
+Copyright © 2010 ParaType Inc., ParaType Ltd. All rights reserved.
+fonts/ptmono/PTM55FT.ttf
+
+Oxygen Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/oxygenmono
+fonts/oxygenmono/OFL.txt
+Copyright (c) 2012, Vernon Adams (vern@newtypography.co.uk), with Reserved Font Names 'Oxygen'
+fonts/oxygenmono/OxygenMono-Regular.ttf
+
+Fragment Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/fragmentmono
+fonts/fragmentmono/OFL.txt
+Copyright 2022 The Fragment-Mono Project Authors (https://github.com/weiweihuanghuang/fragment-mono)
+fonts/fragmentmono/FragmentMono-Italic.ttf
+fonts/fragmentmono/FragmentMono-Regular.ttf
+
+Reddit Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/redditmono
+fonts/redditmono/OFL.txt
+Copyright (c) 2020-2023, Reddit, Inc. (https://github.com/reddit/redditsans)
+fonts/redditmono/RedditMono[wght].ttf
+
+Noto Sans
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/notosans
+fonts/notosans/OFL.txt
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
+fonts/notosans/NotoSans-Italic[wdth,wght].ttf
+fonts/notosans/NotoSans[wdth,wght].ttf
+
+Noto Serif
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/notoserif
+fonts/notoserif/OFL.txt
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
+fonts/notoserif/NotoSerif-Italic[wdth,wght].ttf
+fonts/notoserif/NotoSerif[wdth,wght].ttf
+
+IBM Plex Sans
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/ibmplexsans
+fonts/ibmplexsans/OFL.txt
+Copyright 2019 IBM Corp. All rights reserved.
+fonts/ibmplexsans/IBMPlexSans-Italic[wdth,wght].ttf
+fonts/ibmplexsans/IBMPlexSans[wdth,wght].ttf
+
+EB Garamond
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/ebgaramond
+fonts/ebgaramond/OFL.txt
+Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+fonts/ebgaramond/EBGaramond-Italic[wght].ttf
+fonts/ebgaramond/EBGaramond[wght].ttf
+
+PT Sans
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/ptsans
+fonts/ptsans/OFL.txt
+Copyright © 2009 ParaType Ltd. All rights reserved.
+fonts/ptsans/PT_Sans-Web-Bold.ttf
+fonts/ptsans/PT_Sans-Web-BoldItalic.ttf
+fonts/ptsans/PT_Sans-Web-Italic.ttf
+fonts/ptsans/PT_Sans-Web-Regular.ttf
+
+PT Serif
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/ptserif
+fonts/ptserif/OFL.txt
+Copyright © 2010 ParaType Ltd. All rights reserved.
+fonts/ptserif/PT_Serif-Web-Bold.ttf
+fonts/ptserif/PT_Serif-Web-BoldItalic.ttf
+fonts/ptserif/PT_Serif-Web-Italic.ttf
+fonts/ptserif/PT_Serif-Web-Regular.ttf
+
+Poppins
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/poppins
+fonts/poppins/OFL.txt
+Copyright 2020 The Poppins Project Authors (https://github.com/itfoundry/Poppins)
+fonts/poppins/Poppins-Bold.ttf
+fonts/poppins/Poppins-BoldItalic.ttf
+fonts/poppins/Poppins-Italic.ttf
+fonts/poppins/Poppins-Regular.ttf
+
+Work Sans
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/worksans
+fonts/worksans/OFL.txt
+Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)
+fonts/worksans/WorkSans-Italic[wght].ttf
+fonts/worksans/WorkSans[wght].ttf
+
+Roboto Condensed
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/robotocondensed
+fonts/robotocondensed/OFL.txt
+Copyright 2011 Google Inc. All Rights Reserved.
+fonts/robotocondensed/RobotoCondensed-Italic[wght].ttf
+fonts/robotocondensed/RobotoCondensed[wght].ttf
+
+Crimson Pro
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/crimsonpro
+fonts/crimsonpro/OFL.txt
+Copyright 2018 The Crimson Pro Project Authors (https://github.com/Fonthausen/CrimsonPro)
+fonts/crimsonpro/CrimsonPro-Italic[wght].ttf
+fonts/crimsonpro/CrimsonPro[wght].ttf
+
+Manrope
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/manrope
+fonts/manrope/OFL.txt
+Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+fonts/manrope/Manrope[wght].ttf
+
+Atkinson Hyperlegible Next
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/atkinsonhyperlegiblenext
+fonts/atkinsonhyperlegiblenext/OFL.txt
+Copyright 2020-2024 The Atkinson Hyperlegible Next Project Authors (https://github.com/googlefonts/atkinson-hyperlegible-next)
+fonts/atkinsonhyperlegiblenext/AtkinsonHyperlegibleNext-Italic[wght].ttf
+fonts/atkinsonhyperlegiblenext/AtkinsonHyperlegibleNext[wght].ttf
+
+Spectral
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/spectral
+fonts/spectral/OFL.txt
+Copyright 2017 The Spectral Project Authors (https://github.com/productiontype/Spectral)
+fonts/spectral/Spectral-Bold.ttf
+fonts/spectral/Spectral-BoldItalic.ttf
+fonts/spectral/Spectral-Italic.ttf
+fonts/spectral/Spectral-Regular.ttf
+
+Bitter
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/bitter
+fonts/bitter/OFL.txt
+Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro)
+fonts/bitter/Bitter-Italic[wght].ttf
+fonts/bitter/Bitter[wght].ttf
+
+Zilla Slab
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/zillaslab
+fonts/zillaslab/OFL.txt
+Copyright 2017, The Mozilla Foundation
+fonts/zillaslab/ZillaSlab-Bold.ttf
+fonts/zillaslab/ZillaSlab-BoldItalic.ttf
+fonts/zillaslab/ZillaSlab-Italic.ttf
+fonts/zillaslab/ZillaSlab-Regular.ttf
+
+Vollkorn
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/vollkorn
+fonts/vollkorn/OFL.txt
+Copyright 2018 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)
+fonts/vollkorn/Vollkorn-Italic[wght].ttf
+fonts/vollkorn/Vollkorn[wght].ttf
+
+Arvo
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/arvo
+fonts/arvo/OFL.txt
+Copyright (c) 2010 by Anton Koovit.
+Copyright 2010 Anton Koovit, Yassin Baggar.
+Copyright (c) 2010 Anton Koovit.
+fonts/arvo/Arvo-Bold.ttf
+fonts/arvo/Arvo-BoldItalic.ttf
+fonts/arvo/Arvo-Italic.ttf
+fonts/arvo/Arvo-Regular.ttf
+
+Figtree
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/figtree
+fonts/figtree/OFL.txt
+Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+fonts/figtree/Figtree-Italic[wght].ttf
+fonts/figtree/Figtree[wght].ttf
+
+Barlow
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/barlow
+fonts/barlow/OFL.txt
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+fonts/barlow/Barlow-Bold.ttf
+fonts/barlow/Barlow-BoldItalic.ttf
+fonts/barlow/Barlow-Italic.ttf
+fonts/barlow/Barlow-Regular.ttf
+
+Quicksand
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/quicksand
+fonts/quicksand/OFL.txt
+Copyright 2019 The Quicksand Project Authors (https://github.com/andrew-paglinawan/QuicksandFamily.git), with Reserved Font Name "Quicksand"
+fonts/quicksand/Quicksand[wght].ttf
+
+Libre Franklin
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/librefranklin
+fonts/librefranklin/OFL.txt
+Copyright 2020 The Libre Franklin Project Authors (https://github.com/googlefonts/Libre-Franklin)
+fonts/librefranklin/LibreFranklin-Italic[wght].ttf
+fonts/librefranklin/LibreFranklin[wght].ttf
+
+Outfit
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/outfit
+fonts/outfit/OFL.txt
+Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
+fonts/outfit/Outfit[wght].ttf
+
+Mona Sans
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/monasans
+fonts/monasans/OFL.txt
+Copyright 2022 The Mona Sans Project Authors (https://github.com/github/mona-sans), with Reserved Font Name "Mona"
+fonts/monasans/MonaSans-Italic[wdth,wght].ttf
+fonts/monasans/MonaSans[wdth,wght].ttf
+
+Google Sans
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/googlesans
+fonts/googlesans/OFL.txt
+Copyright 2025 The Google Sans Project Authors (github.com/googlefonts/googlesans)
+fonts/googlesans/GoogleSans-Italic[GRAD,opsz,wght].ttf
+fonts/googlesans/GoogleSans[GRAD,opsz,wght].ttf
+
+Google Sans Flex
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/googlesansflex
+fonts/googlesansflex/OFL.txt
+Copyright 2015 Google LLC. All Rights Reserved.
+fonts/googlesansflex/GoogleSansFlex[ROND,opsz,slnt,wdth,wght].ttf
+
+TikTok Sans 36pt
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/tiktoksans
+fonts/tiktoksans/OFL.txt
+Copyright 2024 TikTok Inc. (https://github.com/tiktok/TikTokSans)
+fonts/tiktoksans/TikTokSans[opsz,slnt,wdth,wght].ttf
+
+Hubot Sans
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/hubotsans
+fonts/hubotsans/OFL.txt
+Copyright 2021 The Hubot Sans Project Authors (https://github.com/github/hubot-sans), with Reserved Font Name "Hubot"
+fonts/hubotsans/HubotSans-Italic[wdth,wght].ttf
+fonts/hubotsans/HubotSans[wdth,wght].ttf
+
+Geist
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/geist
+fonts/geist/OFL.txt
+Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font)
+fonts/geist/Geist-Italic[wght].ttf
+fonts/geist/Geist[wght].ttf
+
+DM Sans 14pt
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/dmsans
+fonts/dmsans/OFL.txt
+Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+fonts/dmsans/DMSans-Italic[opsz,wght].ttf
+fonts/dmsans/DMSans[opsz,wght].ttf
+
+Nunito Sans Normal
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/nunitosans
+fonts/nunitosans/OFL.txt
+Copyright 2016 The Nunito Sans Project Authors (https://github.com/Fonthausen/NunitoSans)
+fonts/nunitosans/NunitoSans-Italic[YTLC,opsz,wdth,wght].ttf
+fonts/nunitosans/NunitoSans[YTLC,opsz,wdth,wght].ttf
+
+Roboto Flex
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/robotoflex
+fonts/robotoflex/OFL.txt
+Copyright 2017 The Roboto Flex Project Authors (https://github.com/TypeNetwork/Roboto-Flex)
+fonts/robotoflex/RobotoFlex[GRAD,opsz,slnt,wdth,wght].ttf
+
+Mozilla Headline
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/mozillaheadline
+fonts/mozillaheadline/OFL.txt
+Copyright 2025 The Mozilla Headline Project Authors (https://github.com/mozilla/mozilla-type-family/)
+fonts/mozillaheadline/MozillaHeadline[wdth,wght].ttf
+
+Mozilla Text
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/mozillatext
+fonts/mozillatext/OFL.txt
+Copyright 2025 The Mozilla Text Project Authors (https://github.com/mozilla/mozilla-type-family/)
+fonts/mozillatext/MozillaText[wght].ttf
+
+Reddit Sans
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/redditsans
+fonts/redditsans/OFL.txt
+Copyright (c) 2020-2023, Reddit, Inc. (https://github.com/reddit/redditsans)
+fonts/redditsans/RedditSans-Italic[wght].ttf
+fonts/redditsans/RedditSans[wght].ttf
+
+Stack Sans Text
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/stacksanstext
+fonts/stacksanstext/OFL.txt
+Copyright 2025 The Stack Sans Project Authors (https://github.com/DylanYoungKoto/Stack-Sans)
+fonts/stacksanstext/StackSansText[wght].ttf
+
+Stack Sans Headline
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/stacksansheadline
+fonts/stacksansheadline/OFL.txt
+Copyright 2025 The Stack Sans Project Authors (https://github.com/DylanYoungKoto/Stack-Sans)
+fonts/stacksansheadline/StackSansHeadline[wght].ttf
+
+Overpass Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/overpassmono
+fonts/overpassmono/OFL.txt
+Copyright 2021 The Overpass Project Authors (https://github.com/RedHatOfficial/Overpass)
+fonts/overpassmono/OverpassMono[wght].ttf
+
+Martian Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/martianmono
+fonts/martianmono/OFL.txt
+Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)
+fonts/martianmono/MartianMono[wdth,wght].ttf
+
+SUSE Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/susemono
+fonts/susemono/OFL.txt
+Copyright 2025 The SUSE Project Authors (https://github.com/SUSE/suse-font)
+fonts/susemono/SUSEMono-Italic[wght].ttf
+fonts/susemono/SUSEMono[wght].ttf
+
+Sometype Mono
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/sometypemono
+fonts/sometypemono/OFL.txt
+Copyright 2018 The Sometype Mono Project Authors (https://github.com/googlefonts/sometype-mono)
+fonts/sometypemono/SometypeMono-Italic[wght].ttf
+fonts/sometypemono/SometypeMono[wght].ttf
+
+LXGW Marker Gothic
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/lxgwmarkergothic
+fonts/lxgwmarkergothic/OFL.txt
+Copyright 2024 The LXGW Marker Gothic Project Authors (https://github.com/lxgw/LxgwMarkerGothic)
+fonts/lxgwmarkergothic/LXGWMarkerGothic-Regular.ttf
+
+ZCOOL KuaiLe
+OFL-1.1
+https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl/zcoolkuaile
+fonts/zcoolkuaile/OFL.txt
+Copyright 2018 The ZCOOL KuaiLe Project Authors (https://github.com/googlefonts/zcool-kuaile)
+fonts/zcoolkuaile/ZCOOLKuaiLe-Regular.ttf
+
+Mona Sans Mono VF
+OFL-1.1
+https://github.com/github/mona-sans/tree/4bc6ba8b354c36b4fb66d32cd67b4c1f2beb0a06
+fonts/monasansmono/OFL.txt
+Copyright 2022 The Mona Sans Project Authors (https://github.com/github/mona-sans), with Reserved Font Name "Mona"
+fonts/monasansmono/MonaSansMonoVF[wdth,wght].ttf
+
+DouyinSans
+OFL-1.1
+https://github.com/bytedance/fonts/tree/327565b61501d7a6d4902ed6ce417a7bd2ae54e6/DouyinSans
+fonts/douyinsans/OFL.txt
+copyright(c)2023 by Beijing Zitiao Network Technology Co., Ltd. All rights reserved.
+fonts/douyinsans/DouyinSansBold.ttf
+
+Monaspace Neon Var
+OFL-1.1
+https://github.com/githubnext/monaspace/tree/f31794b6e9e65698a062262e2f826f679dcb7070
+fonts/monaspaceneon/OFL.txt
+Copyright (c) 2023, GitHub https://github.com/githubnext/monaspace
+fonts/monaspaceneon/Monaspace Neon Var.ttf
+
+Monaspace Krypton Var
+OFL-1.1
+https://github.com/githubnext/monaspace/tree/f31794b6e9e65698a062262e2f826f679dcb7070
+fonts/monaspacekrypton/OFL.txt
+Copyright (c) 2023, GitHub https://github.com/githubnext/monaspace
+fonts/monaspacekrypton/Monaspace Krypton Var.ttf
+
+HarmonyOS Sans
+HarmonyOS-Sans
+https://gitee.com/openharmony/global_system_resources/tree/6b8decf6f1096706940242fd6784248b9c503c99
+fonts/harmonyossans/LICENSE.txt
+Copyright 2021-2024 Huawei Device Co., Ltd. All Rights Reserved.
+fonts/harmonyossans/HarmonyOS_Sans.ttf
+fonts/harmonyossans/HarmonyOS_Sans_Italic.ttf
+
+HarmonyOS Sans SC
+HarmonyOS-Sans
+https://gitee.com/openharmony/global_system_resources/tree/6b8decf6f1096706940242fd6784248b9c503c99
+fonts/harmonyossanssc/LICENSE.txt
+Copyright 2021-2024 Huawei Device Co., Ltd. All Rights Reserved.
+fonts/harmonyossanssc/HarmonyOS_Sans_SC.ttf
+
+MiSans VF
+MiSans
+https://hyperos.mi.com/font/zh/download/
+fonts/misans/LICENSE.pdf
+Copyright © 2020-2025 Beijing Xiaomi Mobile Software Co.,Ltd. All Rights Reserved.
+fonts/misans/MiSansVF.ttf
+
+Glow Sans SC Normal
+OFL-1.1
+https://github.com/welai/glow-sans/releases/tag/v0.93
+fonts/glowsanssc/OFL.txt
+Glow Sans (c) 2021 Project Welai
+fonts/glowsanssc/GlowSansSC-Normal-Regular.otf
+
+LXGW 975 Hei SC
+OFL-1.1
+https://github.com/lxgw/975Hei/releases/tag/26.06.20
+fonts/hei975sc/OFL.txt
+Copyright 2020, 2026 LXGW (https://github.com/lxgw/975Hei)
+Copyright 2014-2025 Adobe (http://www.adobe.com/)
+Copyright 2024-2026 Takushun Wu (https://github.com/takushun-wu/)
+Copyright 2014 Indian Type Foundry (https://github.com/itfoundry/)
+Copyright 2018 o_tamon (https://okoneya.jp/font/)
+fonts/hei975sc/LXGW975HeiSC-400W.ttf

@@ -1,0 +1,159 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>变色龙 · 换文清晰度</title>
+<style>
+:root{font-family:"Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;color:#15263e;background:#f0f5fa;font-size:15px}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}button,select{font:inherit;color:inherit}
+header{background:#11233e;color:#fff;padding:34px max(24px,calc((100% - 1180px)/2)) 72px}
+.brand{color:#7edbc7;font-size:13px;font-weight:bold;letter-spacing:.1em}
+h1{margin:9px 0;font-size:32px;letter-spacing:.01em}header p{color:#cfdeec}
+p{line-height:1.85}main{max-width:1228px;margin:-43px auto 40px;padding:0 24px}
+.stats{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
+.stat,.panel{background:white;border:1px solid #dbe5ee;border-radius:15px;box-shadow:0 6px 22px #17345808}
+.stat{padding:22px 26px;color:#4c6178}.stat strong{display:block;color:#027965;font-size:33px;line-height:1.5;font-variant-numeric:tabular-nums}
+small,.note,.dim{color:#5d7288}small{font-size:13px}.panel{margin-top:20px;padding:24px 26px}
+h2{font-size:19px;font-weight:650;margin-bottom:13px}
+.tools,.title{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.title{justify-content:space-between}.title h2{margin:0}
+button,select{border:1px solid #c9d7e5;background:#fff;border-radius:8px;padding:8px 11px;cursor:pointer;max-width:100%}
+button[aria-pressed=true]{color:#fff;background:#087967;border-color:#087967}
+button:hover,select:hover{border-color:#0b8a74}.tools{margin:17px 0}.tools label{display:flex;align-items:center;gap:6px;font-size:14px}
+input{accent-color:#097967}
+.right{margin-left:auto}.compare{overflow:auto;border:1px solid #deE7ef;border-radius:10px}
+.compare>section{display:flex;align-items:stretch;width:max-content;min-width:100%;border-bottom:1px solid #e4ebf2}
+.compare>section:last-child{border:none}
+section>div{background:#f7fafc;padding:14px 16px;position:sticky;left:0;flex:0 0 171px;border-right:1px solid #dfe8ef;display:flex;justify-content:center;flex-direction:column;gap:3px}
+section b{font-size:15px}section b.now{color:#007866}
+canvas{display:block;align-self:center;image-rendering:pixelated}
+#hint{margin:12px 0 0}.dim{font-size:13px}.note{font-size:14px}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+td,th{padding:13px 12px;border-bottom:1px solid #e5edf4}th{font-size:13px;color:#5e7488;background:#f4f8fc}
+td:first-child,th:first-child{text-align:left}tr:last-child td{border:none}tr.active{background:#edf9f6;color:#056e5c}.score{margin:14px 0}
+.report p{font-size:14px;margin-top:10px;color:#485f78}.report p b{color:#1f3550}
+details{margin-top:12px}summary{cursor:pointer;font-weight:bold}
+@media(max-width:740px){.stats{grid-template-columns:1fr;gap:9px}.stat{padding:12px 18px}.stat strong{font-size:25px}main{padding:0 12px}.panel{padding:16px}.right{margin-left:0}header{padding:24px 16px 64px}section>div{flex-basis:110px;padding:8px}.title{align-items:flex-start}#controls{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px}#group{grid-column:1/-1}#sample{width:100%}#zooms{grid-column:1/-1;gap:6px}#controls label{grid-column:1/-1}h1{font-size:27px}}
+</style>
+<header><div class="brand">变色龙　/　离线成像测试</div>
+<h1>换文清晰度对照</h1>
+<p>64 组受控排版。保持文字、坐标与颜色一致，检查栅格化对字形、彩边和可读性的影响。</p></header>
+<main>
+<div class="stats">
+<div class="stat">自动模式保留原样<strong id="keep">—</strong><small>与 4.0 同位置输出逐像素一致</small></div>
+<div class="stat">清晰模式彩边像素<strong id="fringe">—</strong><small>检测全部 64 组换文的边缘偏色</small></div>
+<div class="stat">自动模式 OCR 整行回读<strong id="ocr">—</strong><small id="base">同一识别器回读新生成的文字</small></div>
+</div>
+<div class="panel">
+<div class="title"><h2>逐行核对</h2><span class="dim" id="meta"></span></div>
+<div class="tools" id="controls">
+<select aria-label="测试组" id="group"></select>
+<button id="prev" aria-label="上一组排版">‹</button><select aria-label="样本" id="sample"></select><button id="next" aria-label="下一组排版">›</button>
+<div class="tools right" style="margin-top:0;margin-bottom:0" id="zooms"></div>
+<label><input id="mark" type="checkbox">标红彩边</label>
+</div>
+<div class="compare" id="compare"></div>
+<p class="note" id="hint"></p>
+</div>
+<div class="panel">
+<div class="title"><h2>分组数据</h2><select id="scope" aria-label="统计范围"></select></div>
+<div class="scroll score"><table><thead><tr><th>渲染方式</th><th>彩边像素</th><th>孤立弱点</th><th>参考轮廓外像素</th><th>覆盖度误差</th><th>回读全对</th><th>文字编辑距离</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<p id="fail" class="note"></p>
+</div>
+<div class="panel report">
+<h2>读数方法与局限</h2>
+<p><b>测试范围</b>　测试向换文引擎提供合成文字、字体与起笔坐标，覆盖中文、英文、深浅底色、部分区间缩放、估计字体有误和字体不可用。多个样本复用了同一短句。这里不评估屏幕区域检测或原文 OCR 的成功率。</p>
+<p><b>原样与清晰</b>　自动模式会保留准确的原样字形与屏幕子像素颜色。调整字宽时，自动模式优先处理被调整的区间。清晰模式对一个像素的各通道使用同一覆盖度，保留原有字色。放大只用最近邻显示已有像素。</p>
+<p><b>边缘像素</b>　把每个颜色投影到背景与字色确定的直线上。任一通道与投影值相差超过 8 个色阶即计为彩边，包括原样呈现的 LCD 子像素效果。孤立弱点指覆盖度不超过 8/255 且周围八个像素均为背景的非背景像素。</p>
+<p><b>几何参照</b>　独立使用 Edge 以 8 倍分辨率按目标字体和位置绘制，将每个 8 × 8 区域的 alpha 求平均。覆盖度误差是绝对偏差总和除以参考覆盖度总和，越小越接近这张几何参考图。与参考字形相距超过一个像素且覆盖度大于 4/255 的像素计为轮廓外像素。原生小字号网格对齐可能使笔画偏离几何参照。</p>
+<p><b>回读</b>　使用相同的离线识别器从实际换文图上再次读取文字，按整行逐字比较，包含标点与空格。极度压窄或拉宽仍可能影响阅读。参考图没有参与 OCR 回读或换文绘制。</p>
+</div>
+</main>
+<script>
+const D=__DATA__, $=id=>document.getElementById(id), S=D.results, names=D.names;
+let selected=D.cases.findIndex(c=>c.id==='scale-04'), zoom=3, loaded=false;
+const keys=Object.keys(names), pics={}, format=n=>n.toLocaleString('zh-CN');
+function option(el,value,text){const o=document.createElement('option');o.value=value;o.textContent=text;el.appendChild(o)}
+const trusted=S.cases.filter(c=>c.group==='match');
+$('keep').textContent=trusted.filter(c=>c.results.auto.changed_from_v4===0).length+' / '+trusted.length;
+$('fringe').textContent=format(S.summary.clear.fringe_pixels);
+$('ocr').textContent=S.summary.auto.ocr_exact+' / '+S.samples;
+$('base').textContent='4.0 对照组整行回读正确 '+S.summary.v4.ocr_exact+' 行';
+for(const id of ['scope','group']){
+ option($(id),'all','全部样本');
+ for(const [k,title]of Object.entries(D.groups))option($(id),k,title);
+}
+option($('scope'),'single','当前这一行');
+function metrics(){
+ const scope=$('scope').value;
+ const included=S.cases.filter((c,i)=>scope==='all'||(scope==='single'?i===selected:scope===c.group));
+ const block=scope==='all'?S.summary:scope==='single'?S.cases[selected].results:S.groups[scope];
+ const body=$('metrics');body.replaceChildren();
+ for(const key of keys){
+  const v=block[key],tr=document.createElement('tr');
+  if(key==='auto')tr.className='active';
+  for(const item of [names[key],format(v.fringe_pixels),format(v.isolated_weak_pixels),format(v.outside_pixels),(100*v.coverage_error).toFixed(2)+'%',v.ocr_exact+' / '+included.length,v.ocr_edits]){
+   const td=document.createElement('td');td.textContent=item;tr.appendChild(td)
+  }body.appendChild(tr)
+ }
+ const misses=included.filter(c=>!c.results.auto.ocr_exact);
+ $('fail').textContent=misses.length?'自动模式未能完全回读的样本有 '+misses.map(c=>c.id).join('、')+'。':'自动模式在所选样本中均能完整回读。';
+}
+function choices(){
+ const scope=$('group').value,opts=$('sample');opts.replaceChildren();
+ D.cases.forEach((c,i)=>{if(scope==='all'||scope===c.group)option(opts,i,c.id+'　'+(c.change_family||c.estimated_family||c.family)+'  '+(c.change_size||c.size)+' px'+(c.percent!==100?' · '+c.percent+'%':''))});
+ if(!Array.from(opts.options).some(o=>Number(o.value)===selected))selected=Number(opts.options[0].value);
+ opts.value=selected;draw();
+}
+function tile(key){
+ const cv=document.createElement('canvas');cv.width=D.width;cv.height=D.height;
+ const ctx=cv.getContext('2d',{willReadFrequently:true});
+ ctx.drawImage(pics[key],0,D.height*selected,D.width,D.height,0,0,D.width,D.height);
+ return cv;
+}
+function draw(){
+ metrics();if(!loaded)return;
+ const box=$('compare'),c=D.cases[selected],meta=S.cases[selected];box.replaceChildren();
+ const v=c.ink.map((n,j)=>n-c.paper[j]),d=v.reduce((a,n)=>a+n*n,0);
+ const tiles=Object.fromEntries(keys.concat(['edge']).map(key=>[key,tile(key)]));
+ let right=0,top=D.height,bottom=0;
+ for(const key of Object.keys(tiles)){
+  const ctx=tiles[key].getContext('2d'),p=ctx.getImageData(0,0,D.width,D.height),a=p.data;
+  for(let n=0;n<a.length;n+=4){
+   const x=n/4%D.width,y=Math.floor(n/4/D.width);
+   const diff=[a[n]-c.paper[0],a[n+1]-c.paper[1],a[n+2]-c.paper[2]];
+   if(key==='edge'){
+    const u=a[n]/255;
+    for(let j=0;j<3;j++)a[n+j]=Math.round(c.paper[j]+u*v[j]);if(!u)continue;
+   }else if(diff.every(e=>!e)){continue}
+   else if($('mark').checked){
+    const dot=v[0]*diff[0]+v[1]*diff[1]+v[2]*diff[2];
+    if(diff.some((e,j)=>Math.abs(e*d-dot*v[j])>8*d)){a[n]=244;a[n+1]=43;a[n+2]=82}
+   }
+   right=Math.max(right,x);top=Math.min(top,y);bottom=Math.max(bottom,y);
+  }
+  ctx.putImageData(p,0,0)
+ }
+ top=Math.max(0,top-4);bottom=Math.min(D.height,bottom+5);right=Math.min(D.width,right+15);
+ for(const key of Object.keys(tiles)){
+  const section=document.createElement('section'),cap=document.createElement('div'),tag=document.createElement('b'),small=document.createElement('small');
+  tag.textContent=names[key]||'8 倍几何参照';
+  if(key==='auto'||key==='clear')tag.className='now';
+  small.textContent=key==='edge'?'按面积积分':meta.results[key].fringe_pixels+' 个彩边像素';
+  cap.append(tag,small);section.appendChild(cap);
+  const cv=document.createElement('canvas');cv.width=right*zoom;cv.height=(bottom-top)*zoom;
+  const ctx=cv.getContext('2d');ctx.imageSmoothingEnabled=false;
+  ctx.drawImage(tiles[key],0,top,right,bottom-top,0,0,cv.width,cv.height);
+  section.appendChild(cv);section.style.backgroundColor='rgb('+c.paper.join(',')+')';box.appendChild(section)
+ }
+ $('hint').textContent='目标文字　'+c.text+'　·　自动模式'+(meta.results.auto.ocr_exact?'整行回读正确':'回读有差异')+'。';
+ $('meta').textContent=D.groups[c.group]+'　/　字重 '+c.weight+'　/　字宽 '+c.percent+'%'+(c.range?'（局部）':'');
+ for(const b of $('zooms').children)b.setAttribute('aria-pressed',Number(b.value)===zoom);
+}
+for(const n of [1,2,3,4,8]){
+ const b=document.createElement('button');b.value=n;b.textContent=n+'×';b.onclick=()=>{zoom=n;draw()};$('zooms').appendChild(b)
+}
+$('sample').onchange=()=>{selected=Number($('sample').value);draw()};
+$('group').onchange=choices;$('scope').onchange=metrics;$('mark').onchange=draw;
+function next(n){const e=$('sample');e.selectedIndex=(e.selectedIndex+n+e.options.length)%e.options.length;e.onchange()}
+$('prev').onclick=()=>next(-1);$('next').onclick=()=>next(1);
+choices();
+Promise.all(Object.entries(D.atlases).map(async ([key,src])=>{const i=new Image();i.src=src;await i.decode();pics[key]=i})).then(()=>{loaded=true;draw()});
+</script></html>

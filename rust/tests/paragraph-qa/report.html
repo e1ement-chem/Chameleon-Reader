@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>变色龙 · 长段落与中英混排测试</title>
+<style>
+:root{font-family:"Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;background:#f1f5f9;color:#182b40;font-size:15px;line-height:1.6;--line:#dce5ed;--soft:#567087;--accent:#007866;--dark:#122d42}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}
+h1{font-size:clamp(25px,3vw,35px);line-height:1.4;margin:8px 0}
+h2{font-size:20px}h3{font-size:16px}
+header{padding:36px max(20px,calc((100% - 1200px)/2)) 69px;background:#112b40;color:white}
+header p{color:#c3daea}header strong{color:#74e4ca;font-size:14px;letter-spacing:.12em}
+main{max-width:1240px;margin:-42px auto 50px;padding:0 20px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.card,article{border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 5px 15px #12325208}
+.card{padding:17px 21px;color:var(--soft);font-size:14px}
+.card b{display:block;font-size:30px;color:#182b40;font-variant-numeric:tabular-nums;line-height:1.6}
+.card:last-child{background:#e2f9f1;border-color:#a2e4ce}.card:last-child b{color:var(--accent)}
+article{padding:24px 26px;margin-top:19px}
+small,.muted{color:var(--soft);font-size:13px}.lead{margin-top:14px;background:#f3f8fc;border:1px solid var(--line);padding:12px 16px;border-radius:10px;color:#2b465c}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.row.between{justify-content:space-between}
+button,select{font:inherit;color:#1e384e;max-width:100%;padding:7px 12px;line-height:1.5;border:1px solid #c8d7e4;border-radius:8px;background:#fff;cursor:pointer}
+button:hover,select:hover,button:focus-visible{border-color:#13866d}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:white}
+button:disabled{opacity:.45;cursor:default}
+.controls{margin:14px 0}.tools{display:flex;flex-wrap:wrap;gap:7px;align-items:center}.tools label{font-size:14px}
+#zoom button{font-size:14px;padding:6px 10px}input{accent-color:var(--accent)}
+#jump button{padding:5px 10px;font-size:13px}
+.scroll{overflow:auto;border-radius:11px;border:1px solid var(--line)}
+.strip{width:max-content;min-width:100%;border-bottom:1px solid var(--line)}
+.strip:last-child{border-bottom:none}
+.cap{position:sticky;left:0;padding:8px 13px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#f5f9fc;color:#587085;font-size:13px;max-width:calc(100vw - 98px)}
+.cap b{color:#213b52;font-size:14px}
+.cap em{font-style:normal;color:var(--accent);font-weight:bold}.cap em.low{color:#b04b23}
+canvas{display:block}
+.text{margin:15px 0 0;display:grid;grid-template-columns:120px 1fr;gap:5px 8px;font-size:14px}
+.text span{color:var(--soft)}.text p{overflow-wrap:anywhere;white-space:pre-wrap}
+#hint{font-size:14px;color:#37536d;margin-top:13px}
+.chip{display:inline-block;border-radius:6px;margin-right:6px;font-size:13px;color:#007360;background:#e3f6ee;padding:3px 8px}
+table{border-collapse:collapse;width:100%;font-size:14px;white-space:nowrap;font-variant-numeric:tabular-nums}
+th,td{padding:11px 13px;text-align:right;border-bottom:1px solid #e6edf4}th{background:#f5f9fc;font-size:13px;color:var(--soft)}
+th:first-child,td:first-child{text-align:left}tr:last-child td{border:none}
+tr.green{background:#eaf9f4;color:#056d5f;font-weight:bold}
+.stats-region{margin-top:16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:13px}
+.grid>div{padding:16px 18px;border-radius:11px;background:#f5f8fb}
+.grid p{margin-top:5px;color:#49657a;font-size:14px}
+details{margin-top:13px}summary{cursor:pointer;font-size:14px;font-weight:600}details p{margin-top:9px;line-height:1.8;font-size:14px}
+code{overflow-wrap:anywhere}
+@media(max-width:860px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:12px 14px}.card b{font-size:23px}.grid{grid-template-columns:1fr}}
+@media(max-width:550px){header{padding:24px 14px 62px}main{padding:0 10px}article{padding:15px 13px}h2{font-size:18px}.stats{gap:7px}.card{font-size:13px}.card small{font-size:12px}#jump{margin-top:7px}.text{grid-template-columns:1fr;gap:2px}.cap{max-width:calc(100vw - 50px)}.cap b{font-size:13px}.cap{gap:5px}.controls>*{max-width:100%}#page,#method{flex-grow:1}select{font-size:14px}}
+</style>
+<header>
+<strong>变色龙　/　离线测试报告</strong>
+<h1>长段落与中英混排，换文后还差多少像素？</h1>
+<p>60 行独立原文，2,770 个字符。四种正文样式，100%、125%、150% 三档显示缩放。</p>
+</header>
+<main>
+<div class="stats">
+<div class="card">原文 OCR 全行正确<b id="words"></b><small>严格保留空格与标点</small></div>
+<div class="card">原文重绘达标<b id="proof"></b><small>逐行 RGB 一致率 ≥ 99%</small></div>
+<div class="card">逐行固定换文达标<b id="paired"></b><small>首测与修复复测</small></div>
+<div class="card">按原文字数读取 TXT<b id="limited"></b><small id="minimum"></small></div>
+</div>
+<article>
+<div class="row between"><h2>对比实际像素</h2><div class="tools" id="jump">
+<button data-pick="night-100 1">数字标点</button><button data-pick="work-150 3">英文空格</button>
+<button data-pick="muted-125 2">灰色正文</button><button data-pick="paper-150 1">长段落</button></div></div>
+<div class="row controls">
+<select id="page" aria-label="页面"></select><select id="which" aria-label="行号"></select>
+<button id="prev" aria-label="上一行">‹</button><button id="next" aria-label="下一行">›</button>
+<select id="method" aria-label="核对路径">
+<option value="source_limits">按识别字数 + TXT</option>
+<option value="auto">逐行固定文字</option><option value="flow">连续 TXT</option>
+<option value="paragraphs">TXT 保留段落</option><option value="proof">重绘原文</option>
+<option value="match">逐行固定 · 原样匹配</option><option value="forced">诊断 · 全部强制启用</option>
+</select>
+</div>
+<div class="row between controls">
+<div class="tools" id="zoom"></div>
+<div class="tools"><label><input id="mark" type="checkbox"> 标红差异</label><label><input id="all" type="checkbox"> 展开整页</label></div>
+</div>
+<div id="board" class="scroll"></div>
+<div id="texts" class="text"></div>
+<p id="hint"></p>
+</article>
+<article>
+<div class="row between"><h2>首测与复测明细</h2><select id="scope" aria-label="统计范围"></select></div>
+<p class="muted" id="totals"></p>
+<div class="scroll stats-region">
+<table><thead><tr><th>测试路径</th><th>文案完整落行</th><th>逐行 ≥ 99%</th><th>总像素一致率</th><th>最低行</th><th>差异 / 并集像素</th></tr></thead><tbody id="summary"></tbody></table>
+</div>
+<p class="lead" id="detail"></p>
+<div class="grid">
+<div><h3 id="naturalTitle"></h3><p id="naturalBody"></p></div>
+<div><h3>怎样复现按原文字数换文？</h3><p>在原图识别完成后按各行识别字数设置上限，再以保留段落方式读入按行准备的 TXT。本组参考文本与原文逐行等长，右侧预留了足够的空白。更窄的选区或不等长段落仍可能换行。</p></div>
+</div>
+</article>
+<article>
+<h2>样本、隔离流程与测试边界</h2>
+<div class="grid">
+<div><h3>01　先冻结原图与答案</h3><p>用本机无头 Edge 从自写 HTML 独立生成 12 张原图和 12 张目标图。页面包括雅黑与宋体长句、办公文档、灰色次要信息和深色技术段落。首轮为盲测，修复后复用同一批输入做回归复测。</p></div>
+<div><h3>02　识别和换文分开</h3><p>每张图都在新的临时目录内运行。Rust 先收到一张原图，完成 OCR、字体拟合、自动审阅和重绘，再发出就绪信号。此后 Python 才通过标准输入提供新文案。原文答案、目标图和 CSS 信息均留在测量端。</p></div>
+<div><h3>03　新开关单独实测</h3><p>复测在收到 TXT 之前另存一份识别结果，并从识别文字计算各行上限。在这一路径中不设置固定文案。逐行固定、连续阅读和保留段落的旧测量口径保持不变。所有结果都经过实际渲染。</p></div>
+<div><h3>04　逐像素与逐字分别计分</h3><p>按预先固定的页面行高分区，包含首尾留白和整行宽度。任一 RGB 通道不等就计差异。分母为两图非背景像素的并集。默认审阅保留的原图像素也参与换文核验。回读使用输出图本身，另列严格结果和仅去空白的结果。</p></div>
+</div>
+<details><summary>修复记录与输入校验</summary>
+<p>首测有一处半角时间冒号被识别成全角。现在只在数字两侧字体、色表和间距给出一致证据，且原文重绘实际改善时接受窄标点。另有一条 150% 的文本，两个字体的空格宽度在取整后打成平手，导致换词后后半行偏移四分之一像素。复测采用同色同字号的拉丁字体辅助判断。</p>
+<p>这批样本检验已安装字体和纯色背景的静态正文。未采集用户内容，也未覆盖实际应用窗口的滚动、混合图片背景、未安装字体或任意 TXT 的全部情况。</p>
+<p id="hash"></p></details>
+</article>
+</main>
+<script>
+const data=__PAYLOAD__;
+const $=k=>document.getElementById(k),before=data.before,after=data.now,pages=data.pages;
+const groupName={paper:"长段落",work:"办公混排",muted:"浅灰信息",night:"深色正文"};
+const digits=n=>n.toLocaleString('zh-CN'),ratio=n=>(100*n).toFixed(4)+'%';
+const selection=k=>$(k).options[$(k).selectedIndex].text;
+let page=pages.findIndex(p=>p.id==='night-100'),row=0,zoom=1,revision=0;
+for(const [id,key]of [['words','ocr_exact'],['proof','proof'],['paired','auto']]){
+ const n=block=>id==='words'?block[key]:block[key].above_or_equal_99;
+ $(id).textContent=n(before.summary)+' → '+n(after.summary);
+}
+$('limited').textContent=ratio(after.summary.source_limits.exact);
+$('minimum').textContent='最低一行 '+ratio(after.summary.source_limits.minimum);
+function choice(el,value,title){const opt=document.createElement('option');opt.value=value;opt.textContent=title;el.appendChild(opt)}
+pages.forEach((p,i)=>choice($('page'),i,groupName[p.group]+' · '+p.scale*100+'%'));
+for(let i=0;i<5;i++)choice($('which'),i,'第 '+(i+1)+' 行');
+choice($('scope'),'all','全部 60 行');
+for(const group of Object.keys(groupName))choice($('scope'),'group:'+group,groupName[group]+' · 15 行');
+for(const scale of [1,1.25,1.5])choice($('scope'),'scale:'+scale,'显示缩放 '+scale*100+'% · 20 行');
+$('hash').textContent='Edge '+after.edge+'　输入清单 SHA-256　'+after.manifest_sha256;
+$('naturalTitle').textContent='自然分页与固定参考的差别';
+const missedByGroup=Object.entries(after.by_group).map(([key,g])=>[groupName[key],g.rows-g.assigned.paragraphs]).filter(x=>x[1]).map(([name,count])=>name+' '+count+' 行');
+const punctuation=after.cases.flatMap(c=>c.rows).filter(r=>!r.assigned.paragraphs&&r.pixels.paragraphs.different*100<=r.pixels.paragraphs.ink);
+$('naturalBody').textContent='保留段落时，'+after.summary.assigned.paragraphs+' 行完整落位。'+
+ (missedByGroup.length?'断行不同的样本有 '+missedByGroup.join('、')+'。相同字符数的中文可能占用更宽的空间。':'')+
+ (punctuation.length?'有 '+punctuation.length+' 行文案未完全落位但像素仍达标。像素分数应与文案核对结果一起看。':'');
+const cache=new Map();
+async function load(id){
+ if(!cache.has(id)){
+  const image=new Image();image.src=data.images[id];cache.set(id,image.decode().then(()=>image));
+ }
+ return cache.get(id);
+}
+function puts(parent,tag,label,cls){
+ const node=document.createElement(tag);node.textContent=label;if(cls)node.className=cls;parent.appendChild(node);return node
+}
+function calc(rows,stage){
+ let ink=0,bad=0;
+ for(const r of rows){ink+=r.pixels[stage].ink;bad+=r.pixels[stage].different}
+ return {ink,bad,exact:1-bad/Math.max(1,ink)}
+}
+function note(label,value){
+ puts($('texts'),'span',label);puts($('texts'),'p',value);
+}
+async function draw(){
+ const token=++revision,p=pages[page],v=$('method').value,proof=v==='proof',all=$('all').checked;
+ $('page').value=page;$('which').value=row;
+ for(const b of $('zoom').children)b.setAttribute('aria-pressed',Number(b.value)===zoom);
+ const first=before.cases[page].rows,final=after.cases[page].rows,selected=final[row];
+ const start=all?0:p.bands[row],end=all?p.bands.at(-1):p.bands[row+1];
+ const list=proof?[['source','Edge 原图'],['first_proof','首测 · 原文重绘',first,'proof'],['final_proof','复测 · 原文重绘',final,'proof']]:
+ [['source','Edge 原图'],['target','Edge 独立目标图']];
+ if(!proof){
+  if(v!=='source_limits')list.push(['first_'+v,'首测 · '+selection('method'),first,v]);
+  else list.push(['first_auto','首测 · 逐行固定文字（对照）',first,'auto']);
+  list.push(['final_'+v,'复测 · '+selection('method'),final,v]);
+ }
+ const pictures=await Promise.all(list.map(x=>load(p.pictures[x[0]])));if(token!==revision)return;
+ const holder=$('board');holder.replaceChildren();
+ const width=pictures[0].width,h=end-start;
+ const raw=document.createElement('canvas');raw.width=width;raw.height=h;const g=raw.getContext('2d',{willReadFrequently:true});
+ function read(img){
+  g.drawImage(img,0,start,width,h,0,0,width,h);return g.getImageData(0,0,width,h)
+ }
+ const expected=read(pictures[proof?0:1]);
+ const box=zoom===0?Math.min(width,holder.clientWidth):width*zoom;
+ for(let i=0;i<list.length;i++){
+  const [,label,rows,method]=list[i],strip=document.createElement('section');strip.className='strip';
+  strip.style.backgroundColor='rgb('+p.paper.join(',')+')';
+  const head=document.createElement('div');head.className='cap';puts(head,'b',label);
+  const bitmap=read(pictures[i]);
+  if(rows){
+   const stat=calc(all?rows:[rows[row]],method);
+   puts(head,'em',ratio(stat.exact),stat.exact<.99?'low':'');
+   puts(head,'span',digits(stat.bad)+' / '+digits(stat.ink)+' 个像素有差异');
+   if($('mark').checked){
+    const a=bitmap.data,b=expected.data;
+    for(let j=0;j<a.length;j+=4)if(a[j]!==b[j]||a[j+1]!==b[j+1]||a[j+2]!==b[j+2]){
+     a[j]=246;a[j+1]=40;a[j+2]=76;
+    }
+   }
+  }else{puts(head,'span',width+' × '+h+' px')}
+  strip.appendChild(head);g.putImageData(bitmap,0,0);
+  const canvas=document.createElement('canvas');canvas.width=box;canvas.height=Math.round(h*box/width);
+  const ctx=canvas.getContext('2d');ctx.imageSmoothingEnabled=zoom===0;ctx.drawImage(raw,0,0,canvas.width,canvas.height);
+  strip.appendChild(canvas);holder.appendChild(strip)
+ }
+ $('texts').replaceChildren();
+ note('原文答案',selected.source);note('首测 OCR',first[row].ocr);note('复测 OCR',selected.ocr);
+ if(!proof){
+  note('目标 TXT',selected.target);
+  if(['flow','paragraphs','source_limits'].includes(v))note('实际分配',p.layouts[v][row]??'无对应行');
+  if(['auto','source_limits'].includes(v))note('固定换文图回读',selected.readback)
+ }
+ $('hint').textContent='第 '+(row+1)+' 行　原文与目标各 '+p.rows[row].letters+' 字符，读取上限 '+p.limits[row]+'。'+
+ (v==='source_limits'?'首测没有此开关，固定文字结果仅供横向比较。':'')+
+ (zoom===0?'适宽只改变预览尺寸，像素统计使用原始图。':'横向滚动可查看整行，放大显示原始像素。')
+}
+function redraw(){draw().catch(err=>{$('hint').textContent='展示图像失败 '+err.message})}
+function move(n){const k=(page*5+row+n+60)%60;page=Math.floor(k/5);row=k%5;redraw()}
+$('page').onchange=()=>{page=Number($('page').value);redraw()};
+$('which').onchange=()=>{row=Number($('which').value);redraw()};
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+for(const n of [0,1,2,3,4]){const b=puts($('zoom'),'button',n?n+'×':'适宽');b.value=n;b.onclick=()=>{zoom=n;redraw()}}
+for(const b of $('jump').children)b.onclick=()=>{const [key,i]=b.dataset.pick.split(' ');page=pages.findIndex(p=>p.id===key);row=Number(i)-1;redraw()};
+for(const control of ['method','mark','all'])$(control).onchange=redraw;
+function summarize(){
+ const [type,k]=$('scope').value.split(':');
+ const group=report=>type==='all'?report.summary:report['by_'+type][k];
+ const a=group(before),b=group(after),t=$('summary');t.replaceChildren();
+ $('totals').textContent='严格 OCR　'+a.ocr_exact+' → '+b.ocr_exact+' / '+b.rows+' 行　·　自动启用　'+a.enabled+' → '+b.enabled+' 行';
+ for(const [s,m,label] of [[a,'proof','首测 · 原文重绘'],[b,'proof','复测 · 原文重绘'],[a,'auto','首测 · 逐行固定文字'],[b,'auto','复测 · 逐行固定文字'],[a,'flow','首测 · 连续 TXT'],[b,'flow','复测 · 连续 TXT'],[a,'paragraphs','首测 · TXT 保留段落'],[b,'paragraphs','复测 · TXT 保留段落'],[b,'source_limits','复测 · 按原文字数 + TXT']]){
+  const v=s[m],tr=document.createElement('tr');if(m==='source_limits')tr.className='green';
+  for(const value of [label,m==='proof'?'—':s.assigned[m]+' / '+s.rows,v.above_or_equal_99+' / '+s.rows,ratio(v.exact),ratio(v.minimum),digits(v.different)+' / '+digits(v.ink)])puts(tr,'td',value);
+  t.appendChild(tr)
+ }
+ const x=b.source_limits;
+ $('detail').textContent='按原文字数 + TXT 的输出与逐行固定结果在 '+data.same_output+' / '+pages.length+' 张整图上完全相同。所选分组中，目标要求改变 '+digits(x.source_changes)+' 个像素，实际改对 '+digits(x.correct_changes)+' 个。换文图再次 OCR，含空白逐字正确 '+b.readback_exact+' / '+b.rows+' 行，只忽略空白后为 '+b.readback_without_spaces+' / '+b.rows+' 行。'
+}
+$('scope').onchange=summarize;
+summarize();redraw();
+window.addEventListener('resize',()=>{if(!zoom)redraw()});
+</script></html>

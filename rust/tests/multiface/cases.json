@@ -1,0 +1,373 @@
+{
+  "groups": {
+    "mixed": {
+      "text": [
+        "需求进度 Release 已发布",
+        "系统配置 Python 运行正常",
+        "任务名称 Project 版本记录",
+        "资料库 Network 导出数据",
+        "申请类型 Workflows 已归档",
+        "状态 Desktop 已保存 Public",
+        "已同步到 Windows 系统",
+        "下载中心 2026 最新消息"
+      ],
+      "replace": [
+        "进度回顾 Balance 已完成",
+        "性能分析 Export 文件处理",
+        "最新计划 Product 工作总结",
+        "测试组 Channel 清单确认",
+        "操作记录 Downloads 已打开",
+        "进度 Library 已更新 Server",
+        "已传送到 Android 设备",
+        "消息中心 1798 活动安排"
+      ],
+      "spans": [
+        [
+          [
+            "需求进度 ",
+            "进度回顾 ",
+            ""
+          ],
+          [
+            "Release",
+            "Balance",
+            "font-family:Arial;color:#226CCE;"
+          ],
+          [
+            " 已发布",
+            " 已完成",
+            ""
+          ]
+        ],
+        [
+          [
+            "系统配置 ",
+            "性能分析 ",
+            "font-weight:700"
+          ],
+          [
+            "Python",
+            "Export",
+            "font-family:Consolas;color:#196A32;"
+          ],
+          [
+            " 运行正常",
+            " 文件处理",
+            ""
+          ]
+        ],
+        [
+          [
+            "任务名称 ",
+            "最新计划 ",
+            ""
+          ],
+          [
+            "Project",
+            "Product",
+            "font-family:Segoe UI;font-weight:700;"
+          ],
+          [
+            " 版本记录",
+            " 工作总结",
+            ""
+          ]
+        ],
+        [
+          [
+            "资料库 ",
+            "测试组 ",
+            ""
+          ],
+          [
+            "Network",
+            "Channel",
+            "font:700 13px Arial;color:#1A68B4"
+          ],
+          [
+            " 导出数据",
+            " 清单确认",
+            ""
+          ]
+        ],
+        [
+          [
+            "申请类型 ",
+            "操作记录 ",
+            "font-family:SimSun;"
+          ],
+          [
+            "Workflows",
+            "Downloads",
+            "font:400 19px Calibri;color:#168562"
+          ],
+          [
+            " 已归档",
+            " 已打开",
+            ""
+          ]
+        ],
+        [
+          [
+            "状态 ",
+            "进度 ",
+            ""
+          ],
+          [
+            "Desktop",
+            "Library",
+            "font-family:Verdana"
+          ],
+          [
+            " 已保存 ",
+            " 已更新 ",
+            ""
+          ],
+          [
+            "Public",
+            "Server",
+            "font:400 14px Georgia;color:#AD5149;"
+          ]
+        ],
+        [
+          [
+            "已同步到 ",
+            "已传送到 ",
+            ""
+          ],
+          [
+            "Windows",
+            "Android",
+            "font-family:Times New Roman;color:#9A4F1B;"
+          ],
+          [
+            " 系统",
+            " 设备",
+            ""
+          ]
+        ],
+        [
+          [
+            "下载中心 ",
+            "消息中心 ",
+            ""
+          ],
+          [
+            "2026",
+            "1798",
+            "font:700 17px Arial;"
+          ],
+          [
+            " 最新消息",
+            " 活动安排",
+            "color:#70737B"
+          ]
+        ]
+      ]
+    },
+    "latin": {
+      "text": [
+        "Project Archive",
+        "Monthly Report",
+        "Client Settings",
+        "Shipments Today",
+        "Release Notes",
+        "Annual Report",
+        "Review Schedule",
+        "Active Files"
+      ],
+      "replace": [
+        "Product Summary",
+        "Quarter Manual",
+        "Server Overview",
+        "Forecasts Daily",
+        "Chapter Draft",
+        "Travel Letter",
+        "Submit Planning",
+        "Recent Books"
+      ],
+      "spans": [
+        [
+          [
+            "Project ",
+            "Product ",
+            "font-family:Arial"
+          ],
+          [
+            "Archive",
+            "Summary",
+            "font-family:Georgia;color:#1A68B4"
+          ]
+        ],
+        [
+          [
+            "Monthly ",
+            "Quarter ",
+            "font-weight:700;"
+          ],
+          [
+            "Report",
+            "Manual",
+            "font-family:Times New Roman;color:#226CCE;"
+          ]
+        ],
+        [
+          [
+            "Client ",
+            "Server ",
+            "font:700 18px Calibri;color:#176C35"
+          ],
+          [
+            "Settings",
+            "Overview",
+            "font-family:Arial;"
+          ]
+        ],
+        [
+          [
+            "Shipments ",
+            "Forecasts ",
+            "font-family:Segoe UI;"
+          ],
+          [
+            "Today",
+            "Daily",
+            "font:400 13px Tahoma;color:#A94718;"
+          ]
+        ],
+        [
+          [
+            "Release ",
+            "Chapter ",
+            "font-family:Arial;"
+          ],
+          [
+            "Notes",
+            "Draft",
+            "font-family:Consolas;"
+          ]
+        ],
+        [
+          [
+            "Annual ",
+            "Travel ",
+            "font-family:Georgia;"
+          ],
+          [
+            "Report",
+            "Letter",
+            "font:700 17px Arial;"
+          ]
+        ],
+        [
+          [
+            "Review ",
+            "Submit ",
+            "font-family:Times New Roman;"
+          ],
+          [
+            "Schedule",
+            "Planning",
+            "font-weight:700;color:#1A68B4;"
+          ]
+        ],
+        [
+          [
+            "Active ",
+            "Recent ",
+            "font:400 19px Arial;"
+          ],
+          [
+            "Files",
+            "Books",
+            "font:700 14px Verdana;color:#143D75;"
+          ]
+        ]
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "office",
+      "scale": 1,
+      "group": "mixed",
+      "size": 15,
+      "family": "Microsoft YaHei",
+      "opacity": 1.0
+    },
+    {
+      "id": "board",
+      "scale": 1,
+      "group": "mixed",
+      "size": 17,
+      "family": "Microsoft YaHei",
+      "opacity": 1.0
+    },
+    {
+      "id": "headline",
+      "scale": 1,
+      "group": "mixed",
+      "size": 20,
+      "family": "Microsoft YaHei",
+      "opacity": 1.0
+    },
+    {
+      "id": "windows",
+      "scale": 1.0625,
+      "group": "mixed",
+      "size": 16,
+      "family": "Segoe UI, Microsoft YaHei",
+      "opacity": 1.0
+    },
+    {
+      "id": "latin",
+      "scale": 1,
+      "group": "latin",
+      "size": 16,
+      "family": "Segoe UI",
+      "opacity": 1.0
+    },
+    {
+      "id": "zoom",
+      "scale": 1.0625,
+      "group": "latin",
+      "size": 17,
+      "family": "Arial, Microsoft YaHei",
+      "opacity": 1.0
+    },
+    {
+      "id": "opacity",
+      "scale": 1,
+      "group": "mixed",
+      "size": 15,
+      "family": "Microsoft YaHei",
+      "opacity": 0.76
+    },
+    {
+      "id": "gray",
+      "scale": 1,
+      "group": "latin",
+      "size": 17,
+      "family": "Arial",
+      "opacity": 0.76
+    }
+  ],
+  "checksums": {
+    "office.png": "ce06e3e151cb2accadc1a6cea179fede6502c5c032b5d25512c9124293eb5d99",
+    "office.target.png": "eeb58327eb68a27e6bcd1ac65e401f60221231113385a4b6c57c809bb87f513a",
+    "board.png": "bf4425b21a2fc37b6df581c579df92651ab87bceb60f9265f937b6dcfac66f0b",
+    "board.target.png": "363783023336c01552664a6e31bcb618ad6b93ae4cdd6890c3c2d0827c1f9eb7",
+    "headline.png": "73b2a238cb4ea0cb8a6c247ad6ace5363abed0965f8ddd4ec2fecb28d10a2064",
+    "headline.target.png": "efb540408de0fb0160adcdbcbce285e2f2f721cd49e55a313557644c28793f6c",
+    "windows.png": "cfa219901fb975b68a16469add702e7593431ba2a9ac9849f73812d2f632ecd1",
+    "windows.target.png": "833b7b8c7581a01ecf5cf3d542d20bb814d4488d325c5e9716e494d3cdbc1425",
+    "latin.png": "70f94ed00874a36a48d8f51c59979aa9c05634d1914094e3018f5ddc0bdf4bbf",
+    "latin.target.png": "a06be61fb3cb01ec78a39f55ca82479849f54fd9f0c2be70e1eb1807daae85fb",
+    "zoom.png": "e525208e9defb2b615f790e7e845f8a5262c78be53ccaa71fcf61752e5cb1f2c",
+    "zoom.target.png": "97aa8b7645ac95e65f556814b0204ef7968b05cc7f66c31ec1df9f3a61d7c1c0",
+    "opacity.png": "72916f278a809c09d13baead3ea8f2660b86d82c2328714bf13e84fce9de3166",
+    "opacity.target.png": "39df1ddbf42e358e3be1700c6607d2234368f2a1ad322972e792a378a16620a2",
+    "gray.png": "c91eff55e07d5a8ad41a24ff4c6b40ca8de7d4831be2ab604bb4af46bfc21983",
+    "gray.target.png": "f5f091b8d7a0c0312fc22dc5682d56f26cf7e7b9e3018ac2d8f67908d675690d"
+  }
+}
