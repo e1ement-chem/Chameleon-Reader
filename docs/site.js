@@ -7,7 +7,7 @@ const narrow = matchMedia("(max-width: 760px)");
 const text = (cn, en) => english ? en : cn;
 if (english) {
   document.documentElement.lang = "en";
-  document.title = "Chameleon Reader · Pick a spot. Read right there.";
+  document.title = "Chameleon Reader · Pick a spot. Read a novel.";
   document.querySelector('meta[name="description"]').content = "An open-source Windows reader that fits your book into the layout of a page, with a floating window and font sampling.";
   for (const node of document.querySelectorAll("[data-en]")) node.textContent = node.dataset.en;
   locale.lang = "zh-CN";
@@ -79,7 +79,7 @@ async function compare(choice) {
   before.alt = label + text(" 原文", " before reading");
   after.alt = label + text(" 覆盖效果", " with book text");
   reveal(0);
-  if (document.activeElement !== slider) glide(100, 1800, 950);
+  if (document.activeElement !== slider) glide(100, 1300, 650);
 }
 for (const button of samples) button.onclick = () => compare(button);
 compare(params.get("demo") === "document" ? samples[1] : samples[0]);
@@ -164,3 +164,115 @@ zoom.onclose = () => {
   origin.style.height = "";
   origin.querySelector(".expand").focus({ preventScroll: true });
 };
+
+// A feature link from either README opens the same explanation as the question mark.
+const catalog = document.querySelector(".feature-list");
+const search = document.querySelector("#find-feature");
+search.placeholder = text("查找功能", "Find a feature");
+search.setAttribute("aria-label", search.placeholder);
+const emptyList = document.createElement("p");
+emptyList.className = "no-match";
+emptyList.setAttribute("role", "status");
+emptyList.hidden = true;
+emptyList.textContent = text("没有找到相关功能，试试其他关键词。", "No matches. Try a different keyword.");
+catalog.append(emptyList);
+const groups = Array.from(catalog.querySelectorAll(".feature-group"), group => ({
+  group,
+  items: Array.from(group.querySelectorAll("li"), item => ({
+    item,
+    keywords: [group.querySelector("h3").textContent, item.querySelector("span").textContent].join(" ").toLowerCase()
+  }))
+}));
+function filterCatalog() {
+  hideHelp();
+  const terms = search.value.trim().toLowerCase().split(/\s+/);
+  let matches = 0;
+  for (const { group, items } of groups) {
+    const previous = matches;
+    for (const { item, keywords } of items) {
+      item.hidden = !terms.every(term => keywords.includes(term));
+      if (!item.hidden) matches++;
+    }
+    group.hidden = matches === previous;
+  }
+  emptyList.hidden = matches > 0;
+}
+search.addEventListener("input", filterCatalog);
+let openHelp;
+let pinned = false;
+let closeTimer;
+
+function placeHelp() {
+  if (!openHelp) return;
+  const icon = openHelp.querySelector(".help-icon").getBoundingClientRect();
+  const row = openHelp.parentElement.getBoundingClientRect();
+  const tip = openHelp.nextElementSibling;
+  const width = tip.offsetWidth;
+  const left = Math.max(16, Math.min(icon.left + icon.width / 2 - width / 2, document.documentElement.clientWidth - width - 16));
+  const above = row.top - tip.offsetHeight - 8;
+  tip.style.left = left - row.left + "px";
+  tip.style.top = (above > document.querySelector("header").offsetHeight ? above : row.bottom + 8) - row.top + "px";
+}
+
+function hideHelp() {
+  clearTimeout(closeTimer);
+  if (!openHelp) return;
+  openHelp.nextElementSibling.hidden = true;
+  openHelp.classList.remove("active");
+  openHelp = null;
+  pinned = false;
+}
+
+function showHelp(button, pin = false) {
+  clearTimeout(closeTimer);
+  if (openHelp !== button) hideHelp();
+  openHelp = button;
+  pinned = pin || pinned;
+  button.nextElementSibling.hidden = false;
+  button.classList.add("active");
+  placeHelp();
+}
+
+for (const button of catalog.querySelectorAll("button")) {
+  button.addEventListener("pointerenter", event => {
+    if (event.pointerType === "mouse" && !pinned) showHelp(button);
+  });
+  button.nextElementSibling.addEventListener("pointerenter", () => clearTimeout(closeTimer));
+  for (const element of [button, button.nextElementSibling]) {
+    element.addEventListener("pointerleave", () => {
+      if (openHelp === button && !pinned && !button.matches(":focus-visible")) {
+        closeTimer = setTimeout(hideHelp, 160);
+      }
+    });
+  }
+  button.addEventListener("focus", () => {
+    if (button.matches(":focus-visible")) showHelp(button);
+  });
+  button.addEventListener("blur", () => {
+    if (openHelp === button) hideHelp();
+  });
+  button.onclick = () => openHelp === button && pinned ? hideHelp() : showHelp(button, true);
+}
+document.addEventListener("pointerdown", event => {
+  if (openHelp && !openHelp.parentElement.contains(event.target)) hideHelp();
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") hideHelp();
+});
+window.addEventListener("resize", placeHelp);
+function openLinkedHelp() {
+  hideHelp();
+  const item = document.getElementById(location.hash.slice(1));
+  if (!item || !catalog.contains(item)) return;
+  const button = item.querySelector("button");
+  if (!button) return;
+  if (search.value) {
+    search.value = "";
+    filterCatalog();
+  }
+  item.scrollIntoView({block: "center", behavior: "instant"});
+  button.focus({preventScroll: true});
+  showHelp(button, true);
+}
+window.addEventListener("hashchange", openLinkedHelp);
+if (location.hash.startsWith("#feature-")) window.addEventListener("load", openLinkedHelp);

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>变色龙阅读器 · 框选一段文字，原地读你的书</title>
+  <title>变色龙阅读器 · 框选一段文字，原地读小说</title>
   <meta name="description" content="一款 Windows 开源阅读器。在网页和文档里沿用原有排版阅读，或拖出可采样字体的自由阅读窗。支持 TXT、EPUB 和 So Novel。">
   <link rel="icon" href="assets/logo.png">
   <meta name="theme-color" content="#fbfcf8">
@@ -27,7 +27,7 @@
       <a class="brand" href="#top"><img width="40" height="40" src="assets/logo.png" alt=""><span data-en="Chameleon">变色龙阅读器</span></a>
       <div class="links">
         <a href="#features" data-en="Examples">实测演示</a>
-        <a href="#guide" data-en="Get started">快速上手</a>
+        <a href="#guide" data-en="Features">功能一览</a>
         <a href="#faq" data-en="FAQ">常见问题</a>
       </div>
       <div class="actions">
@@ -42,25 +42,25 @@
       <div class="wrap hero">
         <div class="copy">
           <a class="version" href="https://github.com/e1ement-chem/Chameleon-Reader/releases/latest"><b>v1.0.1</b> <span data-en="Free &amp; open source">免费开源</span><svg><use href="#chevron"/></svg></a>
-          <h1><span data-en="Pick a spot.">框选一段文字，</span><br><em data-en="Read right there.">原地读你的书。</em></h1>
+          <h1><span data-en="Pick a spot.">框选一段文字，</span><br><em data-en="Read a novel.">原地读小说。</em></h1>
           <p data-en="Read your book in the type and layout of a document or web page. Close the overlay and the original text is still there.">沿用网页或文档的字体、颜色和排版，读你喜欢的小说。关掉阅读层，原文就在眼前。</p>
           <div class="downloads">
             <a class="button" href="https://github.com/e1ement-chem/Chameleon-Reader/releases/download/v1.0.1/Chameleon-Reader-1.0.1-Windows-x64-Setup.exe"><svg><use href="#windows"/></svg><span data-en="Get for Windows">下载 Windows 版</span></a>
             <a class="button secondary" href="https://github.com/e1ement-chem/Chameleon-Reader/releases/download/v1.0.1/Chameleon-1.0-Windows-x64.zip"><svg><use href="#download"/></svg><span data-en="Portable ZIP">便携版</span></a>
           </div>
-          <div class="metadata"><span>Windows 10 / 11 · x64</span><a href="#guide" data-en="Getting started">使用指南</a></div>
+          <div class="metadata"><span>Windows 10 / 11 · x64</span><a href="#guide" data-en="Features">功能一览</a></div>
         </div>
         <div class="preview-slot">
           <div class="preview">
             <div class="samples">
-              <button type="button" data-case="readme" aria-pressed="true"><svg><use href="#github"/></svg>GitHub README</button>
-              <button type="button" data-case="document" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5ZM9 11h6m-6 5h4"/></svg><span data-en="Word report">Word 周报</span></button>
+              <button type="button" data-case="readme" aria-pressed="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span data-en="Web page">网页</span></button>
+              <button type="button" data-case="document" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5ZM9 11h6m-6 5h4"/></svg><span data-en="Document">文档</span></button>
               <button class="expand" type="button" aria-label="放大对比" aria-haspopup="dialog"><svg><use href="#enlarge"/></svg></button>
             </div>
             <div class="lines">
               <div class="photos">
-                <img id="original" width="1007" height="664" src="assets/readme-before.webp" alt="GitHub README 原文" fetchpriority="high">
-                <img id="replacement" width="1007" height="664" src="assets/readme.webp" alt="选区换成小说《夜航》" fetchpriority="high">
+                <img id="original" width="1007" height="664" src="assets/readme-before.webp" alt="网页原文" fetchpriority="high">
+                <img id="replacement" width="1007" height="664" src="assets/readme.webp" alt="网页原位换文" fetchpriority="high">
               </div>
               <div class="divider" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/></svg></span></div>
               <input id="compare" type="range" min="0" max="100" value="0" aria-label="阅读效果占比">
@@ -80,10 +80,10 @@
       <div class="gallery">
         <div class="choices">
           <button type="button" aria-pressed="true" data-demo="document" data-animated>
-            <strong data-en="Word report">Word 周报</strong><span data-en="Two typefaces and five sizes in one selection. Keep the page header above the story.">同一选区，两种字体、五档字号。绿色小标题与宋体正文分别换文，页眉保持不动。</span>
+            <strong data-en="Document">文档</strong><span data-en="Keep the page header while matching the distinct styles of headings and body text.">只替换选区内的文字，分别沿用标题和正文的样式，保留页眉。</span>
           </button>
           <button type="button" aria-pressed="false" data-demo="readme" data-animated>
-            <strong>GitHub README</strong><span data-en="Watch the headings, bold labels and underlined text as nine lines from this project’s README become a story.">把项目介绍换成《夜航》。两行大标题、四个粗体词头和底部的蓝色下划线都留在原位。</span>
+            <strong data-en="Web page">网页</strong><span data-en="Keep list markers, bold labels and underlined links in place.">沿用列表里的粗体和下划线，保留原有编号和图标。</span>
           </button>
           <button type="button" aria-pressed="false" data-demo="free" data-animated>
             <strong data-en="Font sampling">自由模仿模式</strong><span data-en="Sample a bold blue heading and then a SimSun paragraph. The floating reader reflows the same passage twice.">先采样蓝色粗体标题，再采样宋体正文，看浮窗里的同一段书如何变换字体和换行。</span>
@@ -97,7 +97,7 @@
         </div>
         <div class="stage-slot">
           <figure class="stage">
-            <div class="frame"><img id="demo" src="assets/document.webp" width="1088" height="612" loading="lazy" alt="Word 周报换文演示"></div>
+            <div class="frame"><img id="demo" src="assets/document.webp" width="1088" height="612" loading="lazy" alt="文档换文演示"></div>
             <figcaption>
               <span id="caption"></span>
               <button type="button" id="play" hidden aria-label="显示静态效果"><svg viewBox="0 0 24 24"><path/></svg></button>
@@ -111,16 +111,306 @@
       <button type="button" class="close-zoom" aria-label="关闭" autofocus><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
       <div class="enlarged"></div>
     </dialog>
-    <div class="start">
-      <section id="guide" class="wrap">
-        <h2 data-en="Your first page">从第一段开始</h2>
-        <ol>
-          <li><b>01</b><h3 data-en="Choose a book">挑一本书</h3><p data-en="Open the bookshelf and try the included Journey to the West. Click a line in the text to set your starting point.">打开书架，用内置的《西游记》试读。点一下正文，就从那句话开始。</p></li>
-          <li><b>02</b><h3 data-en="Select a paragraph">框一段正文</h3><p data-en="In a browser or document, press Ctrl + Alt + S and drag over a paragraph. Start with a plain background.">打开网页或文档，按 Ctrl + Alt + S 框选一段文字。第一次建议选背景简单的区域。</p></li>
-          <li><b>03</b><h3 data-en="Turn the page">滚动翻页</h3><p data-en="When the progress bar disappears, scroll inside the selection. Open the workbench from the tray to adjust the layout.">识别完成后，在阅读区内滚动翻页。想改排版，点击托盘图标进入工作台。</p></li>
-        </ol>
-      </section>
-    </div>
+    <section class="catalog" id="guide" aria-labelledby="catalog-title">
+      <div class="wrap">
+        <div class="catalog-head">
+          <h2 id="catalog-title" data-en="Features">功能一览</h2>
+          <label class="catalog-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+            <input id="find-feature" type="search" placeholder="查找功能" aria-label="查找功能" aria-controls="feature-list">
+          </label>
+        </div>
+        <div class="feature-list" id="feature-list">
+          <section class="feature-group">
+            <h3 data-en="In-place reading">原位变色</h3>
+            <ul>
+              <li id="feature-select-text">
+                <button type="button" aria-describedby="tip-select-text"><span data-en="Select and read">框选即读</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-select-text" hidden data-en="Choose a book, then press Ctrl + Alt + S and select text. Reading starts in place without changing the original file.">在书架选好书，按 Ctrl + Alt + S 框住一段正文。松手识别后就在原位阅读，原文件不变。</span>
+              </li>
+              <li id="feature-snap">
+                <button type="button" aria-describedby="tip-snap"><span data-en="Smart selection">智能吸附</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-snap" hidden data-en="Scroll to change the suggested area. Hold Ctrl to disable snapping or hold Shift as you release to fine-tune the edges.">滚轮切换候选范围，按住 Ctrl 暂停吸附。拖选时按住 Shift 再松开鼠标，可微调边界。</span>
+              </li>
+              <li><span data-en="Offline OCR">本地文字识别</span></li>
+              <li><span data-en="Progress and cancel">识别进度与取消</span></li>
+              <li><span data-en="Font and color matching">字体与颜色匹配</span></li>
+              <li><span data-en="Bold and underline">粗体与下划线</span></li>
+              <li id="feature-mixed-type">
+                <button type="button" aria-describedby="tip-mixed-type"><span data-en="Mixed Chinese and Latin">中英文混排</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-mixed-type" hidden data-en="Chinese and Latin text can use different fonts within one continuous line.">同一行里的中文和英文可以使用不同字体，连续文字仍按一行排版。</span>
+              </li>
+              <li><span data-en="Text and line spacing">字距与行距还原</span></li>
+              <li id="feature-keep-icons">
+                <button type="button" aria-describedby="tip-keep-icons"><span data-en="Numbers and icons">编号与图标保留</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-keep-icons" hidden data-en="The reader detects list numbers and icons. Mark areas manually in the workbench to keep complex graphics intact.">自动识别列表编号和图标。遇到复杂图形，可在工作台框出需要保留的原图区域。</span>
+              </li>
+            </ul>
+          </section>
+          <section class="feature-group">
+            <h3 data-en="Tracking">自动跟随</h3>
+            <ul>
+              <li id="feature-follow-window">
+                <button type="button" aria-describedby="tip-follow-window"><span data-en="Follow the window">跟随窗口移动</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-follow-window" hidden data-en="The overlay follows its window, hides when you switch away and resumes when you return.">移动原窗口时，阅读区跟着走。切到其他窗口会暂时隐藏，切回后从原进度继续。</span>
+              </li>
+              <li id="feature-follow-scroll">
+                <button type="button" aria-describedby="tip-follow-scroll"><span data-en="Follow page scrolling">跟随页面滚动</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-follow-scroll" hidden data-en="The overlay tries to track text during horizontal or vertical scrolling. Zooming or reflowing the page may require a new selection.">原页面上下或左右滚动时，阅读区会尝试跟随原文。大幅缩放或重新排版后可能需要重新框选。</span>
+              </li>
+              <li id="feature-edge-clip">
+                <button type="button" aria-describedby="tip-edge-clip"><span data-en="Clip at the edges">边缘自动裁切</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-edge-clip" hidden data-en="When part of the selected text scrolls out of view, only the visible portion stays on screen.">原文只滚出一部分时，阅读区只显示还在页面内的部分。</span>
+              </li>
+              <li><span data-en="Hide and resume on switch">切走隐藏，切回续读</span></li>
+              <li><span data-en="Relocate after occlusion">遮挡后重新定位</span></li>
+              <li id="feature-reattach">
+                <button type="button" aria-describedby="tip-reattach"><span data-en="Manual reattachment">手动重吸附</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-reattach" hidden data-en="Use Reattach in the workbench to find the previous selection and keep reading without dragging a new box.">在工作台点「重吸附」，查找之前的选区。找到后直接续读，无需重新拖框。</span>
+              </li>
+            </ul>
+          </section>
+          <section class="feature-group">
+            <h3 data-en="Saved scenes">场景记忆</h3>
+            <ul>
+              <li><span data-en="Save and rename">保存与重命名</span></li>
+              <li><span data-en="Bind to an app window">绑定应用窗口</span></li>
+              <li><span data-en="Before and after previews">原图与换文预览</span></li>
+              <li id="feature-restore-scene">
+                <button type="button" aria-describedby="tip-restore-scene"><span data-en="Restore a scene">一键恢复场景</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-restore-scene" hidden data-en="With no overlay open, return to the app and press Ctrl + Alt + R to restore its most recent scene.">没有阅读框时，回到原应用按 Ctrl + Alt + R，恢复该应用最近的场景。</span>
+              </li>
+              <li id="feature-auto-restore">
+                <button type="button" aria-describedby="tip-auto-restore"><span data-en="Automatic restore">按场景自动恢复</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-auto-restore" hidden data-en="Bind the window, select at least three lines and enable tracking and automatic restore. Minimize the reader and return to the matching layout.">绑定窗口并选够三行，开启窗口跟随和该场景的自动恢复。最小化主窗口后，切回布局匹配的应用即可续读。</span>
+              </li>
+              <li><span data-en="Clear previews and titles">移除预览与窗口标题</span></li>
+            </ul>
+          </section>
+          <section class="feature-group">
+            <h3 data-en="Workbench">工作台</h3>
+            <ul>
+              <li><span data-en="Preview before reading">框选后先调整</span></li>
+              <li><span data-en="Three preview modes">原图、重绘与覆盖对比</span></li>
+              <li id="feature-match-score">
+                <button type="button" aria-describedby="tip-match-score"><span data-en="Sort by match">匹配度排序</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-match-score" hidden data-en="Review low-scoring lines first. The score compares the original and redrawn pixels, not OCR accuracy.">按原文重绘的匹配度排序，优先检查不够像的行。分数衡量字形还原效果，不代表识别正确率。</span>
+              </li>
+              <li><span data-en="Highlight differences">重绘差异标红</span></li>
+              <li><span data-en="Manage lines and spans">逐行与分段管理</span></li>
+              <li><span data-en="Select all or multiple lines">全选与多选</span></li>
+              <li id="feature-regions">
+                <button type="button" aria-describedby="tip-regions"><span data-en="Custom regions and order">手动分区与排序</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-regions" hidden data-en="Draw separate boxes over columns or tables. Drag them into reading order and press Enter to recognize them again.">为表格或多栏文字分别画框，拖动分区调整阅读顺序，再按 Enter 重新识别。</span>
+              </li>
+              <li><span data-en="Preserve selected areas">指定区域保留原图</span></li>
+              <li><span data-en="Correct and refit text">识别纠错与重新匹配</span></li>
+            </ul>
+          </section>
+          <section class="feature-group">
+            <h3 data-en="Inline editing">框内编辑</h3>
+            <ul>
+              <li id="feature-line-length">
+                <button type="button" aria-describedby="tip-line-length"><span data-en="Adjust line length">滚轮调字数</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-line-length" hidden data-en="In inline editing, scroll over a line to change its character count. Click the number to restore automatic fitting.">进入框内调整后，在某行上滚动改变字数。点数字可恢复自动排版。</span>
+              </li>
+              <li><span data-en="Move and resize lines">拖动位置与行宽</span></li>
+              <li><span data-en="Stretch or shrink a span">拉伸或缩短片段</span></li>
+              <li><span data-en="Style selected text">局部加粗与下划线</span></li>
+              <li><span data-en="Split out a span">独立分段</span></li>
+              <li id="feature-keep-text">
+                <button type="button" aria-describedby="tip-keep-text"><span data-en="Keep original text">局部显示原文</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-keep-text" hidden data-en="Keep selected characters or icons without shifting the text that follows.">可只保留选中的字或图标，让后面的文字继续留在原位。</span>
+              </li>
+              <li><span data-en="Unify a line’s style">行内样式统一</span></li>
+              <li id="feature-format-brush">
+                <button type="button" aria-describedby="tip-format-brush"><span data-en="Format brush">批量格式刷</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-format-brush" hidden data-en="In the workbench, click the brush on a source line and then the target lines, or select several lines first.">在工作台点来源行的刷子，再点目标行。也可以先多选几行，一次应用。</span>
+              </li>
+              <li><span data-en="Undo and restore">撤销与还原</span></li>
+            </ul>
+          </section>
+          <section class="feature-group">
+            <h3 data-en="Floating reader">自由模仿</h3>
+            <ul>
+              <li><span data-en="Move and resize">拖动与缩放</span></li>
+              <li><span data-en="Always on top">窗口置顶</span></li>
+              <li id="feature-sampling">
+                <button type="button" aria-describedby="tip-sampling"><span data-en="Sample another window">跨窗口字体采样</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-sampling" hidden data-en="Select a line or two with a consistent style to borrow its font, weight and color. Resampling keeps your reading position.">框选一两行样式相同的文字，把字体、粗细和颜色带到自由窗。重新采样不改变阅读进度。</span>
+              </li>
+              <li id="feature-sample-score">
+                <button type="button" aria-describedby="tip-sample-score"><span data-en="Sample match score">采样匹配度</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-sample-score" hidden data-en="A dimmed score refers to the last sample, before your manual edits.">手动调字后，分数变灰，表示它是上次采样的结果。</span>
+              </li>
+              <li><span data-en="Typeface, size and weight">字体、字号与字重</span></li>
+              <li><span data-en="Spacing and margins">字距、行距与边距</span></li>
+              <li><span data-en="Left, center or right align">左、中、右对齐</span></li>
+              <li id="feature-color-sampling">
+                <button type="button" aria-describedby="tip-color-sampling"><span data-en="Background and contrast">自动取色与字色偏移</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-color-sampling" hidden data-en="Sample the background under the window. Increase the text color offset for clearer contrast.">自动采集窗口下方的背景色。文字不够清楚时，调高字色偏移来增强对比。</span>
+              </li>
+              <li id="feature-opacity">
+                <button type="button" aria-describedby="tip-opacity"><span data-en="Opacity control">不透明度调节</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-opacity" hidden data-en="Scroll over the half-circle icon or drag the slider to set floating window opacity from 20% to 100%.">在半圆图标上滚动或拖动滑块，可在 20% 到 100% 之间调节自由窗的不透明度。</span>
+              </li>
+            </ul>
+          </section>
+          <section class="feature-group">
+            <h3 data-en="Navigation">翻页与工具栏</h3>
+            <ul>
+              <li><span data-en="Page turning">整页翻动</span></li>
+              <li id="feature-line-scroll">
+                <button type="button" aria-describedby="tip-line-scroll"><span data-en="Scroll by line">逐行滚动</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-line-scroll" hidden data-en="In place, all fields on a line move together. The first line’s style cycles to the new bottom line.">原位阅读时，同一行的不同字段一起上移，首行的格式循环到新出现的末行。</span>
+              </li>
+              <li id="feature-one-line">
+                <button type="button" aria-describedby="tip-one-line"><span data-en="Single-line mode">单行阅读</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-one-line" hidden data-en="Read on the topmost usable line in the selection.">只在选区最上方可读的一行显示小说。</span>
+              </li>
+              <li><span data-en="Keep paragraph breaks">保留段落换行</span></li>
+              <li id="feature-wheel">
+                <button type="button" aria-describedby="tip-wheel"><span data-en="Scroll inside to read">框内滚轮翻书</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-wheel" hidden data-en="Scroll inside the overlay to read and outside it to scroll the page. Disable wheel turning to scroll the page in both areas.">默认在阅读框里滚动翻书，在框外滚动原页面。关闭滚轮翻页后，框内也可以滚动原页面。</span>
+              </li>
+              <li><span data-en="Wheel direction and sensitivity">滚轮方向与灵敏度</span></li>
+              <li><span data-en="Chapter and progress jumps">章节切换与进度跳转</span></li>
+              <li id="feature-toolbar">
+                <button type="button" aria-describedby="tip-toolbar"><span data-en="Auto-hide toolbar">工具栏自动收起</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-toolbar" hidden data-en="The toolbar hides after about two seconds of inactivity. Move to the top 10% of the reading area or right-click the text to bring it back.">鼠标静止约两秒后收起。移到阅读区顶部约 10% 的位置，或右键点击正文即可唤回。</span>
+              </li>
+              <li><span data-en="Pin the toolbar">固定工具栏</span></li>
+            </ul>
+          </section>
+          <section class="feature-group">
+            <h3 data-en="Local library">本地书架</h3>
+            <ul>
+              <li id="feature-formats">
+                <button type="button" aria-describedby="tip-formats"><span data-en="TXT, MD, TEXT and EPUB">TXT、MD、TEXT 与 EPUB</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-formats" hidden data-en="Supports unencrypted, text-based EPUBs. The file limit is 128 MiB and extracted EPUB text is limited to 32 MiB.">支持未加密的文字版 EPUB。单个文件最多 128 MiB，EPUB 提取出的正文最多 32 MiB。</span>
+              </li>
+              <li><span data-en="Drag in multiple books">批量拖入书籍</span></li>
+              <li><span data-en="Paste text">粘贴正文</span></li>
+              <li><span data-en="Title, author or format filters">按书名、作者或格式筛选</span></li>
+              <li id="feature-start-at">
+                <button type="button" aria-describedby="tip-start-at"><span data-en="Start at any character">选字起读</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-start-at" hidden data-en="Double-click a character in the bookshelf preview to start there. Scrolling through a preview leaves your saved position intact.">在书架正文中双击任意字即可从那里开始。只滚动试读不会改变已保存的进度。</span>
+              </li>
+              <li><span data-en="Chapter list and search">章节目录与搜索</span></li>
+              <li><span data-en="Find next or previous">全文双向查找</span></li>
+              <li><span data-en="Jump to bookmarks">书签定位</span></li>
+              <li id="feature-shared-position">
+                <button type="button" aria-describedby="tip-shared-position"><span data-en="Shared reading position">两种模式共用进度</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-shared-position" hidden data-en="Both reading modes share the same saved position for each book on this computer.">变色龙模式和自由模仿模式在本机共用同一本书的进度，切换模式可以接着读。</span>
+              </li>
+            </ul>
+          </section>
+          <section class="feature-group">
+            <h3 data-en="Online books">在线书源</h3>
+            <ul>
+              <li id="feature-so-novel">
+                <button type="button" aria-describedby="tip-so-novel"><span data-en="Built-in So Novel">内置 So Novel</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-so-novel" hidden data-en="No separate service is needed. Search, previews and downloads depend on the source website.">无需另装服务。在线搜索、试读和下载会访问对应书源，实际可用性取决于站点。</span>
+              </li>
+              <li><span data-en="Search by title or author">书名或作者搜索</span></li>
+              <li><span data-en="Compare editions">同书多版本对照</span></li>
+              <li><span data-en="Latest chapter, count and size">最新章、章数与大小</span></li>
+              <li><span data-en="Preview adjacent chapters">连续试读</span></li>
+              <li><span data-en="Download to your shelf">整书下载与自动入架</span></li>
+              <li><span data-en="Background downloads">后台下载与取消</span></li>
+              <li><span data-en="Progress and speed">下载进度与速度</span></li>
+              <li><span data-en="Choose a download folder">自选下载目录</span></li>
+            </ul>
+          </section>
+          <section class="feature-group">
+            <h3 data-en="Missing chapters">缺章处理</h3>
+            <ul>
+              <li><span data-en="Review missing chapters">合并前核对缺章</span></li>
+              <li id="feature-repair">
+                <button type="button" aria-describedby="tip-repair"><span data-en="Fill gaps from other editions">跨版本补章</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-repair" hidden data-en="Find another edition, look up a chapter by name or number, then preview and confirm the replacement.">在缺章旁查找其他版本，按章名或序号找到对应章节。预览并确认后才会填入正文。</span>
+              </li>
+              <li><span data-en="Preview or replace a chapter">预览与更换补入内容</span></li>
+              <li id="feature-merge">
+                <button type="button" aria-describedby="tip-merge"><span data-en="Merge with blanks">缺章留空合并</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-merge" hidden data-en="Keep the original titles and order, leaving only the missing text blank.">找不到合适的内容时，保留原章名和顺序，缺失的正文留空。</span>
+              </li>
+              <li><span data-en="Keep titles and chapter order">保留原章名与顺序</span></li>
+              <li id="feature-review-later">
+                <button type="button" aria-describedby="tip-review-later"><span data-en="Resume the review">重启后继续核对</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-review-later" hidden data-en="The pending list and chapters already filled in are saved locally. Reopen Sources to finish reviewing them.">待合并清单和已补入的章节会保存在本机，重启后可从书源页继续处理。</span>
+              </li>
+            </ul>
+          </section>
+          <section class="feature-group">
+            <h3 data-en="Fonts">字体库</h3>
+            <ul>
+              <li><span data-en="System and bundled fonts">系统与内置字体</span></li>
+              <li><span data-en="Find by font or app">按字体或应用名搜索</span></li>
+              <li><span data-en="Chinese and coding font filters">中文与编程字体筛选</span></li>
+              <li><span data-en="Preview and find similar fonts">字体预览与相近替代</span></li>
+              <li id="feature-import-font">
+                <button type="button" aria-describedby="tip-import-font"><span data-en="Import local fonts">导入本地字体</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-import-font" hidden data-en="Add TTF, OTF, TTC or OTC files to the reader without installing them system-wide.">支持 TTF、OTF、TTC 和 OTC，导入后供变色龙使用，无需安装到系统。</span>
+              </li>
+              <li id="feature-font-search">
+                <button type="button" aria-describedby="tip-font-search"><span data-en="Wider font search">扩大匹配范围</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-font-search" hidden data-en="Search more fonts when common matches fall short. This can take longer.">常用字体匹配不理想时，可尝试更多字体，识别会花更长时间。</span>
+              </li>
+              <li id="feature-glyph-cache">
+                <button type="button" aria-describedby="tip-glyph-cache"><span data-en="Glyph memory">字形记忆与清除</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-glyph-cache" hidden data-en="Reuse previously matched glyph features to speed up later matches. The cache excludes screenshots and book text and can be cleared.">记住识别过的字形特征，帮助下次匹配相似样式。记录不包含截图或正文，可手动清除。</span>
+              </li>
+              <li><span data-en="Rebuild the font index">重建字体索引</span></li>
+              <li><span data-en="Apply a font to a selection">应用字体到选段</span></li>
+            </ul>
+          </section>
+          <section class="feature-group">
+            <h3 data-en="Windows and privacy">窗口与隐私</h3>
+            <ul>
+              <li id="feature-boss-key">
+                <button type="button" aria-describedby="tip-boss-key"><span data-en="Hide all windows">老板键</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-boss-key" hidden data-en="Alt + Z hides all windows. Press it again to restore them. The reader stays open in the background.">按 Alt + Z 隐藏所有窗口，再按恢复。程序保留在后台，阅读进度不变。</span>
+              </li>
+              <li><span data-en="Double Ctrl shortcut">双击 Ctrl 隐藏或恢复</span></li>
+              <li id="feature-hover-hide">
+                <button type="button" aria-describedby="tip-hover-hide"><span data-en="Hide on mouse leave">移开鼠标隐藏</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-hover-hide" hidden data-en="Off by default. Move away to hide the text and back to reveal it. The toolbar counts as part of the reading area.">默认关闭。启用后，移出阅读区隐藏正文，移回后继续显示，工具栏也算阅读区。</span>
+              </li>
+              <li><span data-en="Delay before showing">移入显示延迟</span></li>
+              <li id="feature-capture-protection">
+                <button type="button" aria-describedby="tip-capture-protection"><span data-en="Exclude from capture">截图与录屏排除</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-capture-protection" hidden data-en="Only compatible systems and capture tools honor this setting. Hide the reading window and check the receiving screen before sharing.">仅对兼容的系统和采集工具生效。屏幕共享前请隐藏阅读窗，并在接收端确认画面。</span>
+              </li>
+              <li id="feature-capture-test">
+                <button type="button" aria-describedby="tip-capture-test"><span data-en="Local capture test">本机截图自检</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-capture-test" hidden data-en="Checks a test patch on this computer. Other recording or conferencing tools may behave differently.">用本机测试色块检查排除效果，不能代表所有会议或录屏软件的结果。</span>
+              </li>
+              <li><span data-en="Taskbar and tray icon controls">任务栏与托盘图标开关</span></li>
+              <li><span data-en="Close to tray or quit">关闭时收进托盘或退出</span></li>
+              <li id="feature-recall">
+                <button type="button" aria-describedby="tip-recall"><span data-en="Recall the home screen">快捷键唤回主页</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-recall" hidden data-en="Ctrl + O opens Home by default. Reassign or disable it if another app needs that shortcut.">默认按 Ctrl + O 回主页。若与其他应用的打开文件操作冲突，可修改或停用该快捷键。</span>
+              </li>
+            </ul>
+          </section>
+          <section class="feature-group">
+            <h3 data-en="Preferences">偏好与诊断</h3>
+            <ul>
+              <li><span data-en="System, light or dark theme">系统、浅色与深色主题</span></li>
+              <li><span data-en="Auto-save settings">设置自动保存</span></li>
+              <li><span data-en="Change or disable shortcuts">快捷键自定义与停用</span></li>
+              <li><span data-en="Shortcut conflict warnings">快捷键冲突提示</span></li>
+              <li><span data-en="Restore default shortcuts">恢复默认快捷键</span></li>
+              <li id="feature-diagnostics">
+                <button type="button" aria-describedby="tip-diagnostics"><span data-en="Export diagnostics">导出诊断包</span><span class="help-icon" aria-hidden="true">?</span></button>
+                <span role="tooltip" id="tip-diagnostics" hidden data-en="Press Ctrl + Shift + D in the workbench. Review the archive before sharing it as it may include the original image and recognized text.">在工作台按 Ctrl + Shift + D 导出诊断包。可能包含原图和识别文字，分享前请检查。</span>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
     <section class="wrap questions" id="faq">
       <h2 data-en="Questions">常见问题</h2>
       <div>
