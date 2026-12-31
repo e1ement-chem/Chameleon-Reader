@@ -51,6 +51,12 @@ The desktop interface is currently in Chinese.
 
 Chameleon Reader’s own code is licensed under [GPL-3.0-only](LICENSE). Thanks to [So Novel](https://github.com/freeok/so-novel). Its components and the adapter use [AGPL-3.0](rust/SoNovel/LICENSE).
 
+## Other support
+
+This project recognizes and supports the [LINUX DO](https://linux.do/) community.
+
+Thanks to LINUX DO for giving developers a place to share technical knowledge and open-source work.
+
 ## Star history
 
 <a href="https://www.star-history.com/?repos=e1ement-chem%2FChameleon-Reader&amp;type=date&amp;legend=bottom-right">

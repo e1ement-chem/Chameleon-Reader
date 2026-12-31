@@ -51,6 +51,12 @@
 
 项目自有代码使用 [GPL-3.0-only](LICENSE)。感谢 [So Novel](https://github.com/freeok/so-novel)，其组件与适配器使用 [AGPL-3.0](rust/SoNovel/LICENSE)。
 
+## 其他支持
+
+本项目认可并支持 [LINUX DO](https://linux.do/) 社区。
+
+感谢 LINUX DO 为开发者提供了一个分享技术知识和开源作品的平台。
+
 ## Star 趋势
 
 <a href="https://www.star-history.com/?repos=e1ement-chem%2FChameleon-Reader&amp;type=date&amp;legend=bottom-right">
