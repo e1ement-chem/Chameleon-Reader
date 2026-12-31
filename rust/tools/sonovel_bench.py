@@ -1,7 +1,7 @@
 """Time a cold So Novel download against a local, deterministic Chinese book.
 
 Run in rust/ with Python 3.11+. Example:
-    python -B tools/sonovel_bench.py --chapters 1500 --delay-ms 100 --limit 64 \
+    python -B tools/sonovel_bench.py --chapters 1500 --delay-ms 100 --limit 100 \
         --report sonovel10
 
 No external requests or existing book data. The clock starts before spawning the
@@ -332,7 +332,7 @@ async def main():
     )
     parser.add_argument("--first-delay-ms", type=int, default=1200)
     parser.add_argument("--min-interval-ms", type=int, default=500)
-    parser.add_argument("--limit", type=int, default=64)
+    parser.add_argument("--limit", type=int, default=100)
     parser.add_argument("--keep-alive", action=argparse.BooleanOptionalAction, default=True)
     opts = parser.parse_args()
     if not (

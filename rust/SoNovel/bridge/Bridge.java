@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-// Modified for Chameleon Reader 1.0 by e1ement-chem, 2026-12-31.
+// Modified for Chameleon Reader by e1ement-chem, 2027-01-01.
 // Chameleon: private, reusable So Novel worker. Protocol output is UTF-8 JSON Lines.
 // Links to So Novel v1.12.1 (https://github.com/freeok/so-novel), GNU AGPL v3.
 // No HTTP listener, console UI, interactive prompts, or embedded credentials.
@@ -37,7 +37,7 @@ import static java.nio.charset.StandardCharsets.UTF_8;
 
 public final class Bridge {
     private static final boolean TEST = Boolean.getBoolean("chameleon.fixture");
-    private static final String RULE_DIGEST = "9ffaf5324138a7f62cf567175ef8a8d26af3037d42ee5bb772093a201625e92e";
+    private static final String RULE_DIGEST = "fd95acc52af3b2ea4ad77e640176fdf32758f43c63881ba21a64e8b7d10b30de";
     private static final int MAX_PAGE = 6*1024*1024;
     private static final int MAX_CHAPTERS = 50_000;
     private static final int MAX_PARALLEL = 100;
@@ -237,7 +237,7 @@ public final class Bridge {
         config.setExtName("txt");
         Arrays.setAll(cacheLocks, i->new Object());
         Integer declared=rule.getCrawl()==null?null:rule.getCrawl().getConcurrency();
-        int max=config.getConcurrency()>0?config.getConcurrency():50;
+        int max=config.getConcurrency()>0?config.getConcurrency():MAX_PARALLEL;
         if(declared!=null && declared>0) max=Math.min(max,declared);
         concurrency=Math.min(MAX_PARALLEL,max);
         // The upstream setting is a delay per worker. Spread starts across

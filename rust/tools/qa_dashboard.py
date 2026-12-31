@@ -52,7 +52,7 @@ main{{margin:0 auto;max-width:880px;padding:38px clamp(14px,4vw,48px) 64px;backg
 h1,h2{{line-height:1.35;letter-spacing:-.02em}}h2{{font-size:21px;margin:34px 0 10px}}p{{margin:9px 0 14px}}img{{display:block;max-width:100%;height:auto;border-radius:9px;margin:18px auto;background:white;box-shadow:0 0 0 1px #dfe4ef}}
 small{{color:#526278}}b{{color:#1d53c4}}table{{width:100%;border-collapse:collapse;text-align:right}}td:first-child,th:first-child{{text-align:left}}td,th{{border-bottom:1px solid #dfe3e9;padding:9px 4px}}code{{overflow-wrap:anywhere}}@media(max-width:480px){{body{{font-size:14px}}h1{{font-size:25px}}table{{font-size:12px}}}}
 </style><main>
-<small>变色龙 1.0.0　 /　 Windows x64</small><h1>阅读与下载验收记录</h1>
+<small>变色龙 1.0.1　 /　 Windows x64</small><h1>阅读与下载验收记录</h1>
 <h2>工作台和重吸附</h2>
 <p>使用隔离 Windows 桌面及合成选区，分别启用和隐藏任务栏按钮。{d["switches"]} 次焦点变化，原阅读层与输入区域保持有效，没有额外触发 OCR。工作台调用重吸附时使用原选区，恢复最小化宿主后重新定位并显示正文。测试覆盖 {d["relocations"]} 次定位和 {d["updated"]} 次变更后重新排版。遮挡或位置不确定时保留待定位状态。</p>
 {figure("reader-light","工作台")}

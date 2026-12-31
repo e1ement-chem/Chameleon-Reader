@@ -83,7 +83,7 @@ with tempfile.TemporaryDirectory(prefix="变色龙 便携复测 ", dir=(dist.par
         check=True,
     )
     report = json.loads(result.read_text("utf8"))
-    assert report["ok"] and report["version"] == "1.0.0" and len(report["additional_checks"]) == 2
+    assert report["ok"] and report["version"] == "1.0.1" and len(report["additional_checks"]) == 2
 
     assert [b["chapters"] for b in report["classics"]] == [100]
     assert report["epub_text"] and report["default_selected"] == 5 and report["auto_exact"] >= 0.99
@@ -127,7 +127,7 @@ with tempfile.TemporaryDirectory(prefix="变色龙 便携复测 ", dir=(dist.par
             )
             data = json.loads((logs / "matches.jsonl").read_text("utf8"))
             assert "layout" in data["lines"][0] and all("text" not in r for r in data["lines"])
-            assert data["low_count"] == 1 and data["lowest_row"] == 2 and data["version"] == "1.0.0"
+            assert data["low_count"] == 1 and data["lowest_row"] == 2 and data["version"] == "1.0.1"
             assert all("text" not in i for i in data["lines"])
             assert data["lines"][1]["enabled"] is True
             assert data["lines"][1]["preserve_reason"] is None and data["lines"][1]["approximate"]

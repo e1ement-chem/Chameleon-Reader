@@ -1,6 +1,6 @@
 [package]
 name = "chameleon"
-version = "1.0.0"
+version = "1.0.1"
 license = "GPL-3.0-only"
 repository = "https://github.com/e1ement-chem/Chameleon-Reader"
 publish = false

@@ -103,7 +103,6 @@ fn latest_title_is_clipped_before_counts_and_buttons_at_each_width() {
     a.catalog.submitted = true;
     a.catalog.hits = vec![Hit {
         source_id: 1,
-        capacity: 100,
         title: "山海".repeat(80),
         author: "小川".into(),
         source: "样书".into(),
@@ -152,6 +151,11 @@ fn latest_title_is_clipped_before_counts_and_buttons_at_each_width() {
         };
         let (title, clipped) = find("第1500章");
         assert!(clipped);
+        let (author, elided) = find("小川    ·    样书");
+        assert!(!elided && !author.intersects(title));
+        assert!(!frame.shapes.iter().any(|shape| {
+            matches!(&shape.shape, egui::Shape::Text(t) if t.galley.text().contains("路上限"))
+        }));
         let (count, _) = find("共 1500 章");
         let (size, _) = find("425万字");
         let (read, _) = find("试读");
@@ -166,7 +170,6 @@ fn latest_title_is_clipped_before_counts_and_buttons_at_each_width() {
 fn network_metadata_cannot_set_the_output_directory() {
     let hit = Hit {
         source_id: 5,
-        capacity: 5,
         latest: String::new(),
         total: 0,
         size: String::new(),
@@ -199,7 +202,6 @@ fn leaving_reading_does_not_interrupt_an_explicit_download() {
         written: 1,
         failed: 0,
         bytes: 0,
-        workers: 5,
         requests: 2,
         elapsed_ms: 1000,
         chapters_per_sec: 2.0,
@@ -207,6 +209,12 @@ fn leaving_reading_does_not_interrupt_an_explicit_download() {
     .unwrap();
     c.poll(&egui::Context::default());
     assert_eq!(c.progress, Some((2, 5)));
+    assert_eq!(c.progress_text(), "已收 2 / 5 章   ·   2.0 章/秒");
+    c.failed = 1;
+    assert_eq!(
+        c.progress_text(),
+        "已收 1 / 5 章   ·   2.0 章/秒   ·   缺 1 章"
+    );
     c.stop();
     assert!(stop.load(Ordering::Acquire) && !c.busy());
 }
@@ -348,7 +356,7 @@ fn bundled_search_preview_and_import() {
         s.editor.catalog.error
     );
     assert_eq!(s.editor.config.shelf.len(), 1);
-    assert_eq!(s.editor.catalog.workers, 3);
+    assert_eq!(s.editor.catalog.written, 3);
     assert!(s.editor.catalog.bytes > 0);
     s.snapshot("so-list-saved");
     let baseline = s.editor.config.shelf.remove(0);

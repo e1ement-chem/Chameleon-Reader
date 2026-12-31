@@ -28,13 +28,13 @@ from pathlib import Path, PurePosixPath
 
 RUST = Path(__file__).resolve().parents[1]
 ROOT = RUST.parent
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 PORTABLE = "Chameleon-1.0"
 SOURCE = PORTABLE + "-source"
 ARCHIVE = SOURCE + ".zip"
 SIDECAR = SOURCE + ".sha256"
 TARGET = "x86_64-pc-windows-msvc"
-LOCK = "d5dc613db6dc84661ab37c141a3dd68fa05467377fd3bf791b00c1643597958e"
+LOCK = "c9e4b981a28bdc3da0408cabce6cb056ed769187826f8e692c8b570c98371f75"
 FONT_LOCK = "dd8a156d81d37754ba49f3c7b6aaa57f67b994753c38a2bfac2e42a9edd9083a"
 FIXTURE_SET = "b45526d41c6d6601d41dc7741800338b346b3255a42ac7620b3d99e15e334822"
 NATIVE_SET = "9a4722dc941c6c8869ef9cbd51c7d51ed438fb7883c054e13a5116110b2dad93"
@@ -101,7 +101,7 @@ local-registry = "vendor"
 [net]
 offline = true
 """
-GUIDE = r"""# 变色龙 1.0.0 源码
+GUIDE = r"""# 变色龙 1.0.1 源码
 
 目标为 Windows x64。请整包解压至较短的本地路径，在解压得到的 Chameleon-1.0-source
 目录打开 PowerShell。保留 .cargo、vendor、anytext 和 rust 的相对位置。

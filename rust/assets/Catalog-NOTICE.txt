@@ -1,6 +1,6 @@
 ﻿变色龙 1.0 · 书源组件
 
-感谢 freeok 和 So Novel 社区。本版使用 So Novel 1.12.1 官方 Windows 发行包中的 app.jar、默认规则和随附的 Temurin 21.0.8+9 运行时。书源任务在子进程中按需执行，通过标准输入输出传递请求和结果。没有启动上游 Web 服务器。
+感谢 freeok 和 So Novel 社区。本版使用 So Novel 1.12.1 官方 Windows 发行包中的 app.jar、书源规则和随附的 Temurin 21.0.8+9 运行时。书源任务在子进程中按需执行，通过标准输入输出传递请求和结果。没有启动上游 Web 服务器。
 
 So Novel
 https://github.com/freeok/so-novel/releases/tag/v1.12.1
@@ -9,7 +9,10 @@ https://github.com/freeok/so-novel/tree/88de8b63d350c53f47a6f26f6af98a8c8304caa7
 未修改的上游源码见 SoNovel/SoNovel-1.12.1-source.zip，构建方式见其中的 README.md。
 GNU AGPL v3 原文见 SoNovel/LICENSE。上游项目使用声明见 SoNovel/DISCLAIMER.md。
 
-变色龙的独立适配器 SoNovel/bridge/Bridge.java，使用与 So Novel 相同的 GNU AGPL v3。编译脚本为同目录 compile.py。发布版只加载默认规则集中支持直接 HTTPS 的来源，不启用代理、登录或自动更新。1.0 包含请求调度和进度报告，补充最新章节、章节目录和缺章清单。
+变色龙的独立适配器 SoNovel/bridge/Bridge.java，使用与 So Novel 相同的 GNU AGPL v3。编译脚本为同目录 compile.py。发布版只加载支持直接 HTTPS 的来源，不启用代理、登录或自动更新。1.0 包含请求调度和进度报告，补充最新章节、章节目录和缺章清单。
+
+规则调整（2027-01-01，e1ement-chem）
+SoNovel/rules/main.json 删除了五项分站并发预设，统一使用 config.ini 的下载并发数，默认 100。保留原有请求间隔配置。遇到限流或访问拒绝时停止后续请求。
 
 Eclipse Temurin 运行时许可及组件声明保留于 SoNovel/runtime/NOTICE 和 SoNovel/runtime/legal。
 https://github.com/adoptium/temurin21-binaries/releases/tag/jdk-21.0.8%2B9

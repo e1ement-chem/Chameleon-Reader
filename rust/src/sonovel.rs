@@ -22,8 +22,6 @@ mod process;
 #[serde(rename_all = "camelCase")]
 pub(crate) struct Hit {
     pub source_id: u32,
-    #[serde(default)]
-    pub capacity: usize,
     pub title: String,
     #[serde(default)]
     pub author: String,
@@ -94,7 +92,6 @@ struct DownloadProgress {
     written: usize,
     failed: usize,
     bytes: u64,
-    workers: usize,
     requests: usize,
     elapsed_ms: u64,
     chapters_per_sec: f64,
@@ -187,7 +184,6 @@ pub(crate) struct Catalog {
     pub reset_list: bool,
     pub downloading: Option<usize>,
     pub bytes: u64,
-    pub workers: usize,
     pub failed: usize,
     pub written: usize,
     pub speed: f64,
@@ -227,10 +223,9 @@ impl Catalog {
             format!("   ·   缺 {} 章", self.failed)
         };
         format!(
-            "已收 {} / {total} 章   ·   {:.1} 章/秒   ·   {} 路上限{gaps}",
+            "已收 {} / {total} 章   ·   {:.1} 章/秒{gaps}",
             n - self.failed,
-            self.speed,
-            self.workers
+            self.speed
         )
     }
     pub fn progress_tip(&self) -> String {
@@ -540,7 +535,6 @@ impl Catalog {
             self.downloading = which;
             self.saved = None;
             self.bytes = 0;
-            self.workers = 0;
         }
         match self.enqueue(req, ctx) {
             Ok(task) => self.task = Some(task),
@@ -560,23 +554,15 @@ impl Catalog {
                     }
                 }
                 Ok(Update::Progress(info)) => {
-                    let DownloadProgress {
-                        done: n,
-                        total,
-                        bytes,
-                        workers,
-                        ..
-                    } = info;
                     self.written = info.written;
                     self.failed = info.failed;
                     self.speed = info.chapters_per_sec;
                     self.requests = info.requests;
                     self.elapsed_ms = info.elapsed_ms;
-                    self.progress = Some((n, total));
-                    self.bytes = bytes;
-                    self.workers = workers;
+                    self.progress = Some((info.done, info.total));
+                    self.bytes = info.bytes;
                     if let Some(hit) = self.downloading.and_then(|i| self.hits.get_mut(i)) {
-                        hit.total = total;
+                        hit.total = info.total;
                     }
                 }
                 Ok(Update::Info(_)) => unreachable!(),

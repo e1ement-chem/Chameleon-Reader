@@ -210,8 +210,8 @@ def manual():
 
     add("books", "sources", "书源搜索与下载", "在「书源」输入书名或作者，按 {Enter} 搜索。可直接下载，也可先试读。",
         ("provider", "内置 So Novel", shot("cpu-sources", "书名和作者搜索框", crop=(.23, .32, .90, .59))),
-        ("preview", "挑选版本", shot("so-results", "书源并发上限、最新章节、总章数、大小和下载入口", [
-            ("并发上限", 14.9, 74, 18.6, 11, "书名下的「5 路上限」表示该书源最多允许 5 个请求同时进行。实际并发数可能更低。"),
+        ("preview", "挑选版本", shot("so-results", "作者、书源、最新章节、总章数和下载入口", [
+            ("作者与来源", 14.9, 74, 13.5, 11, "遇到同名书，先核对作者，再按来源挑选版本。"),
             ("最新章节", 39.7, 65, 17, 20, "对照最后一章的名字挑选版本。窗口较窄时，最新章节显示在作者下方。"),
             ("章节与大小", 70.4, 65, 9.7, 22, "显示总章数和大小。有些站点只标字数，缺失项显示「未提供」。"),
             ("试读与下载", 82.4, 67, 15, 16, "点「下载」直接下载整本，或点书名先试读。"),
@@ -917,7 +917,7 @@ JS = r"""
     const aliases={
         start:'如何用 开始 使用说明', install:'下载 运行 安装包 安装版 安装目录 便携包 便携版 Setup EXE ZIP 迁移 版本 更新 升级 卸载', back:'退出 还原 主页 唤回 关闭 隐藏',
         books:'书籍 小说 电子书 文件 导入 书签 目录 起点',capture:'截图 原位 覆盖 换文 替换 识别',
-        sources:'书源 网上搜书 搜索小说 作者 目录 检索 So Novel sonovel', preview:'试读 预览 直接下载 不试读 章节数 章节总数 总章数 字数 大小 体积 小说大小 书籍大小 未提供 最新章节 最后一章 并发上限 下载速度 路上限', download:'下载小说 加入书架 上一章 下一章 取消下载',
+        sources:'书源 网上搜书 搜索小说 作者 目录 检索 So Novel sonovel', preview:'试读 预览 直接下载 不试读 章节数 章节总数 总章数 字数 大小 体积 小说大小 书籍大小 未提供 最新章节 最后一章 同名书 来源', download:'下载小说 加入书架 上一章 下一章 取消下载',
         missing:'待合并清单 章节失败 漏章 缺章留空 空白章节 继续合并 重启恢复',patch:'查找其他版本 换源 补入缺章 补章 补齐章节 重新选择 替换正文 完成合并',location:'保存位置 下载目录 下载路径 更改位置 更改下载目录 打开文件夹 文件路径 TXT',
         reader:'鼠标 书本 图钉 工具按钮', free:'迷你阅读 隐身模式 自由模式 小窗 透明窗 模仿字体 独立工具栏 工具栏占用 正文空白',
         sample:'吸色 字型 模仿颜色 格式 模拟字体',tint:'透明度 半透明 字色偏移 取色',scenes:'吸附 滚动跟随',
@@ -1108,7 +1108,7 @@ def check(out):
         assert page.locator("#playLesson").inner_text() == "重新播放"
         page.keyboard.press("Control+k")
         for query in ["ctrl o", "ctrl shift o", "书源", "so novel", "向上滚动", "收缩工具栏", "右键", "试读", "下载小说", "下载目录", "关闭", "自动隐藏", "重吸附", "采样", "书签", "诊断", "直接下载", "未提供", "章节数", "任务栏", "点击关闭按钮", "最小化到托盘", "西游记", "小说大小", "章节总数", "独立工具栏", "无法唤回",
-                      "最新章节", "最后一章", "补入缺章", "缺章留空", "更改下载目录", "保存位置", "重启恢复", "换源", "查找其他版本", "并发上限", "下载速度"]:
+                      "最新章节", "最后一章", "补入缺章", "缺章留空", "更改下载目录", "保存位置", "重启恢复", "换源", "查找其他版本", "同名书", "作者与来源"]:
             page.fill("#query",query)
             assert page.locator("#results > button").count() > 0, query
         for target, searches in {
@@ -1157,7 +1157,7 @@ def check(out):
         page.goto(base+"#sources")
         assert page.locator("#sources .shot").count() == 5
         assert page.locator("#sources .pin").count() == 11
-        assert "实际并发数" in page.locator("#preview .switch > div:visible").inner_text()
+        assert "核对作者" in page.locator("#preview .switch > div:visible").inner_text()
         page.locator("#preview .pin").last.click()
         assert "直接" in page.locator("#preview .switch > div:visible").inner_text()
         page.locator("#download .pin").last.click()

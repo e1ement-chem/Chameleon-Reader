@@ -1,10 +1,21 @@
-# 变色龙 1.0.0 · Windows x64
+# 变色龙 1.0.1 · Windows x64
 
 [离线使用文档](reports/guide.html) · [验收记录](reports/qa.html)
 
 ## 构建
 
-在 Windows x64 安装 Rust stable MSVC、Visual Studio C++ 生成工具和 Windows SDK。Git 仓库的资源恢复步骤见[项目首页](../README.md)。推荐使用完整离线源码包，解压后在 rust 目录执行
+在 Windows x64 安装 Rust stable MSVC、Visual Studio C++ 生成工具、Windows SDK 和 Python 3.11+。从 [1.0.1 发布页](https://github.com/e1ement-chem/Chameleon-Reader/releases/tag/v1.0.1) 下载 `Chameleon-1.0-source.zip` 和同名 `.sha256`，放在一起。
+
+**Git 克隆的项目**省略了字体、模型及运行组件。在仓库根目录执行以下命令，用完整源码包恢复并核验本地资源。首次编译需要联网获取 Cargo 依赖。
+
+```powershell
+python -B -X utf8 .\rust\tools\restore_resources.py -Archive "$HOME\Downloads\Chameleon-1.0-source.zip"
+Set-Location rust
+cargo build --release --locked --bin chameleon
+cargo test --release --locked
+```
+
+**完整离线源码包**已含锁定的依赖。完整解压后，在 rust 目录执行
 
 ```powershell
 cargo build --release --locked --offline --bin chameleon
@@ -20,7 +31,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\package.ps1 -Sta
 - [主页](src/hub.rs) 和 [动画](src/mode_previews.rs) 只提供两个模式。[关于页](src/welcome.rs)提供版本、手册、上游仓库链接和赞赏码。
 - [识别流程](src/app.rs) 在新框选时隐藏主窗口，[进度条](src/desktop/scan_progress.rs) 在独立线程显示，完成整次识别再交给阅读窗口。默认移开鼠标仍显示。设置中的「框选后先调整」允许先回工作台核对。
 - [自由模仿模式](src/pocket.rs) 通过 [样式面板](src/pocket_style.rs) 采样，识别的物理像素按窗口 DPI 换算。保留现有自由窗设置。旧版已保存的固定区域仍按原场景打开。
-- [书源搜索](src/novel_search.rs) 通过按需启动的 [So Novel 适配器](SoNovel/bridge/Bridge.java) 完成搜索、预览和下载。[任务管理](src/so_process.rs) 使用进程管道，不监听端口。搜索结果提供最新章名、章节数、大小和并发上限。书源页底部可以打开或更改保存目录，默认保存到 %LOCALAPPDATA%\Chameleon\books\downloads。更改只影响之后保存的书，不移动已有文件。
+- [书源搜索](src/novel_search.rs) 通过按需启动的 [So Novel 适配器](SoNovel/bridge/Bridge.java) 完成搜索、预览和下载。[任务管理](src/so_process.rs) 使用进程管道，不监听端口。搜索结果提供最新章名、章节数和大小。书源页底部可以打开或更改保存目录，默认保存到 %LOCALAPPDATA%\Chameleon\books\downloads。更改只影响之后保存的书，不移动已有文件。
 - [缺章清单](src/merge_view.rs) 支持根据原题与章号查找候选，只有用户确认后才会使用替代正文。点击书源页底部的路径可打开当前目录。
 - [补章与合并](src/book_merge.rs) 按 UTF-8 字节位置补入用户确认的正文，保留原章节名。部分下载成功时先保存在 %LOCALAPPDATA%\Chameleon\books\pending，允许退出后继续处理。一次只保留一份待合并任务。成功入架或明确放弃后清理。正在联网下载的任务在程序退出时会停止。
 - 自由窗的下箭头收起工具栏。移入顶端 10% 或右键唤回。图钉只固定工具栏。窗口置顶在阅读样式中调整。
@@ -62,7 +73,9 @@ python -B tools/guide.py --check
 
 ## 书源与致谢
 
-感谢 [freeok/so-novel](https://github.com/freeok/so-novel) 及社区。完整包内含 [v1.12.1](https://github.com/freeok/so-novel/releases/tag/v1.12.1) 的 app.jar、默认规则、Windows Java 运行时及上游对应源码。无需单独安装 Java。见 [许可](SoNovel/LICENSE)、[声明](SoNovel/DISCLAIMER.md) 和 [组件来源](assets/Catalog-NOTICE.txt)。本版只查询默认规则中支持直接 HTTPS 的站点。命令通道可闲置 45 秒，书目通道 12 秒。使用短期目录缓存，并在内存中预取下一章。下载并发上限 100，具体由站点上限、章节数及请求节流共同决定。收到访问拒绝或限流时停止请求。
+感谢 [freeok/so-novel](https://github.com/freeok/so-novel) 及社区。完整包内含 [v1.12.1](https://github.com/freeok/so-novel/releases/tag/v1.12.1) 的 app.jar、书源规则、Windows Java 运行时及上游对应源码。无需单独安装 Java。见 [许可](SoNovel/LICENSE)、[声明](SoNovel/DISCLAIMER.md) 和 [组件来源](assets/Catalog-NOTICE.txt)。本版只查询支持直接 HTTPS 的站点。命令通道可闲置 45 秒，书目通道 12 秒。使用短期目录缓存，并在内存中预取下一章。
+
+随包规则移除了上游五项分站并发预设，全部来源共用 [config.ini](SoNovel/config.ini) 的下载设置，默认 100 路。实际并发受章节数、请求间隔和响应速度影响。收到访问拒绝或限流时停止后续请求。
 
 源码包已含 Bridge.class。需要修改适配器时，使用 JDK 21 执行 `python SoNovel/bridge/compile.py`。也可通过 `--ecj` 指定已校验的 Eclipse ECJ 3.40.0。重新编译后需要重新核对变更并更新 assets/sonovel.sha256 中对应文件的校验值。测试使用隔离目录和自制 HTML 样书。
 

@@ -423,11 +423,6 @@ fn search(page: &mut Catalog, ui: &mut Ui, r: Rect) -> Option<std::path::PathBuf
             } else {
                 format!("{}    ·    {}", item.author, item.source)
             };
-            let author = if item.capacity > 0 {
-                format!("{author}   ·   {} 路上限", item.capacity)
-            } else {
-                author
-            };
             result_line(
                 ui,
                 rect(

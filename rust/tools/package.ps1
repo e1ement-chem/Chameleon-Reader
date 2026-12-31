@@ -193,7 +193,7 @@ function Test-IsolatedPackage([string]$Folder, [string]$Output) {
         }
         $content = [IO.File]::ReadAllText($Output, $Utf8)
         $result = $content | ConvertFrom-Json
-        if (($process.ExitCode -ne 0) -or !$result.ok -or ($result.detected_lines -ne 5) -or ($result.version -ne '1.0.0') -or ($result.additional_checks.Count -ne 2) -or ($result.classics.Count -ne 1) -or ($result.classics[0].chapters -ne 100) -or (!$result.epub_text) -or ($result.auto_exact -lt 0.99) -or ($result.default_selected -ne 5)) {
+        if (($process.ExitCode -ne 0) -or !$result.ok -or ($result.detected_lines -ne 5) -or ($result.version -ne '1.0.1') -or ($result.additional_checks.Count -ne 2) -or ($result.classics.Count -ne 1) -or ($result.classics[0].chapters -ne 100) -or (!$result.epub_text) -or ($result.auto_exact -lt 0.99) -or ($result.default_selected -ne 5)) {
             throw "Chameleon self-test failed: $content"
         }
         Write-Host "PASS: $($result.detected_lines) rows, redraw $($result.redraw.rgb_exact), replacement $($result.replacement.rgb_exact)."

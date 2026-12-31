@@ -7,20 +7,23 @@
   "custom_directory": true,
   "restart_pending": true,
   "parallel_test": {
-    "cold_ms": 551,
+    "cold_ms": 537,
     "preview_ms": [
-      17.0,
-      2.7,
-      2.2
+      15.5,
+      4.1,
+      2.3
     ],
     "bulk_ms": 518,
     "chapters": 24,
     "max_parallel": 5,
-    "limit": 5
+    "limit": 5,
+    "source_profiles": 7,
+    "default_workers": 100,
+    "reduced_workers": 2
   },
   "version": "1.12.1",
   "engine_sha256": "d0f3ee4c9bcbb94f51aff27f16ec728b7ee2b09ece76b80206ac74a1beadedb9",
-  "worker_sha256": "52ea1b241cd4a20071a232638633e131a58efc813cc82b0d4f08e6d3679ba912",
+  "worker_sha256": "260805c3931b8f5e7fc39ab42797a1bcbde42ac0115b3b648248b82a10646576",
   "fixture": "synthetic",
   "external_requests": false,
   "chapters": 3,

@@ -81,6 +81,29 @@ def verify(root, classes, work):
             capacity=CONCURRENCY,
             total=0,
         )
+        # Only copy timing settings. Every request stays on the fixture's loopback server.
+        rule_path = work / "rules/main.json"
+        config_path = work / "config.ini"
+        original = rule_path.read_bytes()
+        profile = (root / "config.ini").read_bytes()
+        config_path.write_bytes(profile)
+        sources = json.loads((root / "rules/main.json").read_bytes())
+        direct = [
+            src for src in sources
+            if src["url"].startswith("https://") and not src.get("disabled")
+            and not src.get("needProxy") and not src.get("search", {}).get("disabled")
+            and all(src.get(section) for section in ("search", "book", "toc", "chapter"))
+        ]
+        assert direct
+        for src in direct:
+            test_rule = json.loads(original)[0]
+            test_rule["crawl"] = src.get("crawl", {})
+            rule_path.write_text(json.dumps([test_rule], ensure_ascii=False), "utf8")
+            assert call(search) == [dict(book, capacity=100)], src["name"]
+        config_path.write_bytes(profile.replace(b"concurrency = 100", b"concurrency = 2"))
+        assert call(search) == [dict(book, capacity=2)]
+        config_path.write_bytes(profile)
+        rule_path.write_bytes(original)
         assert call(search) == [book]
         assert not call(dict(search, term="blank"))
         for word in ["deny", "redirect"]:
@@ -187,6 +210,9 @@ def verify(root, classes, work):
                     chapters=BULK,
                     max_parallel=metrics["peak"],
                     limit=CONCURRENCY,
+                    source_profiles=len(direct),
+                    default_workers=100,
+                    reduced_workers=2,
                 )
             )
         )

@@ -60,7 +60,7 @@ function Invoke-InstallerProcess([string]$Path, [string]$Arguments) {
 
 function Assert-Installation([bool]$ExpectDesktop) {
     $meta = Get-ItemProperty -LiteralPath $key
-    if ($meta.InstallLocation -ne $installed -or $meta.DisplayVersion -ne '1.0.0' -or
+    if ($meta.InstallLocation -ne $installed -or $meta.DisplayVersion -ne '1.0.1' -or
         $meta.UninstallString -ne ('"'+$uninstaller+'"') -or $meta.DisplayName -ne '变色龙阅读器') {
         throw 'Incorrect uninstall registration'
     }

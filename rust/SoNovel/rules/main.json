@@ -288,7 +288,6 @@
       "timeout": 20
     },
     "crawl": {
-      "concurrency": 5,
       "minInterval": 500,
       "maxInterval": 1200,
       "maxAttempts": 3,
@@ -331,7 +330,6 @@
       "nextChapterLink": "END"
     },
     "crawl": {
-      "concurrency": 4,
       "minInterval": 800,
       "maxInterval": 1500,
       "maxAttempts": 3,
@@ -374,7 +372,6 @@
       "nextPage": "div.read_btn > a:contains(下一章)"
     },
     "crawl": {
-      "concurrency": 3,
       "minInterval": 400,
       "maxInterval": 1000,
       "maxAttempts": 3,
@@ -414,7 +411,6 @@
       "nextPage": "a:contains(下一章)"
     },
     "crawl": {
-      "concurrency": 3,
       "minInterval": 400,
       "maxInterval": 1000,
       "maxAttempts": 3,
@@ -449,7 +445,6 @@
       "nextPage": "#linkNext"
     },
     "crawl": {
-      "concurrency": 4,
       "minInterval": 600,
       "maxInterval": 1200,
       "maxAttempts": 3,

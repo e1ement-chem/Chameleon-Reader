@@ -1,5 +1,11 @@
 # 更新记录
 
+## [1.0.1](https://github.com/e1ement-chem/Chameleon-Reader/releases/tag/v1.0.1)
+
+- 简化书源搜索结果和下载进度，移除并发上限提示。
+- 7 个内置 So Novel 书源统一默认使用 100 路并发，保留请求间隔和限流处理。
+- 新增中英文项目介绍、两种阅读模式的演示动图和[官网](https://e1ement-chem.github.io/Chameleon-Reader/)。
+
 ## [1.0.0](https://github.com/e1ement-chem/Chameleon-Reader/releases/tag/v1.0.0)
 
 首个正式版本，面向 Windows x64。
